@@ -1,0 +1,97 @@
+{
+ "date": "2026-11-27",
+ "buy": [
+  {
+   "ticker": "RXRX",
+   "company": "Recursion Pharmaceuticals, Inc.",
+   "shares": 115086,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "SPCX",
+   "company": "Space Exploration Technologies Corp",
+   "shares": 70601,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 35772,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "TWST",
+   "company": "Twist Bioscience Corporation",
+   "shares": 26157,
+   "funds": [
+    "ARKK",
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "TEM",
+   "company": "Tempus AI, Inc.",
+   "shares": 10114,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "BEAM",
+   "company": "Beam Therapeutics Inc.",
+   "shares": 8419,
+   "funds": [
+    "ARKK",
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 6538,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "NTRA",
+   "company": "Natera, Inc.",
+   "shares": 1857,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "ILMN",
+   "company": "Illumina, Inc.",
+   "shares": 93123,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 39123,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "BYDDY",
+   "company": "BYD Company Limited",
+   "shares": 296,
+   "funds": [
+    "ARKQ"
+   ]
+  }
+ ]
+}

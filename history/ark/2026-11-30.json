@@ -1,0 +1,48 @@
+{
+ "date": "2026-11-30",
+ "buy": [
+  {
+   "ticker": "BEAM",
+   "company": "Beam Therapeutics Inc.",
+   "shares": 51385,
+   "funds": [
+    "ARKK",
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "RXRX",
+   "company": "Recursion Pharmaceuticals, Inc.",
+   "shares": 17960,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 10886,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 10000,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "ILMN",
+   "company": "Illumina, Inc.",
+   "shares": 18407,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,932 @@
+{
+ "date": "2026-12-02",
+ "created": "2026-12-02T12:18:21.734947+00:00",
+ "universe": 96,
+ "hits": 10,
+ "others": [
+  {
+   "ticker": "GOOG",
+   "close": 296.6,
+   "breakout": 0.0042,
+   "volumeRatio": 1.165
+  },
+  {
+   "ticker": "INTC",
+   "close": 62.54,
+   "breakout": 0.0006,
+   "volumeRatio": 0.7231
+  },
+  {
+   "ticker": "PLTR",
+   "close": 180.55,
+   "breakout": 0.0124,
+   "volumeRatio": 1.0545
+  },
+  {
+   "ticker": "DIS",
+   "close": 130.98,
+   "breakout": 0.0186,
+   "volumeRatio": 1.3693
+  },
+  {
+   "ticker": "LOW",
+   "close": 236.7,
+   "breakout": 0.0001,
+   "volumeRatio": 0.7025
+  },
+  {
+   "ticker": "PDD",
+   "close": 88.7,
+   "breakout": 0.0031,
+   "volumeRatio": 0.7526
+  }
+ ],
+ "cashPerTrade": 1666.6667,
+ "trades": [
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Consumer Cyclical",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "TSLA",
+    "close": 424.46,
+    "change": 0.0259,
+    "priorHigh": 413.73,
+    "breakout": 0.0259,
+    "volumeRatio": 0.9709,
+    "dollarVolume": 14836150081.3293,
+    "high20": 425.66
+   },
+   "others": [],
+   "earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "Tesla says FSD V15 is 25x safer, but there's a catch",
+     "source": "TheStreet",
+     "link": "https://finance.yahoo.com/technology/ai/articles/tesla-says-fsd-v15-25x-120300320.html",
+     "time": "2026-12-02T12:03:00+00:00"
+    },
+    {
+     "title": "Tesla Shareholders May Demand 20% Premium in SpaceX Merger: Shay Boloor Says Vertical Integration ‘Unlike Anything We’ve Seen Before’",
+     "source": "Benzinga",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-shareholders-may-demand-20-110006510.html",
+     "time": "2026-12-02T11:00:06+00:00"
+    },
+    {
+     "title": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-reportedly-merger-talks-070702527.html",
+     "time": "2026-12-02T07:07:02+00:00"
+    },
+    {
+     "title": "Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock",
+     "source": "Stocktwits",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-sells-tesla-055231667.html",
+     "time": "2026-12-02T05:52:31+00:00"
+    },
+    {
+     "title": "tsla stock rises 2.59% as SpaceX merger talks advance",
+     "source": "JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHhxUTZhaEllWEhUMVpzeFlCWE1rSTh4X3VBMEdNd2hhdHFIaEJrbkFEXzFPdVZnckVHem9zUHo4SVpxMjU2Y2ZRbzJzZnJTa3FSaHVxUXlETWlFQVJFUE9rVko4ODRhWXVDaXF4VGhmMmptOThheG43REhZUmxuOVJoTVZSRk5tODBienBXSHdIVlAzMHRhaVlmMkI?oc=5",
+     "time": "2026-12-02T05:37:40+00:00"
+    },
+    {
+     "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-rocket-lab-stock-033302102.html",
+     "time": "2026-12-02T03:33:02+00:00"
+    },
+    {
+     "title": "Tesla Stock (TSLA) Rises 2.6% on Reports of a SpaceX Merger (Dec 1)",
+     "source": "Gotrade",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52bWZiNVh1Z0VLSUFJMVB1Z0lqRGh6cHFSNXk3UDEyNTFTOWxjbkpPQmZrcHN0eFk4WG81a3h6M2xId0pKbko5RTlfWjR5cGNpbWxvVVZObUlZNG9VYkhqMGJkSVFNY2ZRMjlleG1YVG5JYzJvdmZZOGlLekdyQQ?oc=5",
+     "time": "2026-12-02T03:30:00+00:00"
+    },
+    {
+     "title": "‘China Doesn’t Operate That Way’: Daniel Newman Reacts to Jensen Huang’s Warning, Says Beijing Didn’t Skip EVs Over Tesla, Won’t Skip AI Over Nvidia",
+     "source": "Benzinga",
+     "link": "https://finance.yahoo.com/technology/ai/articles/china-doesn-t-operate-way-032154968.html",
+     "time": "2026-12-02T03:21:54+00:00"
+    }
+   ],
+   "plan": {
+    "level": 425.66,
+    "risk": 9.5,
+    "atr": 18.9945,
+    "stop": 416.16,
+    "target": 435.16,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 424.46
+   },
+   "daily": {
+    "dates": [
+     "2026-10-20",
+     "2026-10-21",
+     "2026-10-22",
+     "2026-10-23",
+     "2026-10-26",
+     "2026-10-27",
+     "2026-10-28",
+     "2026-10-29",
+     "2026-10-30",
+     "2026-11-02",
+     "2026-11-03",
+     "2026-11-04",
+     "2026-11-05",
+     "2026-11-06",
+     "2026-11-09",
+     "2026-11-10",
+     "2026-11-11",
+     "2026-11-12",
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01"
+    ],
+    "close": [
+     373.71,
+     386.47,
+     374.58,
+     372.22,
+     391.62,
+     407.46,
+     404.22,
+     403.3,
+     399.81,
+     403.82,
+     398.5,
+     385.19,
+     343.69,
+     358.22,
+     378.05,
+     379.78,
+     390.84,
+     397.45,
+     390.22,
+     379.74,
+     380.11,
+     383.72,
+     374.41,
+     345.82,
+     385.46,
+     384.68,
+     380.14,
+     400.0,
+     413.73,
+     424.46
+    ],
+    "high": [
+     377.59,
+     388.84,
+     388.86,
+     377.32,
+     397.27,
+     408.45,
+     410.85,
+     406.98,
+     404.22,
+     414.23,
+     406.5,
+     392.04,
+     374.3,
+     363.84,
+     382.2,
+     380.0,
+     395.43,
+     401.22,
+     404.4,
+     389.8,
+     382.84,
+     389.27,
+     393.6,
+     373.88,
+     393.83,
+     390.09,
+     383.73,
+     401.18,
+     417.0,
+     425.66
+    ],
+    "low": [
+     363.64,
+     380.51,
+     373.71,
+     365.27,
+     383.73,
+     395.25,
+     397.18,
+     400.5,
+     387.52,
+     397.61,
+     396.53,
+     375.5,
+     338.15,
+     347.6,
+     360.02,
+     370.4,
+     386.35,
+     385.2,
+     385.83,
+     375.63,
+     374.13,
+     378.36,
+     370.81,
+     344.33,
+     371.95,
+     375.5,
+     357.64,
+     384.66,
+     404.11,
+     413.13
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "9:50",
+     "bars": 73,
+     "target": 0.238,
+     "stop": 0.1962,
+     "neither": 0.5658,
+     "green": 0.5158,
+     "avgR": 0.0356,
+     "closeMedian": 425.5435,
+     "closeP5": 418.8179,
+     "closeP95": 432.3446,
+     "verdict": [
+      "손익분기 근처: 한쪽에 닿은 경우 중 목표가 먼저 55% (손익분기 50%).",
+      "리플레이의 57%는 청산 시각까지 어느 쪽에도 닿지 않아, 마감 직전 가격이 결과를 정합니다."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 7,
+     "target": 0,
+     "stop": 3,
+     "neither": 4,
+     "avgR": -0.3335,
+     "trades": [
+      {
+       "date": "2026-09-23",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-10-09",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-10-26",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.3197
+      },
+      {
+       "date": "2026-10-27",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": 0.5696
+      },
+      {
+       "date": "2026-11-02",
+       "entryTime": "10:45",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-11-30",
+       "entryTime": "13:40",
+       "outcome": "close",
+       "r": -0.0826
+      },
+      {
+       "date": "2026-12-01",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": 0.4981
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 3,
+    "limitedBy": "현금",
+    "entry": 425.66,
+    "stop": 416.16,
+    "target": 435.16,
+    "cost": 1276.98,
+    "lossAtStop": 28.5,
+    "gainAtTarget": 28.5,
+    "paper": true
+   },
+   "result": null
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc.",
+   "sector": "Communication Services",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "GOOGL",
+    "close": 299.98,
+    "change": 0.0163,
+    "priorHigh": 298.7,
+    "breakout": 0.0043,
+    "volumeRatio": 1.0473,
+    "dollarVolume": 12522935540.6342,
+    "high20": 304.97
+   },
+   "others": [],
+   "earnings": "2027-02-03",
+   "news": [
+    {
+     "title": "Alphabet Share Price Gains Over 9% in Two Sessions as Google Eyes More AI Chip Partnerships",
+     "source": "Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzdKd3loUnZyT2VrSktvdF95Q0pmYUZYSnp1TlpmREgxUi1VSjhFck0ydnR2VEpxTU5TbS1sR0dUR1FIX0E1TUxXTEdnWkRUMG55cEJTY3VzUF9GUzcwR0VUdnF3ZkNsUjYwQmtlMEtJclVSdjNhTko3R1o3cTdaRGFOeU9mdm1hY1ktN0VGdloyUFhQcVBaTnVHWUZGZ1ZQdHYya2wzNVR4WkdpaEJlYWtXRU1ieFRnSnFzc0Y1bU53VTFxb2d3OGJnSQ?oc=5",
+     "time": "2026-12-02T11:42:56+00:00"
+    },
+    {
+     "title": "Baird Adjusts Price Target on Alphabet to $383 From $380",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-price-target-alphabet-103915090.html",
+     "time": "2026-12-02T10:39:15+00:00"
+    },
+    {
+     "title": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-alphabet-oracle-meta-platforms-102602821.html",
+     "time": "2026-12-02T10:26:02+00:00"
+    },
+    {
+     "title": "Cathie Wood Just Bought $8 Million of Alphabet",
+     "source": "TIKR",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-bought-8-091622735.html",
+     "time": "2026-12-02T09:16:22+00:00"
+    },
+    {
+     "title": "Alphabet Shares Hold Near $296 as GOOGL Tests $301.71 Resistance",
+     "source": "www.tokenpost.com",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZGNyUlJZUjRCVnpCekdfNDUycTlnWXA3cGNpUFRHSmJjWi1SQUUtak43R3dJeF9Kd2dkcldrZXdRczJKYllhZ3JLTEIwb0V2Yng5dXNYVjlSQQ?oc=5",
+     "time": "2026-12-02T08:18:08+00:00"
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights NVIDIA, BILL, Unity Software, Alphabet and Ubiquiti",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-081500309.html",
+     "time": "2026-12-02T08:15:00+00:00"
+    },
+    {
+     "title": "Is Gemini Neon Behind Alphabet's (NASDAQ:GOOGL) Sharp Share Gain?",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUE5YbmpUd1FhbmJyZW9wUktrdllJSzdtSHVFbElEWkMyT2ZaY19acjVjd2NJSGN3aTN2Yk9wRVh3dzJhbGNVbmpfcm5QRnF5OEJOeFJUS2QxOUFaSUhVV2c3V0tfNHNtUjVtOHRBblVIbmdVS0IwUzNaRk93bTExTDRwMXhjLTdYekU3RGdkS3BoMEY3WXZVZXcxRHJkTEUxMmhXa0JhSEFEeEd3VlE?oc=5",
+     "time": "2026-12-02T07:20:00+00:00"
+    },
+    {
+     "title": "Alphabet Shares Hold Monday’s Rally: What Investors Face This Week",
+     "source": "Around Prague",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb1ZMZFQyamxIOWpGRG9YT1hCaUY3UXpEMFlzWVRYOXo5djZtMl9LSnRkTHFTWWVlVk1vNTNKNTl0ckVNSVFfUmoxcHczY091YzZyQ29ScGFUMW5XRkJlWW1vajdNR2dhUV8tMy1hZ1pwZTNvM1h1NU9wcnJyLWtsVy1SdjhETXBqZmROMlNBcHJVVk1uYkxmSWtSYy10d21T?oc=5",
+     "time": "2026-12-02T00:41:42+00:00"
+    }
+   ],
+   "plan": {
+    "level": 304.97,
+    "risk": 5.99,
+    "atr": 11.9813,
+    "stop": 298.98,
+    "target": 310.96,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 299.98
+   },
+   "daily": {
+    "dates": [
+     "2026-10-20",
+     "2026-10-21",
+     "2026-10-22",
+     "2026-10-23",
+     "2026-10-26",
+     "2026-10-27",
+     "2026-10-28",
+     "2026-10-29",
+     "2026-10-30",
+     "2026-11-02",
+     "2026-11-03",
+     "2026-11-04",
+     "2026-11-05",
+     "2026-11-06",
+     "2026-11-09",
+     "2026-11-10",
+     "2026-11-11",
+     "2026-11-12",
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01"
+    ],
+    "close": [
+     340.28,
+     334.76,
+     324.22,
+     320.21,
+     316.8,
+     320.58,
+     324.89,
+     283.82,
+     279.84,
+     278.99,
+     280.03,
+     288.93,
+     282.57,
+     284.78,
+     288.15,
+     287.38,
+     293.45,
+     298.7,
+     295.77,
+     283.72,
+     280.2,
+     282.44,
+     272.66,
+     265.29,
+     282.1,
+     279.05,
+     273.1,
+     274.96,
+     295.16,
+     299.98
+    ],
+    "high": [
+     344.77,
+     337.27,
+     331.43,
+     324.53,
+     321.48,
+     323.88,
+     326.41,
+     288.33,
+     283.14,
+     287.0,
+     281.61,
+     296.49,
+     295.6,
+     290.49,
+     296.33,
+     292.02,
+     295.74,
+     302.56,
+     304.97,
+     294.14,
+     284.09,
+     284.97,
+     295.43,
+     283.15,
+     285.14,
+     281.78,
+     273.62,
+     279.58,
+     296.0,
+     301.68
+    ],
+    "low": [
+     338.36,
+     330.38,
+     322.0,
+     320.18,
+     316.6,
+     316.86,
+     322.66,
+     280.36,
+     276.92,
+     278.8,
+     277.2,
+     283.4,
+     277.07,
+     284.59,
+     288.01,
+     285.68,
+     289.48,
+     293.69,
+     293.44,
+     282.96,
+     278.46,
+     279.69,
+     272.36,
+     264.22,
+     275.36,
+     276.03,
+     262.73,
+     270.03,
+     278.3,
+     294.55
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "9:50",
+     "bars": 73,
+     "target": 0.1089,
+     "stop": 0.1994,
+     "neither": 0.6917,
+     "green": 0.3897,
+     "avgR": -0.1586,
+     "closeMedian": 304.2555,
+     "closeP5": 300.3518,
+     "closeP95": 308.863,
+     "verdict": [
+      "손절가 쪽으로 기울어짐: 목표가 먼저 35% vs 손익분기 50%.",
+      "리플레이의 69%는 청산 시각까지 어느 쪽에도 닿지 않아, 마감 직전 가격이 결과를 정합니다."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 2,
+     "target": 0,
+     "stop": 2,
+     "neither": 0,
+     "avgR": -1.0,
+     "trades": [
+      {
+       "date": "2026-09-18",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-09-22",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 5,
+    "limitedBy": "현금",
+    "entry": 304.97,
+    "stop": 298.98,
+    "target": 310.96,
+    "cost": 1524.85,
+    "lossAtStop": 29.95,
+    "gainAtTarget": 29.95,
+    "paper": true
+   },
+   "result": null
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms, Inc.",
+   "sector": "Communication Services",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "META",
+    "close": 647.97,
+    "change": 0.0229,
+    "priorHigh": 641.69,
+    "breakout": 0.0098,
+    "volumeRatio": 0.8767,
+    "dollarVolume": 9652743856.5674,
+    "high20": 652.55
+   },
+   "others": [],
+   "earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "Evercore’s Mark Mahaney Sees Meta’s Muse Adding “At Least $45 Billion” a Year Starting in 2030. Here’s What It Takes",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeEFCZlRLTlh0RmREU3NPRVRMcWJmVmMteTRRTmp5c2dZdUZEaVpjTS1FdWJqcTgyRVVaRUNGSDV5NE5wREV2ZHMzQ3hFNzNHZzZ0bHpxMi1VNVNRczZTTWFPMGRjX1NiYkZhclVzbWpLQmFLUnZnLVI4QUtvQVBnNERBS0VkRFpqcWFmQXRpSF9GQ3ZnMlFzYnJDYWtOWDR4MGw0NU9SRWUyOGl4NzdwNE9Ob0ZNWWN1RnJkOXlTMEhDVmtOTXotZVVPeGYzQjJNTjlPRF9VcVhjeHdXR0htTWNyQjFKQUxJLTY2NDVBT0xYMmNZLWVRYXNiVWpqenpDN0s5bTdOWQ?oc=5",
+     "time": "2026-12-02T11:56:28+00:00"
+    },
+    {
+     "title": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-alphabet-oracle-meta-platforms-102602821.html",
+     "time": "2026-12-02T10:26:02+00:00"
+    },
+    {
+     "title": "Reddit (RDDT) vs. META and PINS: Can Reddit Turn Its Loyal User Base Into a Sustainable Growth Engine?",
+     "source": "Insider Monkey",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-rddt-vs-meta-pins-093721159.html",
+     "time": "2026-12-02T09:37:21+00:00"
+    },
+    {
+     "title": "Meta Platforms stock slips to EUR 590.70, down 1.34%",
+     "source": "ad-hoc-news.de",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU2Z0Mm5SVm9NQXAxcHp4WWlaa2ozQzczVy1WWTJ4b01vMVRtclR5V0ZjQlFlZzlId2hwOEg5eHgwdUw2Ty0wRGhCMDB0YS1mY2N3V1g5LXMwRDF6Z0wzLXpBNm5Ua0lpYi1tQjBsaEV2ZHlCZTlTTFVtYjgxRk5oUnljQzdxV1pUdUlZeDlfSTBBOXlMYTdldE1FbDloRlFnQUE2YWpLNG5XNjZJ?oc=5",
+     "time": "2026-12-02T07:09:30+00:00"
+    },
+    {
+     "title": "Meta Platforms (NASDAQ:META) Stock Jumps 2.3% Following Analyst Upgrade",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZHhDYnFkR0lHN1hacWQyUFZVWGkzeXpObFRvNWI1ekVzNDlpazR0Y1hHMDNaOWRRWGZ1OE1fVVJQWWtIMEdVOWhSZXk3cE9ONDJuTUlVaGtIT2luZUw2WHo4NE5YalBULU1iUFJ4ZmRfZ0JxelphUkRnV1ZjbDVVaG1GUTYxby01OUYxRjA2SnJBNEVmMUE4VnJpLVNGUjU5bnpibGlPUE41dDZzbHlaVmRIOXFXVko4WFBXUld4RGZ2NXVZSkE?oc=5",
+     "time": "2026-12-01T22:13:25+00:00"
+    },
+    {
+     "title": "Meta Platforms Stock Rises as Scotiabank Upgrades to Buy, Says “Risk/Reward Has Changed”",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUnpuUVUxLVJYZ1NQWjdwajY0Z0hWZVo1UkFhSTQ4d2RTQ2ZMTFdRSGwxM3dkZ2VpVkVnVTJxZ2xBaklfV0VjQ2owNnVhYjFlUlZXYXZMaTNaaUFndUxjZm1vUmR1V0xBczYxdmRiUmxUcHlmRF83dXJ6Q0dwWkQtcFlxaE5tV2tMNjJWYWgzY2pjOEFmQTdDWktxeUVPdjZ2SkRSbTRKeFE0bHZpemFSY1BFcDZ6Zw?oc=5",
+     "time": "2026-12-01T21:58:58+00:00"
+    },
+    {
+     "title": "Meta’s $299 Muse Charm Goes on Sale as Daily AI Users More Than Double",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3V3ZDV0N0VfR1RwSERXN1MwbTFsMlRnMWEwNW1QN1dFdjd3SE5Cang4aWZGYTRJS0xGWUJzT0ZMXzdibmVESFNZbmY5SEwzMEVhVHpzSzQtR3Q2YUUyR21ER0prTlQ1M3FHc2ZRZHJ6UnlRT19ZOEhoZ0xiUC1ZQ0dZdnpPQlpBcXNVdE5lbTg3RWR5UXdBeFIxOFVWYUk?oc=5",
+     "time": "2026-12-01T20:08:27+00:00"
+    },
+    {
+     "title": "Meta Stocks Gain 2.05% as Scotiabank Upgrade Lifts Target to $750",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXp2cDlfNGxEMm94SktDanJ0UUhCOFd3UlNCUG13NnByVWJqTGs5N242dHUxXy1aR3JmNFBTQWxpUUxFWDNXQV9QUDBmS3FSX0Y5YzNldC14dG5WNmt0aU9PS2M0VFlKbXpmcW52cTlzLTJlU3o2aDFPMVloNU5GaC1UVTZuczNLaUpScGRtNk9zQlJYT25Qb3F4Ni1YT3FlQkw0UlJEOEVGcWs1Z2xvOVRQYjJ5OHY2eThSbXR2TEw?oc=5",
+     "time": "2026-12-01T19:47:53+00:00"
+    }
+   ],
+   "plan": {
+    "level": 652.55,
+    "risk": 12.38,
+    "atr": 24.7592,
+    "stop": 640.17,
+    "target": 664.93,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 647.97
+   },
+   "daily": {
+    "dates": [
+     "2026-10-20",
+     "2026-10-21",
+     "2026-10-22",
+     "2026-10-23",
+     "2026-10-26",
+     "2026-10-27",
+     "2026-10-28",
+     "2026-10-29",
+     "2026-10-30",
+     "2026-11-02",
+     "2026-11-03",
+     "2026-11-04",
+     "2026-11-05",
+     "2026-11-06",
+     "2026-11-09",
+     "2026-11-10",
+     "2026-11-11",
+     "2026-11-12",
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01"
+    ],
+    "close": [
+     694.25,
+     697.52,
+     648.85,
+     642.62,
+     630.56,
+     620.19,
+     612.49,
+     624.52,
+     614.99,
+     606.73,
+     621.03,
+     630.0,
+     605.08,
+     610.15,
+     641.37,
+     641.39,
+     628.77,
+     623.61,
+     641.69,
+     626.41,
+     618.87,
+     616.38,
+     596.22,
+     560.84,
+     597.6,
+     589.82,
+     609.89,
+     628.96,
+     633.47,
+     647.97
+    ],
+    "high": [
+     696.51,
+     713.22,
+     681.07,
+     648.04,
+     647.69,
+     628.46,
+     624.42,
+     634.68,
+     626.37,
+     621.69,
+     624.84,
+     643.09,
+     634.99,
+     625.6,
+     647.25,
+     647.28,
+     648.45,
+     630.32,
+     643.91,
+     640.7,
+     627.48,
+     620.81,
+     630.06,
+     588.69,
+     602.46,
+     600.32,
+     611.06,
+     636.62,
+     641.85,
+     652.55
+    ],
+    "low": [
+     681.05,
+     689.68,
+     639.69,
+     633.27,
+     627.8,
+     619.21,
+     609.0,
+     616.8,
+     610.13,
+     606.41,
+     610.1,
+     624.5,
+     583.8,
+     606.66,
+     630.0,
+     635.5,
+     627.97,
+     618.92,
+     624.79,
+     620.14,
+     613.51,
+     610.3,
+     595.78,
+     558.68,
+     579.78,
+     584.26,
+     567.75,
+     620.8,
+     621.8,
+     631.79
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "10:05",
+     "bars": 70,
+     "target": 0.2351,
+     "stop": 0.2427,
+     "neither": 0.5222,
+     "green": 0.4678,
+     "avgR": -0.039,
+     "closeMedian": 651.7392,
+     "closeP5": 643.2474,
+     "closeP95": 660.8456,
+     "verdict": [
+      "손익분기 근처: 한쪽에 닿은 경우 중 목표가 먼저 49% (손익분기 50%).",
+      "리플레이의 52%는 청산 시각까지 어느 쪽에도 닿지 않아, 마감 직전 가격이 결과를 정합니다."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 11,
+     "target": 2,
+     "stop": 3,
+     "neither": 6,
+     "avgR": -0.0738,
+     "trades": [
+      {
+       "date": "2026-09-08",
+       "entryTime": "10:05",
+       "outcome": "close",
+       "r": -0.3834
+      },
+      {
+       "date": "2026-09-09",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": 0.7228
+      },
+      {
+       "date": "2026-09-10",
+       "entryTime": "10:40",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-09-14",
+       "entryTime": "13:05",
+       "outcome": "close",
+       "r": 0.2333
+      },
+      {
+       "date": "2026-09-15",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": 0.016
+      },
+      {
+       "date": "2026-09-16",
+       "entryTime": "9:55",
+       "outcome": "close",
+       "r": -0.4208
+      },
+      {
+       "date": "2026-09-21",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-09-22",
+       "entryTime": "12:00",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-09-23",
+       "entryTime": "9:55",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-09-24",
+       "entryTime": "10:10",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-01",
+       "entryTime": "10:45",
+       "outcome": "close",
+       "r": 0.0202
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 2,
+    "limitedBy": "현금",
+    "entry": 652.55,
+    "stop": 640.17,
+    "target": 664.93,
+    "cost": 1305.1,
+    "lossAtStop": 24.76,
+    "gainAtTarget": 24.76,
+    "paper": true
+   },
+   "result": null
+  }
+ ]
+}

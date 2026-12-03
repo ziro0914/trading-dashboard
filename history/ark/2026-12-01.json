@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-01",
+ "buy": [
+  {
+   "ticker": "HOOD",
+   "company": "Robinhood Markets, Inc.",
+   "shares": 82708,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet Inc.",
+   "shares": 27177,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "SPCX",
+   "company": "Space Exploration Technologies Corp",
+   "shares": 24458,
+   "funds": [
+    "ARKW"
+   ]
+  },
+  {
+   "ticker": "BEAM",
+   "company": "Beam Therapeutics Inc.",
+   "shares": 11587,
+   "funds": [
+    "ARKK",
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "TWST",
+   "company": "Twist Bioscience Corporation",
+   "shares": 4847,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 2500,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 2133,
+   "funds": [
+    "ARKG"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 43566,
+   "funds": [
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "KSPI",
+   "company": "Kaspi.kz AO",
+   "shares": 36432,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "ILMN",
+   "company": "Illumina, Inc.",
+   "shares": 19285,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "CRWD",
+   "company": "CrowdStrike Holdings, Inc.",
+   "shares": 18709,
+   "funds": [
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "NET",
+   "company": "Cloudflare, Inc.",
+   "shares": 13623,
+   "funds": [
+    "ARKW"
+   ]
+  },
+  {
+   "ticker": "TSLA",
+   "company": "Tesla Inc",
+   "shares": 8008,
+   "funds": [
+    "ARKW"
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA Corporation",
+   "shares": 2500,
+   "funds": [
+    "ARKF"
+   ]
+  }
+ ]
+}

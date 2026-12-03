@@ -1,0 +1,168 @@
+{
+ "start": "2026-12-02",
+ "end": "2026-12-02",
+ "netBuy": [
+  {
+   "isin": "US03703U1079",
+   "name": "ANTHROPIC PBC CL. A O.N.",
+   "buy": 56592596.0,
+   "sell": 9678266.0,
+   "net": 46914330.0,
+   "ticker": "ANT"
+  },
+  {
+   "isin": "US67066G1040",
+   "name": "NVIDIA CORP",
+   "buy": 48937942.0,
+   "sell": 16706542.0,
+   "net": 32231399.0,
+   "ticker": "NVDA"
+  },
+  {
+   "isin": "US0231351067",
+   "name": "AMAZON.COM INC",
+   "buy": 35693331.0,
+   "sell": 3558110.0,
+   "net": 32135221.0,
+   "ticker": "AMZN"
+  },
+  {
+   "isin": "US30303M1027",
+   "name": "META PLATFORMS INC CL A",
+   "buy": 28084328.0,
+   "sell": 1510947.0,
+   "net": 26573381.0,
+   "ticker": "META"
+  },
+  {
+   "isin": "US6974351057",
+   "name": "PALO ALTO NETWORKS INC",
+   "buy": 21177921.0,
+   "sell": 747154.0,
+   "net": 20430767.0,
+   "ticker": "PANW"
+  },
+  {
+   "isin": "US25461H2913",
+   "name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+   "buy": 18382292.0,
+   "sell": 3047487.0,
+   "net": 15334805.0,
+   "ticker": "SOXS"
+  },
+  {
+   "isin": "US03831W1080",
+   "name": "APPLOVIN CL A ORD",
+   "buy": 14808998.0,
+   "sell": 387000.0,
+   "net": 14421998.0,
+   "ticker": "APP"
+  },
+  {
+   "isin": "US80004C2008",
+   "name": "SNDSK CRP ORD WI",
+   "buy": 17925862.0,
+   "sell": 4394181.0,
+   "net": 13531682.0,
+   "ticker": "SNDK"
+  },
+  {
+   "isin": "US02079K3059",
+   "name": "ALPHABET INC CL A",
+   "buy": 26064790.0,
+   "sell": 12658444.0,
+   "net": 13406347.0,
+   "ticker": "GOOGL"
+  },
+  {
+   "isin": "US74347X8314",
+   "name": "PROSHARES ULTRAPRO QQQ ETF",
+   "buy": 23153896.0,
+   "sell": 10152118.0,
+   "net": 13001778.0,
+   "ticker": "TQQQ"
+  }
+ ],
+ "netSell": [
+  {
+   "isin": "US25459W4583",
+   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+   "buy": 24643592.0,
+   "sell": 197665966.0,
+   "net": -173022374.0,
+   "ticker": "SOXL"
+  },
+  {
+   "isin": "US78464A4748",
+   "name": "SPDR PORTFOLIO SHORT TERM CORPORATE BOND ETF",
+   "buy": 2911.0,
+   "sell": 24918556.0,
+   "net": -24915645.0,
+   "ticker": "SPSB"
+  },
+  {
+   "isin": "US88160R1014",
+   "name": "TESLA INC",
+   "buy": 21635057.0,
+   "sell": 46374866.0,
+   "net": -24739809.0,
+   "ticker": "TSLA"
+  },
+  {
+   "isin": "US84615Q1031",
+   "name": "SPACE EXPLORATION TECHN-CL A",
+   "buy": 12037772.0,
+   "sell": 26910787.0,
+   "net": -14873015.0,
+   "ticker": "SPCX"
+  },
+  {
+   "isin": "US25460G2865",
+   "name": "DIREXION DAILY TSLA BULL 2X SHARES",
+   "buy": 803053.0,
+   "sell": 13030535.0,
+   "net": -12227482.0,
+   "ticker": "TSLL"
+  },
+  {
+   "isin": "US22788C1053",
+   "name": "CROWDSTRIKE HOLDINGS CL A ORD",
+   "buy": 3092380.0,
+   "sell": 14984933.0,
+   "net": -11892553.0,
+   "ticker": "CRWD"
+  },
+  {
+   "isin": "US25461A3876",
+   "name": "DIREXION SHARES ETF TRUST DAILY MSCI SOUTH KOREA BULL SPLR 970211833 US25459Y5208",
+   "buy": 4102165.0,
+   "sell": 13765006.0,
+   "net": -9662841.0,
+   "ticker": "KORU"
+  },
+  {
+   "isin": "US46152A6689",
+   "name": "TRADR 2X LONG SNDK DAILY ETF",
+   "buy": 719039.0,
+   "sell": 9696250.0,
+   "net": -8977211.0,
+   "ticker": "SNXX"
+  },
+  {
+   "isin": "US46436E7186",
+   "name": "ISHARES 0-3 MONTH TREASURY BOND ETF",
+   "buy": 11090294.0,
+   "sell": 18041387.0,
+   "net": -6951093.0,
+   "ticker": "SGOV"
+  },
+  {
+   "isin": "US4642875235",
+   "name": "ISHARES SEMICONDUCTOR ETF",
+   "buy": 7651480.0,
+   "sell": 13447054.0,
+   "net": -5795575.0,
+   "ticker": "SOXX"
+  }
+ ]
+}

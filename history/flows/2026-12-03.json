@@ -1,0 +1,168 @@
+{
+ "start": "2026-12-03",
+ "end": "2026-12-03",
+ "netBuy": [
+  {
+   "isin": "US25461H2913",
+   "name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+   "buy": 108457329.0,
+   "sell": 16247689.0,
+   "net": 92209640.0,
+   "ticker": "SOXS"
+  },
+  {
+   "isin": "US67066G1040",
+   "name": "NVIDIA CORP",
+   "buy": 71128171.0,
+   "sell": 14315019.0,
+   "net": 56813152.0,
+   "ticker": "NVDA"
+  },
+  {
+   "isin": "US46436E7186",
+   "name": "ISHARES 0-3 MONTH TREASURY BOND ETF",
+   "buy": 45763079.0,
+   "sell": 2882275.0,
+   "net": 42880803.0,
+   "ticker": "SGOV"
+  },
+  {
+   "isin": "US03703U1079",
+   "name": "ANTHROPIC PBC CL. A O.N.",
+   "buy": 39133007.0,
+   "sell": 6274802.0,
+   "net": 32858206.0,
+   "ticker": "ANT"
+  },
+  {
+   "isin": "US30303M1027",
+   "name": "META PLATFORMS INC CL A",
+   "buy": 39834911.0,
+   "sell": 8798315.0,
+   "net": 31036596.0,
+   "ticker": "META"
+  },
+  {
+   "isin": "US4642875235",
+   "name": "ISHARES SEMICONDUCTOR ETF",
+   "buy": 22851140.0,
+   "sell": 4768111.0,
+   "net": 18083029.0,
+   "ticker": "SOXX"
+  },
+  {
+   "isin": "US6974351057",
+   "name": "PALO ALTO NETWORKS INC",
+   "buy": 16866967.0,
+   "sell": 1172084.0,
+   "net": 15694883.0,
+   "ticker": "PANW"
+  },
+  {
+   "isin": "US18915M1071",
+   "name": "CLOUDFLARE INC",
+   "buy": 13679590.0,
+   "sell": 125328.0,
+   "net": 13554262.0,
+   "ticker": "NET"
+  },
+  {
+   "isin": "US98956A1051",
+   "name": "ZETA GLOBAL HOLDINGS CORP CL A",
+   "buy": 12413426.0,
+   "sell": 48381.0,
+   "net": 12365045.0,
+   "ticker": "ZETA"
+  },
+  {
+   "isin": "US5738741041",
+   "name": "MARVELL TECHNOLOGY INC",
+   "buy": 13956975.0,
+   "sell": 2237842.0,
+   "net": 11719133.0,
+   "ticker": "MRVL"
+  }
+ ],
+ "netSell": [
+  {
+   "isin": "US25459W4583",
+   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+   "buy": 38047252.0,
+   "sell": 173865821.0,
+   "net": -135818569.0,
+   "ticker": "SOXL"
+  },
+  {
+   "isin": "US88160R1014",
+   "name": "TESLA INC",
+   "buy": 5038516.0,
+   "sell": 54713692.0,
+   "net": -49675176.0,
+   "ticker": "TSLA"
+  },
+  {
+   "isin": "US25460G2865",
+   "name": "DIREXION DAILY TSLA BULL 2X SHARES",
+   "buy": 598997.0,
+   "sell": 14528550.0,
+   "net": -13929553.0,
+   "ticker": "TSLL"
+  },
+  {
+   "isin": "US5949181045",
+   "name": "MICROSOFT CORP",
+   "buy": 10491837.0,
+   "sell": 22483434.0,
+   "net": -11991597.0,
+   "ticker": "MSFT"
+  },
+  {
+   "isin": "US0231351067",
+   "name": "AMAZON.COM INC",
+   "buy": 10002587.0,
+   "sell": 17444302.0,
+   "net": -7441715.0,
+   "ticker": "AMZN"
+  },
+  {
+   "isin": "US11135F1012",
+   "name": "BROADCOM INC EXOF 005644980 SG9999014823",
+   "buy": 7325038.0,
+   "sell": 14210954.0,
+   "net": -6885916.0,
+   "ticker": "AVGO"
+  },
+  {
+   "isin": "KYG6S38M1318",
+   "name": "OHMYHOME LIMITED SPLR 2642417553002 KYG6S38M1235",
+   "buy": 143228.0,
+   "sell": 6814078.0,
+   "net": -6670850.0,
+   "ticker": "OMH"
+  },
+  {
+   "isin": "US0937121079",
+   "name": "BLOOM ENERGY CORP CL A",
+   "buy": 4204261.0,
+   "sell": 9930149.0,
+   "net": -5725888.0,
+   "ticker": "BE"
+  },
+  {
+   "isin": "US74347X8314",
+   "name": "PROSHARES ULTRAPRO QQQ ETF",
+   "buy": 10731866.0,
+   "sell": 16085679.0,
+   "net": -5353813.0,
+   "ticker": "TQQQ"
+  },
+  {
+   "isin": "US25461A3876",
+   "name": "DIREXION SHARES ETF TRUST DAILY MSCI SOUTH KOREA BULL SPLR 970211833 US25459Y5208",
+   "buy": 3169783.0,
+   "sell": 8511624.0,
+   "net": -5341841.0,
+   "ticker": "KORU"
+  }
+ ]
+}

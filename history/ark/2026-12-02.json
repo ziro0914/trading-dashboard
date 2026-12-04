@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-02",
+ "buy": [
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 597,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "TOST",
+   "company": "Toast, Inc.",
+   "shares": 24300,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 15461,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA Corporation",
+   "shares": 10605,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "CRWD",
+   "company": "CrowdStrike Holdings, Inc.",
+   "shares": 7437,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "ILMN",
+   "company": "Illumina, Inc.",
+   "shares": 2110,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "BYDDY",
+   "company": "BYD Company Limited",
+   "shares": 100,
+   "funds": [
+    "ARKQ"
+   ]
+  }
+ ]
+}

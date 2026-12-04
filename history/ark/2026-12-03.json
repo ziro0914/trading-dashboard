@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-03",
+ "buy": [
+  {
+   "ticker": "ARKB",
+   "company": "ARK 21Shares Bitcoin ETF",
+   "shares": 612137,
+   "funds": [
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "CRCL",
+   "company": "Circle Internet Group, Inc",
+   "shares": 285752,
+   "funds": [
+    "ARKK",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "COIN",
+   "company": "Coinbase Global, Inc.",
+   "shares": 134416,
+   "funds": [
+    "ARKK",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 18269,
+   "funds": [
+    "ARKG"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "NET",
+   "company": "Cloudflare, Inc.",
+   "shares": 57983,
+   "funds": [
+    "ARKK",
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 39703,
+   "funds": [
+    "ARKK",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "RBRK",
+   "company": "Rubrik, Inc.",
+   "shares": 25577,
+   "funds": [
+    "ARKW"
+   ]
+  },
+  {
+   "ticker": "CRWD",
+   "company": "CrowdStrike Holdings, Inc.",
+   "shares": 16355,
+   "funds": [
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "ILMN",
+   "company": "Illumina, Inc.",
+   "shares": 183,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

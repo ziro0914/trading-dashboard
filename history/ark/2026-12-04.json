@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-04",
+ "buy": [
+  {
+   "ticker": "BEAM",
+   "company": "Beam Therapeutics Inc.",
+   "shares": 6273,
+   "funds": [
+    "ARKG"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 27642,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "AMZN",
+   "company": "Amazon.com Inc",
+   "shares": 15382,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "NET",
+   "company": "Cloudflare, Inc.",
+   "shares": 10177,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 5900,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

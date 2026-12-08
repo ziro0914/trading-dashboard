@@ -1,0 +1,168 @@
+{
+ "start": "2026-12-07",
+ "end": "2026-12-07",
+ "netBuy": [
+  {
+   "isin": "US67066G1040",
+   "name": "NVIDIA CORP",
+   "buy": 153732963.0,
+   "sell": 7367802.0,
+   "net": 146365161.0,
+   "ticker": "NVDA"
+  },
+  {
+   "isin": "US03703U1079",
+   "name": "ANTHROPIC PBC CL. A O.N.",
+   "buy": 81113531.0,
+   "sell": 4525309.0,
+   "net": 76588221.0,
+   "ticker": "ANT"
+  },
+  {
+   "isin": "US25461H2913",
+   "name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+   "buy": 34380829.0,
+   "sell": 9544488.0,
+   "net": 24836341.0,
+   "ticker": "SOXS"
+  },
+  {
+   "isin": "US18915M1071",
+   "name": "CLOUDFLARE INC",
+   "buy": 23414699.0,
+   "sell": 214256.0,
+   "net": 23200443.0,
+   "ticker": "NET"
+  },
+  {
+   "isin": "US8334451098",
+   "name": "SNOWFLAKE INC",
+   "buy": 21235538.0,
+   "sell": 315590.0,
+   "net": 20919948.0,
+   "ticker": "SNOW"
+  },
+  {
+   "isin": "US92864M3016",
+   "name": "2X BITCOIN STRATEGY ETF",
+   "buy": 20514198.0,
+   "sell": 975783.0,
+   "net": 19538415.0,
+   "ticker": "BITX"
+  },
+  {
+   "isin": "US46090E1038",
+   "name": "INVESCO QQQ TRUST SRS 1 ETF",
+   "buy": 20941932.0,
+   "sell": 1601089.0,
+   "net": 19340842.0,
+   "ticker": "QQQ"
+  },
+  {
+   "isin": "US33734X8469",
+   "name": "FIRST TRUST NASDAQ CYBERSECURITY ETF",
+   "buy": 18817370.0,
+   "sell": 31164.0,
+   "net": 18786207.0,
+   "ticker": "CIBR"
+  },
+  {
+   "isin": "US5951121038",
+   "name": "MICRON TECHNOLOGY INC",
+   "buy": 32449201.0,
+   "sell": 14500862.0,
+   "net": 17948339.0,
+   "ticker": "MU"
+  },
+  {
+   "isin": "US92864M7983",
+   "name": "VOLATILITY SHARES TRUST 2X ETHER ETF NEW SPLR 974476707 US92864M4006",
+   "buy": 14080205.0,
+   "sell": 953924.0,
+   "net": 13126281.0,
+   "ticker": "ETHU"
+  }
+ ],
+ "netSell": [
+  {
+   "isin": "US25459W4583",
+   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+   "buy": 31804500.0,
+   "sell": 286352550.0,
+   "net": -254548050.0,
+   "ticker": "SOXL"
+  },
+  {
+   "isin": "US5949181045",
+   "name": "MICROSOFT CORP",
+   "buy": 1278328.0,
+   "sell": 104572519.0,
+   "net": -103294192.0,
+   "ticker": "MSFT"
+  },
+  {
+   "isin": "US88160R1014",
+   "name": "TESLA INC",
+   "buy": 3958686.0,
+   "sell": 42362552.0,
+   "net": -38403867.0,
+   "ticker": "TSLA"
+  },
+  {
+   "isin": "US0231351067",
+   "name": "AMAZON.COM INC",
+   "buy": 40059026.0,
+   "sell": 76633203.0,
+   "net": -36574177.0,
+   "ticker": "AMZN"
+  },
+  {
+   "isin": "US46222L1089",
+   "name": "IONQ INC. CL.A   DL- 0001",
+   "buy": 5623638.0,
+   "sell": 26040179.0,
+   "net": -20416540.0,
+   "ticker": "IONQ"
+  },
+  {
+   "isin": "US60770K1079",
+   "name": "MODERNA INC",
+   "buy": 757049.0,
+   "sell": 16002859.0,
+   "net": -15245810.0,
+   "ticker": "MRNA"
+  },
+  {
+   "isin": "US25461A3876",
+   "name": "DIREXION SHARES ETF TRUST DAILY MSCI SOUTH KOREA BULL SPLR 970211833 US25459Y5208",
+   "buy": 2883140.0,
+   "sell": 12696333.0,
+   "net": -9813193.0,
+   "ticker": "KORU"
+  },
+  {
+   "isin": "US25460G2865",
+   "name": "DIREXION DAILY TSLA BULL 2X SHARES",
+   "buy": 1734603.0,
+   "sell": 9525677.0,
+   "net": -7791075.0,
+   "ticker": "TSLL"
+  },
+  {
+   "isin": "US30260D1037",
+   "name": "FIGS INC CL A",
+   "buy": 65369.0,
+   "sell": 7563181.0,
+   "net": -7497812.0,
+   "ticker": "FIGS"
+  },
+  {
+   "isin": "US03831W1080",
+   "name": "APPLOVIN CL A ORD",
+   "buy": 293595.0,
+   "sell": 6860037.0,
+   "net": -6566441.0,
+   "ticker": "APP"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-07",
+ "buy": [
+  {
+   "ticker": "RXRX",
+   "company": "Recursion Pharmaceuticals, Inc.",
+   "shares": 341528,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave, Inc.",
+   "shares": 79427,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "SPCX",
+   "company": "Space Exploration Technologies Corp",
+   "shares": 61024,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "CBRS",
+   "company": "Cerebras Systems Inc",
+   "shares": 37261,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "Advanced Micro Devices, Inc.",
+   "shares": 18358,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 7244,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "BEAM",
+   "company": "Beam Therapeutics Inc.",
+   "shares": 4374,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "ARKY",
+   "company": "ARK Active Autocallable Income ETF",
+   "shares": 525000,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 93879,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "shares": 12771,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 11969,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "RBLX",
+   "company": "Roblox Corporation",
+   "shares": 11110,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "CRWD",
+   "company": "CrowdStrike Holdings, Inc.",
+   "shares": 2869,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "NET",
+   "company": "Cloudflare, Inc.",
+   "shares": 1939,
+   "funds": [
+    "ARKF"
+   ]
+  }
+ ]
+}

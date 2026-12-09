@@ -1,0 +1,168 @@
+{
+ "start": "2026-12-08",
+ "end": "2026-12-08",
+ "netBuy": [
+  {
+   "isin": "US25459W4583",
+   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+   "buy": 210936154.0,
+   "sell": 28229095.0,
+   "net": 182707059.0,
+   "ticker": "SOXL"
+  },
+  {
+   "isin": "US67066G1040",
+   "name": "NVIDIA CORP",
+   "buy": 113102373.0,
+   "sell": 20784646.0,
+   "net": 92317726.0,
+   "ticker": "NVDA"
+  },
+  {
+   "isin": "US03703U1079",
+   "name": "ANTHROPIC PBC CL. A O.N.",
+   "buy": 50035049.0,
+   "sell": 16070251.0,
+   "net": 33964798.0,
+   "ticker": "ANT"
+  },
+  {
+   "isin": "US0846707026",
+   "name": "BERKSHIRE HATHAWAY INC CL B",
+   "buy": 28372175.0,
+   "sell": 569741.0,
+   "net": 27802434.0,
+   "ticker": "BRK-B"
+  },
+  {
+   "isin": "US84615Q1031",
+   "name": "SPACE EXPLORATION TECHN-CL A",
+   "buy": 20817699.0,
+   "sell": 3082567.0,
+   "net": 17735132.0,
+   "ticker": "SPCX"
+  },
+  {
+   "isin": "US5951121038",
+   "name": "MICRON TECHNOLOGY INC",
+   "buy": 19235828.0,
+   "sell": 9654296.0,
+   "net": 9581533.0,
+   "ticker": "MU"
+  },
+  {
+   "isin": "US37954Y3844",
+   "name": "GLOBAL X CYBERSECURITY ETF",
+   "buy": 9228709.0,
+   "sell": 311308.0,
+   "net": 8917401.0,
+   "ticker": "BUG"
+  },
+  {
+   "isin": "US8334451098",
+   "name": "SNOWFLAKE INC",
+   "buy": 9235265.0,
+   "sell": 999040.0,
+   "net": 8236225.0,
+   "ticker": "SNOW"
+  },
+  {
+   "isin": "US11135F1012",
+   "name": "BROADCOM INC EXOF 005644980 SG9999014823",
+   "buy": 9831327.0,
+   "sell": 1616198.0,
+   "net": 8215129.0,
+   "ticker": "AVGO"
+  },
+  {
+   "isin": "US74347R2067",
+   "name": "PROSHARES ULTRA QQQ ETF",
+   "buy": 9661139.0,
+   "sell": 1723588.0,
+   "net": 7937551.0,
+   "ticker": "QLD"
+  }
+ ],
+ "netSell": [
+  {
+   "isin": "US0231351067",
+   "name": "AMAZON.COM INC",
+   "buy": 630882.0,
+   "sell": 105541005.0,
+   "net": -104910124.0,
+   "ticker": "AMZN"
+  },
+  {
+   "isin": "US25461H2913",
+   "name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+   "buy": 45929886.0,
+   "sell": 118996798.0,
+   "net": -73066912.0,
+   "ticker": "SOXS"
+  },
+  {
+   "isin": "US88160R1014",
+   "name": "TESLA INC",
+   "buy": 5722185.0,
+   "sell": 29533577.0,
+   "net": -23811392.0,
+   "ticker": "TSLA"
+  },
+  {
+   "isin": "US46222L1089",
+   "name": "IONQ INC. CL.A   DL- 0001",
+   "buy": 4779532.0,
+   "sell": 26938316.0,
+   "net": -22158785.0,
+   "ticker": "IONQ"
+  },
+  {
+   "isin": "US02079K3059",
+   "name": "ALPHABET INC CL A",
+   "buy": 5286797.0,
+   "sell": 23597431.0,
+   "net": -18310634.0,
+   "ticker": "GOOGL"
+  },
+  {
+   "isin": "US33734X8469",
+   "name": "FIRST TRUST NASDAQ CYBERSECURITY ETF",
+   "buy": 383318.0,
+   "sell": 13439394.0,
+   "net": -13056076.0,
+   "ticker": "CIBR"
+  },
+  {
+   "isin": "US0937121079",
+   "name": "BLOOM ENERGY CORP CL A",
+   "buy": 3929571.0,
+   "sell": 9595719.0,
+   "net": -5666148.0,
+   "ticker": "BE"
+  },
+  {
+   "isin": "US46090E1038",
+   "name": "INVESCO QQQ TRUST SRS 1 ETF",
+   "buy": 7644347.0,
+   "sell": 12735995.0,
+   "net": -5091649.0,
+   "ticker": "QQQ"
+  },
+  {
+   "isin": "US30303M1027",
+   "name": "META PLATFORMS INC CL A",
+   "buy": 3125937.0,
+   "sell": 8146085.0,
+   "net": -5020149.0,
+   "ticker": "META"
+  },
+  {
+   "isin": "US78392B2060",
+   "name": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS WI",
+   "buy": 2083336.0,
+   "sell": 6691668.0,
+   "net": -4608332.0,
+   "ticker": "SKHY"
+  }
+ ]
+}

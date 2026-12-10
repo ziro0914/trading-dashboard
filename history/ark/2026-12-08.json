@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-08",
+ "buy": [
+  {
+   "ticker": "XE",
+   "company": "X-Energy Inc",
+   "shares": 173040,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "BEAM",
+   "company": "Beam Therapeutics Inc.",
+   "shares": 112665,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "KTOS",
+   "company": "Kratos Defense & Security Solutions, Inc.",
+   "shares": 57088,
+   "funds": [
+    "ARKK",
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 45009,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "RKLB",
+   "company": "Rocket Lab Corp",
+   "shares": 42297,
+   "funds": [
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "Advanced Micro Devices, Inc.",
+   "shares": 25860,
+   "funds": [
+    "ARKK",
+    "ARKQ",
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "CRCL",
+   "company": "Circle Internet Group, Inc",
+   "shares": 21272,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "AVAV",
+   "company": "AeroVironment, Inc.",
+   "shares": 16637,
+   "funds": [
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "HOOD",
+   "company": "Robinhood Markets, Inc.",
+   "shares": 14429,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "COIN",
+   "company": "Coinbase Global, Inc.",
+   "shares": 10139,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "TSLA",
+   "company": "Tesla Inc",
+   "shares": 8154,
+   "funds": [
+    "ARKW"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 5066,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet Inc.",
+   "shares": 3547,
+   "funds": [
+    "ARKF"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "ETHQ.U",
+   "company": "3iQ Ether Staking ETF",
+   "shares": 100000,
+   "funds": [
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "SDGR",
+   "company": "Schrodinger Inc",
+   "shares": 45582,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA Corporation",
+   "shares": 37209,
+   "funds": [
+    "ARKQ",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 29497,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "RBRK",
+   "company": "Rubrik, Inc.",
+   "shares": 24819,
+   "funds": [
+    "ARKW"
+   ]
+  },
+  {
+   "ticker": "NET",
+   "company": "Cloudflare, Inc.",
+   "shares": 9836,
+   "funds": [
+    "ARKK",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "LHX",
+   "company": "L3Harris Technologies, Inc.",
+   "shares": 9493,
+   "funds": [
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "GRMN",
+   "company": "Garmin Ltd.",
+   "shares": 8347,
+   "funds": [
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "HEI",
+   "company": "HEICO Corporation",
+   "shares": 6445,
+   "funds": [
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 5796,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "CRWD",
+   "company": "CrowdStrike Holdings, Inc.",
+   "shares": 4463,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "shares": 3982,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

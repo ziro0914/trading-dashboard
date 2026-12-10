@@ -1,0 +1,168 @@
+{
+ "start": "2026-12-09",
+ "end": "2026-12-09",
+ "netBuy": [
+  {
+   "isin": "US25459W4583",
+   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+   "buy": 284477391.0,
+   "sell": 17303927.0,
+   "net": 267173463.0,
+   "ticker": "SOXL"
+  },
+  {
+   "isin": "US6974351057",
+   "name": "PALO ALTO NETWORKS INC",
+   "buy": 70107651.0,
+   "sell": 1512443.0,
+   "net": 68595207.0,
+   "ticker": "PANW"
+  },
+  {
+   "isin": "US88160R1014",
+   "name": "TESLA INC",
+   "buy": 74151473.0,
+   "sell": 12597568.0,
+   "net": 61553905.0,
+   "ticker": "TSLA"
+  },
+  {
+   "isin": "US67066G1040",
+   "name": "NVIDIA CORP",
+   "buy": 76828580.0,
+   "sell": 19161198.0,
+   "net": 57667382.0,
+   "ticker": "NVDA"
+  },
+  {
+   "isin": "US74347X8314",
+   "name": "PROSHARES ULTRAPRO QQQ ETF",
+   "buy": 25988498.0,
+   "sell": 8837843.0,
+   "net": 17150655.0,
+   "ticker": "TQQQ"
+  },
+  {
+   "isin": "US02079K3059",
+   "name": "ALPHABET INC CL A",
+   "buy": 20174317.0,
+   "sell": 8839625.0,
+   "net": 11334691.0,
+   "ticker": "GOOGL"
+  },
+  {
+   "isin": "US46222L1089",
+   "name": "IONQ INC. CL.A   DL- 0001",
+   "buy": 13729231.0,
+   "sell": 2914398.0,
+   "net": 10814833.0,
+   "ticker": "IONQ"
+  },
+  {
+   "isin": "US84615Q1031",
+   "name": "SPACE EXPLORATION TECHN-CL A",
+   "buy": 16129476.0,
+   "sell": 6036866.0,
+   "net": 10092611.0,
+   "ticker": "SPCX"
+  },
+  {
+   "isin": "US37954Y3844",
+   "name": "GLOBAL X CYBERSECURITY ETF",
+   "buy": 16289632.0,
+   "sell": 6476944.0,
+   "net": 9812688.0,
+   "ticker": "BUG"
+  },
+  {
+   "isin": "US38747R8271",
+   "name": "GRANITESHARES 2.0X LONG NVDA DAILY ETF",
+   "buy": 9113326.0,
+   "sell": 121769.0,
+   "net": 8991557.0,
+   "ticker": "NVDL"
+  }
+ ],
+ "netSell": [
+  {
+   "isin": "US9311421039",
+   "name": "WALMART INC",
+   "buy": 1918956.0,
+   "sell": 33935337.0,
+   "net": -32016381.0,
+   "ticker": "WMT"
+  },
+  {
+   "isin": "US5738741041",
+   "name": "MARVELL TECHNOLOGY INC",
+   "buy": 812609.0,
+   "sell": 30703920.0,
+   "net": -29891312.0,
+   "ticker": "MRVL"
+  },
+  {
+   "isin": "US25461H2913",
+   "name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+   "buy": 20264224.0,
+   "sell": 37765729.0,
+   "net": -17501505.0,
+   "ticker": "SOXS"
+  },
+  {
+   "isin": "US03703U1079",
+   "name": "ANTHROPIC PBC CL. A O.N.",
+   "buy": 13460938.0,
+   "sell": 28146805.0,
+   "net": -14685868.0,
+   "ticker": "ANT"
+  },
+  {
+   "isin": "US4642875235",
+   "name": "ISHARES SEMICONDUCTOR ETF",
+   "buy": 3324932.0,
+   "sell": 15566208.0,
+   "net": -12241276.0,
+   "ticker": "SOXX"
+  },
+  {
+   "isin": "US90184D1000",
+   "name": "TWIST BIOSCIENCE CORP",
+   "buy": 22676.0,
+   "sell": 10084605.0,
+   "net": -10061929.0,
+   "ticker": "TWST"
+  },
+  {
+   "isin": "US91332U1016",
+   "name": "UNITY SOFTWARE INC",
+   "buy": 120090.0,
+   "sell": 9092254.0,
+   "net": -8972165.0,
+   "ticker": "U"
+  },
+  {
+   "isin": "US8835561023",
+   "name": "THERMO FISHER SCIENTIFIC INC",
+   "buy": 27651.0,
+   "sell": 8461334.0,
+   "net": -8433683.0,
+   "ticker": "TMO"
+  },
+  {
+   "isin": "US69608A1088",
+   "name": "PALANTIR TECHNOLOGIES INC CL A",
+   "buy": 2373619.0,
+   "sell": 10292790.0,
+   "net": -7919171.0,
+   "ticker": "PLTR"
+  },
+  {
+   "isin": "US88023B1035",
+   "name": "Tempus AI Inc",
+   "buy": 55932.0,
+   "sell": 7651601.0,
+   "net": -7595669.0,
+   "ticker": "TEM"
+  }
+ ]
+}

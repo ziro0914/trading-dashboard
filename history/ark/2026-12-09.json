@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-09",
+ "buy": [
+  {
+   "ticker": "XE",
+   "company": "X-Energy Inc",
+   "shares": 206421,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 172006,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "KTOS",
+   "company": "Kratos Defense & Security Solutions, Inc.",
+   "shares": 69651,
+   "funds": [
+    "ARKK",
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "AVAV",
+   "company": "AeroVironment, Inc.",
+   "shares": 15672,
+   "funds": [
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 3900,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "BEAM",
+   "company": "Beam Therapeutics Inc.",
+   "shares": 1417,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "SDGR",
+   "company": "Schrodinger Inc",
+   "shares": 61518,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 22748,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA Corporation",
+   "shares": 15338,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 14316,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "LHX",
+   "company": "L3Harris Technologies, Inc.",
+   "shares": 10942,
+   "funds": [
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "Advanced Micro Devices, Inc.",
+   "shares": 785,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "HEI",
+   "company": "HEICO Corporation",
+   "shares": 170,
+   "funds": [
+    "ARKX"
+   ]
+  }
+ ]
+}

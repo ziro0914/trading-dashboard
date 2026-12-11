@@ -1,0 +1,168 @@
+{
+ "start": "2026-12-10",
+ "end": "2026-12-10",
+ "netBuy": [
+  {
+   "isin": "US25459W4583",
+   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+   "buy": 180598888.0,
+   "sell": 30566098.0,
+   "net": 150032790.0,
+   "ticker": "SOXL"
+  },
+  {
+   "isin": "US4642872000",
+   "name": "ISHARES CORE SP 500 ETF",
+   "buy": 76289035.0,
+   "sell": 28356.0,
+   "net": 76260679.0,
+   "ticker": "IVV"
+  },
+  {
+   "isin": "US67066G1040",
+   "name": "NVIDIA CORP",
+   "buy": 48128050.0,
+   "sell": 5865624.0,
+   "net": 42262426.0,
+   "ticker": "NVDA"
+  },
+  {
+   "isin": "US84615Q1031",
+   "name": "SPACE EXPLORATION TECHN-CL A",
+   "buy": 29243116.0,
+   "sell": 5913725.0,
+   "net": 23329391.0,
+   "ticker": "SPCX"
+  },
+  {
+   "isin": "US88160R1014",
+   "name": "TESLA INC",
+   "buy": 26125430.0,
+   "sell": 7097516.0,
+   "net": 19027914.0,
+   "ticker": "TSLA"
+  },
+  {
+   "isin": "US6974351057",
+   "name": "PALO ALTO NETWORKS INC",
+   "buy": 17810011.0,
+   "sell": 1541402.0,
+   "net": 16268609.0,
+   "ticker": "PANW"
+  },
+  {
+   "isin": "US02079K3059",
+   "name": "ALPHABET INC CL A",
+   "buy": 14004601.0,
+   "sell": 5328588.0,
+   "net": 8676013.0,
+   "ticker": "GOOGL"
+  },
+  {
+   "isin": "US37637K1088",
+   "name": "GITLAB INC CL A",
+   "buy": 8445991.0,
+   "sell": 12346.0,
+   "net": 8433645.0,
+   "ticker": "GTLB"
+  },
+  {
+   "isin": "US18915M1071",
+   "name": "CLOUDFLARE INC",
+   "buy": 9189575.0,
+   "sell": 1057023.0,
+   "net": 8132552.0,
+   "ticker": "NET"
+  },
+  {
+   "isin": "US74347R2067",
+   "name": "PROSHARES ULTRA QQQ ETF",
+   "buy": 8234735.0,
+   "sell": 681823.0,
+   "net": 7552913.0,
+   "ticker": "QLD"
+  }
+ ],
+ "netSell": [
+  {
+   "isin": "US25461H2913",
+   "name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+   "buy": 8465670.0,
+   "sell": 32187327.0,
+   "net": -23721657.0,
+   "ticker": "SOXS"
+  },
+  {
+   "isin": "US4642875235",
+   "name": "ISHARES SEMICONDUCTOR ETF",
+   "buy": 2246076.0,
+   "sell": 14414734.0,
+   "net": -12168658.0,
+   "ticker": "SOXX"
+  },
+  {
+   "isin": "VGG794831062",
+   "name": "SEALSQ CR WI ORD",
+   "buy": 2539123.0,
+   "sell": 9366811.0,
+   "net": -6827688.0,
+   "ticker": "LAES"
+  },
+  {
+   "isin": "US0378331005",
+   "name": "APPLE INC",
+   "buy": 794846.0,
+   "sell": 6334019.0,
+   "net": -5539173.0,
+   "ticker": "AAPL"
+  },
+  {
+   "isin": "US69608A1088",
+   "name": "PALANTIR TECHNOLOGIES INC CL A",
+   "buy": 2017075.0,
+   "sell": 6777631.0,
+   "net": -4760557.0,
+   "ticker": "PLTR"
+  },
+  {
+   "isin": "US6541061031",
+   "name": "NIKE INC CL B",
+   "buy": 210373.0,
+   "sell": 3399527.0,
+   "net": -3189153.0,
+   "ticker": "NKE"
+  },
+  {
+   "isin": "US77926X3200",
+   "name": "ROUNDHILL MEMORY ETF",
+   "buy": 130730.0,
+   "sell": 3112558.0,
+   "net": -2981828.0,
+   "ticker": "DRAM"
+  },
+  {
+   "isin": "US5738741041",
+   "name": "MARVELL TECHNOLOGY INC",
+   "buy": 2076456.0,
+   "sell": 5041278.0,
+   "net": -2964822.0,
+   "ticker": "MRVL"
+  },
+  {
+   "isin": "US80810D1037",
+   "name": "SCHRODINGER INC",
+   "buy": 69198.0,
+   "sell": 2421968.0,
+   "net": -2352770.0,
+   "ticker": "SDGR"
+  },
+  {
+   "isin": "US47103U8457",
+   "name": "JANUS HENDERSON AAA CLO ETF",
+   "buy": 36173.0,
+   "sell": 2288200.0,
+   "net": -2252027.0,
+   "ticker": "JAAA"
+  }
+ ]
+}

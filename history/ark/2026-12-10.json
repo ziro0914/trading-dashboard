@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-10",
+ "buy": [
+  {
+   "ticker": "XE",
+   "company": "X-Energy Inc",
+   "shares": 351691,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 228963,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "BEAM",
+   "company": "Beam Therapeutics Inc.",
+   "shares": 37565,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 29856,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "KTOS",
+   "company": "Kratos Defense & Security Solutions, Inc.",
+   "shares": 26366,
+   "funds": [
+    "ARKK",
+    "ARKX"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "SDGR",
+   "company": "Schrodinger Inc",
+   "shares": 75609,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "GRMN",
+   "company": "Garmin Ltd.",
+   "shares": 1087,
+   "funds": [
+    "ARKX"
+   ]
+  }
+ ]
+}

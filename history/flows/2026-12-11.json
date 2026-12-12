@@ -1,0 +1,168 @@
+{
+ "start": "2026-12-11",
+ "end": "2026-12-11",
+ "netBuy": [
+  {
+   "isin": "US67066G1040",
+   "name": "NVIDIA CORP",
+   "buy": 42698237.0,
+   "sell": 17355038.0,
+   "net": 25343200.0,
+   "ticker": "NVDA"
+  },
+  {
+   "isin": "US25461H2913",
+   "name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+   "buy": 34988452.0,
+   "sell": 11359889.0,
+   "net": 23628563.0,
+   "ticker": "SOXS"
+  },
+  {
+   "isin": "US88160R1014",
+   "name": "TESLA INC",
+   "buy": 25509420.0,
+   "sell": 12753171.0,
+   "net": 12756249.0,
+   "ticker": "TSLA"
+  },
+  {
+   "isin": "US74347X8314",
+   "name": "PROSHARES ULTRAPRO QQQ ETF",
+   "buy": 14273239.0,
+   "sell": 5884855.0,
+   "net": 8388384.0,
+   "ticker": "TQQQ"
+  },
+  {
+   "isin": "US46436E7186",
+   "name": "ISHARES 0-3 MONTH TREASURY BOND ETF",
+   "buy": 8507127.0,
+   "sell": 624510.0,
+   "net": 7882616.0,
+   "ticker": "SGOV"
+  },
+  {
+   "isin": "US46138G6492",
+   "name": "INVESCO NASDAQ 100 ETF",
+   "buy": 7068786.0,
+   "sell": 1109400.0,
+   "net": 5959386.0,
+   "ticker": "QQQM"
+  },
+  {
+   "isin": "US03703U1079",
+   "name": "ANTHROPIC PBC CL. A O.N.",
+   "buy": 15087507.0,
+   "sell": 9553749.0,
+   "net": 5533758.0,
+   "ticker": "ANT"
+  },
+  {
+   "isin": "US74347R2067",
+   "name": "PROSHARES ULTRA QQQ ETF",
+   "buy": 6369660.0,
+   "sell": 1037924.0,
+   "net": 5331736.0,
+   "ticker": "QLD"
+  },
+  {
+   "isin": "US11135F1012",
+   "name": "BROADCOM INC EXOF 005644980 SG9999014823",
+   "buy": 8821851.0,
+   "sell": 3643281.0,
+   "net": 5178570.0,
+   "ticker": "AVGO"
+  },
+  {
+   "isin": "US02079K3059",
+   "name": "ALPHABET INC CL A",
+   "buy": 11436135.0,
+   "sell": 6734862.0,
+   "net": 4701273.0,
+   "ticker": "GOOGL"
+  }
+ ],
+ "netSell": [
+  {
+   "isin": "US25459W4583",
+   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+   "buy": 114197770.0,
+   "sell": 191703345.0,
+   "net": -77505575.0,
+   "ticker": "SOXL"
+  },
+  {
+   "isin": "US5951121038",
+   "name": "MICRON TECHNOLOGY INC",
+   "buy": 4630357.0,
+   "sell": 32714858.0,
+   "net": -28084501.0,
+   "ticker": "MU"
+  },
+  {
+   "isin": "US6078281002",
+   "name": "MODEXUS SOLUTIONS ORD",
+   "buy": 206389.0,
+   "sell": 14439774.0,
+   "net": -14233384.0,
+   "ticker": "MOD"
+  },
+  {
+   "isin": "US84615Q1031",
+   "name": "SPACE EXPLORATION TECHN-CL A",
+   "buy": 6869526.0,
+   "sell": 15303057.0,
+   "net": -8433531.0,
+   "ticker": "SPCX"
+  },
+  {
+   "isin": "US92189F6768",
+   "name": "VANECK SEMICONDUCTOR ETF CHAN 39610601171 US57060U2336",
+   "buy": 605232.0,
+   "sell": 7944520.0,
+   "net": -7339288.0,
+   "ticker": "SMH"
+  },
+  {
+   "isin": "US69608A1088",
+   "name": "PALANTIR TECHNOLOGIES INC CL A",
+   "buy": 1028879.0,
+   "sell": 8070232.0,
+   "net": -7041353.0,
+   "ticker": "PLTR"
+  },
+  {
+   "isin": "US80004C2008",
+   "name": "SNDSK CRP ORD WI",
+   "buy": 4296184.0,
+   "sell": 11336993.0,
+   "net": -7040809.0,
+   "ticker": "SNDK"
+  },
+  {
+   "isin": "US46222L1089",
+   "name": "IONQ INC. CL.A   DL- 0001",
+   "buy": 1894564.0,
+   "sell": 8336475.0,
+   "net": -6441911.0,
+   "ticker": "IONQ"
+  },
+  {
+   "isin": "US4581401001",
+   "name": "INTEL CORP",
+   "buy": 1500455.0,
+   "sell": 4968160.0,
+   "net": -3467705.0,
+   "ticker": "INTC"
+  },
+  {
+   "isin": "US5398301094",
+   "name": "LOCKHEED MARTIN CORP",
+   "buy": 27358.0,
+   "sell": 3245799.0,
+   "net": -3218441.0,
+   "ticker": "LMT"
+  }
+ ]
+}

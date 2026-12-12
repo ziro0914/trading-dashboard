@@ -9,12 +9,14 @@
   --bg: #f1f2f4; --card: #ffffff; --panel: #f4f5f7; --line: #e2e4e8; --text: #15171a; --muted: #5d636b;
   --head: #0f1a2b; --head-text: #f2f5f9; --head-muted: #a9b4c4; --head-line: #27344a;
   --link: #1c5cab; --up: #d4322c; --down: #1a62c9; --accent: #2a78d6; --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a;
+  --tl-green: #1a9d5c; --tl-yellow: #eda100; --tl-yellow-text: #a86f00; --tl-red: #d4322c;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #131416; --card: #1c1d20; --panel: #26272b; --line: #33353a; --text: #f0efec; --muted: #b5b5ad;
     --head: #0b121e; --link: #86b6ef; --up: #f0706b; --down: #6ea8f2; --accent: #3987e5;
     --s1: #3987e5; --s2: #d95926; --s3: #199e70;
+    --tl-green: #2bbf74; --tl-yellow: #f2b51d; --tl-yellow-text: #f2b51d; --tl-red: #f0706b;
   }
 }
 * { box-sizing: border-box; }
@@ -145,6 +147,27 @@ details summary { cursor: pointer; font-size: 14px; }
 .form label { display: grid; gap: 3px; font-size: 12.5px; color: var(--muted); }
 .form input { width: 100%; padding: 8px; font-size: 16px; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
 @media (max-width: 480px) { .form { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tl-dot { display: inline-block; width: 11px; height: 11px; margin-right: 6px; border-radius: 50%; vertical-align: -1px; background: var(--line); }
+.tl-dot.green { background: var(--tl-green); } .tl-dot.yellow { background: var(--tl-yellow); } .tl-dot.red { background: var(--tl-red); }
+.tl-text.green { color: var(--tl-green); } .tl-text.yellow { color: var(--tl-yellow-text); } .tl-text.red { color: var(--tl-red); }
+.tl-hero { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 12px; }
+.tl-lamp { display: flex; gap: 10px; padding: 10px 14px; background: #1b1f27; border-radius: 40px; }
+.tl-lamp span { width: 38px; height: 38px; border-radius: 50%; background: #3a3f49; opacity: .45; }
+.tl-lamp span.on { opacity: 1; box-shadow: 0 0 14px 2px currentColor; }
+.tl-lamp .red { color: var(--tl-red); } .tl-lamp .red.on { background: var(--tl-red); }
+.tl-lamp .yellow { color: var(--tl-yellow); } .tl-lamp .yellow.on { background: var(--tl-yellow); }
+.tl-lamp .green { color: var(--tl-green); } .tl-lamp .green.on { background: var(--tl-green); }
+.tl-verdict { font-size: 20px; font-weight: 700; }
+.tl-rows { margin: 0; padding: 0; list-style: none; }
+.tl-rows li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 2px 8px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.tl-rows li:last-child { border-bottom: 0; }
+.tl-rows .tl-dot { margin: 4px 0 0; }
+.tl-rows b { font-weight: 600; }
+.tl-rows .muted { grid-column: 2 / 4; }
+.tl-rows .value { font-size: 13px; color: var(--muted); text-align: right; }
+.tl-board th:nth-child(2), .tl-board td:nth-child(2) { white-space: normal; text-align: left; }
+.tl-board button { padding: 0; color: var(--link); text-align: left; }
+.tl-board tr[aria-current="true"] td { background: var(--panel); }
 footer { padding-top: 12px; }
 
 @media (max-width: 860px) {
@@ -176,6 +199,7 @@ footer { padding-top: 12px; }
     <a href="#flows" data-view="flows">순매수·순매도</a>
     <a href="#gurus" data-view="gurus">대가 투자자</a>
     <a href="#signals" data-view="signals">매매 신호</a>
+    <a href="#lights" data-view="lights">주식신호등</a>
     <a href="#trades" data-view="trades">모의매매</a>
   </nav>
 </header>
@@ -295,6 +319,17 @@ footer { padding-top: 12px; }
       <p class="muted" id="sigNote"></p>
     </section>
     <div class="layout" id="sigDetail" style="margin-top:14px"></div>
+  </div>
+
+  <div id="viewLights" class="stack" hidden>
+    <div class="layout" id="lightDetail" hidden></div>
+    <section class="card">
+      <h2>주식신호등</h2>
+      <div class="periods" id="lightFilters"></div>
+      <div class="scroll"><table class="tl-board" id="lightBoard"></table></div>
+      <p class="muted" id="lightNote">종목마다 장기·단기 추세, MACD, RSI, 거래량, 52주 고점 거리를 초록(우호)·노랑(중립)·빨강(주의)으로 매기고,
+        초록 +1, 노랑 0, 빨강 −1을 더해 종합 신호를 냅니다. 하루 종가 기준 참고용이며 매수·매도 추천이 아닙니다.</p>
+    </section>
   </div>
 
   <div id="viewTrades" hidden>
@@ -482,7 +517,15 @@ function renderEarnings() {
 }
 function renderTechnical(technical) {
   const gap = (v) => (v == null ? "-" : signed(v));
-  $("technical").replaceChildren(
+  const lights = state.stock.lights;
+  const lightRow = el("div", "stat");
+  if (lights) {
+    const link = el("a", `tl-text ${lights.color}`);
+    link.href = `?t=${encodeURIComponent(state.stock.ticker)}#lights`;
+    link.append(lightDot(lights.color), `${LIGHTS[lights.color]}불 (점수 ${lights.score > 0 ? "+" : ""}${lights.score}) →`);
+    lightRow.append(el("span", "", "주식신호등"), link);
+  }
+  $("technical").replaceChildren(...(lights ? [lightRow] : []),
     stat("추세", technical.trend || "-"),
     stat("RSI (14일)", technical.rsi == null ? "-" : `${technical.rsi.toFixed(1)} (${technical.momentum})`),
     stat("50일 평균 대비", gap(technical.gapMa50)),
@@ -662,7 +705,13 @@ async function openTicker(ticker) {
   hideSuggest();
   $("query").value = "";
   $("message").replaceChildren();
+  if (location.hash.startsWith("#lights")) {
+    state.lightTicker = ticker;
+    openLight(ticker).catch(() => notice("신호등 자료를 불러오지 못했습니다."));
+    return;
+  }
   history.replaceState(null, "", `?t=${encodeURIComponent(ticker)}#stock`);
+  state.opening = ticker;
   route();
   const data = await load(`data/${encodeURIComponent(ticker)}.json`);
   if (!data) {
@@ -1248,13 +1297,114 @@ async function routeSignals(hash) {
   renderSignal(item);
 }
 
+const LIGHTS = { green: "초록", yellow: "노랑", red: "빨강" };
+const LIGHT_VERDICT = { green: "초록불 · 흐름 우호적", yellow: "노란불 · 관망", red: "빨간불 · 주의" };
+const LIGHT_ORDER = ["green", "yellow", "red"];
+function lightDot(color) { return el("span", `tl-dot ${color || ""}`); }
+function renderLightBoard() {
+  const filter = state.lightFilter || "all";
+  const rated = state.index.filter((item) => item.light);
+  const counts = Object.fromEntries(LIGHT_ORDER.map((c) => [c, rated.filter((item) => item.light.color === c).length]));
+  $("lightFilters").replaceChildren(...["all", ...LIGHT_ORDER].map((key) => {
+    const button = el("button");
+    button.type = "button";
+    if (key === "all") button.append(`전체 ${rated.length}`);
+    else button.append(lightDot(key), `${LIGHTS[key]} ${counts[key]}`);
+    button.setAttribute("aria-pressed", String(key === filter));
+    button.addEventListener("click", () => { state.lightFilter = key; renderLightBoard(); });
+    return button;
+  }));
+  const rows = rated.filter((item) => filter === "all" || item.light.color === filter)
+    .sort((a, b) => b.light.score - a.light.score || b.change - a.change);
+  const head = el("tr");
+  ["신호", "종목", "현재가", "등락", "점수"].forEach((t) => head.append(el("th", "", t)));
+  const current = new URLSearchParams(location.search).get("t");
+  $("lightBoard").replaceChildren(head, ...rows.map((item) => {
+    const tr = el("tr");
+    tr.setAttribute("aria-current", String(item.ticker === current));
+    const signal = el("td");
+    signal.append(lightDot(item.light.color), el("span", `tl-text ${item.light.color}`, LIGHTS[item.light.color]));
+    const name = el("td");
+    const button = el("button", "", `${item.ticker} · ${displayName(item)}`);
+    button.type = "button";
+    button.addEventListener("click", () => { openLight(item.ticker); window.scrollTo(0, 0); });
+    name.append(button);
+    tr.append(signal, name, el("td", "", `$${number(item.price)}`), el("td", tone(item.change), signed(item.change)),
+      el("td", "", `${item.light.score > 0 ? "+" : ""}${item.light.score}`));
+    return tr;
+  }));
+  if (!rated.length) {
+    const tr = el("tr");
+    tr.append(el("td", "muted", "아직 신호등 자료가 없습니다. 다음 자동 갱신 뒤에 나타납니다."));
+    $("lightBoard").replaceChildren(tr);
+  }
+}
+async function openLight(ticker) {
+  history.replaceState(null, "", `?t=${encodeURIComponent(ticker)}#lights`);
+  if (location.hash !== "#lights") location.hash = "lights";
+  route();
+  const box = $("lightDetail");
+  box.hidden = false;
+  box.replaceChildren(el("p", "muted", "불러오는 중…"));
+  const data = state.stock?.ticker === ticker ? state.stock : await load(`data/${encodeURIComponent(ticker)}.json`);
+  if (!data || !data.lights) {
+    box.replaceChildren(el("div", "notice", `${ticker} 신호등 자료가 아직 없습니다.`));
+    return;
+  }
+  const { info, lights } = data;
+  const price = info.currentPrice || info.regularMarketPrice || data.lastClose;
+  const previous = info.previousClose || data.prevClose;
+  const ratio = price / previous - 1;
+  const head = el("section", "card");
+  const title = el("div", "sig-head");
+  title.append(el("h1", "", ticker), el("span", "muted", info.longName || info.shortName || ""));
+  const quote = el("div", "quote");
+  quote.append(el("span", "price", `$${number(price)}`), el("span", `change ${tone(ratio)}`, arrow(ratio)));
+  const lamp = el("div", "tl-lamp");
+  lamp.setAttribute("aria-hidden", "true");
+  ["red", "yellow", "green"].forEach((c) => lamp.append(el("span", `${c}${c === lights.color ? " on" : ""}`)));
+  const verdict = el("div");
+  verdict.append(el("div", `tl-verdict tl-text ${lights.color}`, LIGHT_VERDICT[lights.color]),
+    el("div", "muted", `점수 ${lights.score > 0 ? "+" : ""}${lights.score} · 초록 ${lights.counts.green} · 노랑 ${lights.counts.yellow} · 빨강 ${lights.counts.red}`));
+  const hero = el("div", "tl-hero");
+  hero.append(lamp, verdict);
+  const stockLink = el("a", "back", "종목 화면에서 차트·뉴스 보기 →");
+  stockLink.href = `?t=${encodeURIComponent(ticker)}#stock`;
+  head.append(title, quote, hero, el("p", "muted", `${data.priceDate} 종가 기준`), stockLink);
+  const list = el("ul", "tl-rows");
+  lights.lights.forEach((item) => {
+    const li = el("li");
+    const name = el("b", "", item.name);
+    li.append(lightDot(item.color), name, el("span", "value", item.value), el("span", "muted", item.text));
+    list.append(li);
+  });
+  const detail = card("지표별 신호", list,
+    el("p", "muted", "초록이 많을수록 추세·탄력이 좋은 상태, 빨강이 많을수록 약한 상태입니다. 앞으로의 주가를 보장하지 않습니다."));
+  const main = el("div", "stack"), side = el("div", "stack");
+  main.append(head);
+  side.append(detail);
+  box.replaceChildren(main, side);
+  renderLightBoard();
+}
+function routeLights() {
+  if (state.index.length) renderLightBoard();
+  const wanted = new URLSearchParams(location.search).get("t");
+  if (!wanted) { $("lightDetail").hidden = true; return; }
+  if (state.lightTicker === wanted) return;
+  state.lightTicker = wanted;
+  openLight(wanted).catch(() => notice("신호등 자료를 불러오지 못했습니다."));
+}
+
 function route() {
   const view = location.hash.startsWith("#trades") ? "trades"
     : location.hash.startsWith("#signals") ? "signals"
+    : location.hash.startsWith("#lights") ? "lights"
     : ["#stock", "#flows", "#gurus"].includes(location.hash) ? location.hash.slice(1) : "home";
   $("viewHome").hidden = view !== "home";
   $("viewTrades").hidden = view !== "trades";
   $("viewSignals").hidden = view !== "signals";
+  $("viewLights").hidden = view !== "lights";
+  if (view === "lights") routeLights();
   if (view === "signals") routeSignals(location.hash).catch(() => notice("매매 신호를 불러오지 못했습니다."));
   if (view === "trades") routeTrades(location.hash).catch(() => notice("모의매매 기록을 불러오지 못했습니다."));
   $("viewStock").hidden = view !== "stock";
@@ -1265,8 +1415,9 @@ function route() {
     else link.removeAttribute("aria-current");
   });
   if (view !== "stock") return;
-  if (state.stock) Object.values(state.charts).forEach((chart) => chart.resize());
-  else if (state.index.length && !new URLSearchParams(location.search).get("t")) openTicker(DEFAULT_TICKER);
+  const wanted = new URLSearchParams(location.search).get("t");
+  if (state.stock && (!wanted || state.stock.ticker === wanted)) Object.values(state.charts).forEach((chart) => chart.resize());
+  else if (state.index.length && state.opening !== wanted) openTicker(wanted || DEFAULT_TICKER);
 }
 
 async function main() {
@@ -1299,7 +1450,9 @@ async function main() {
 
   const wanted = new URLSearchParams(location.search).get("t");
   const start = wanted && search(wanted)[0];
-  if (start) {
+  if (location.hash.startsWith("#lights")) {
+    route();
+  } else if (start) {
     await openTicker(start.ticker);
   } else {
     route();

@@ -26,6 +26,7 @@ from data import (
 import ark_trades
 import daytrade
 import etf_flows
+import lights
 import signals
 from flows import load_flows, load_saved_days, load_ticker_map, save_day, save_ticker_map
 from metrics import drawdown, max_drawdown, performance, slice_window, technical_summary
@@ -133,6 +134,7 @@ def build_ticker(ticker, benchmark) -> dict:
         "priceDate": day(hist.index[-1]),
         "earnings": day(earnings),
         "technical": technical_summary(hist["Close"]),
+        "lights": lights.evaluate(hist["Close"], hist["Volume"]),
         "windows": windows,
         "news": [{**item, "time": item["time"].isoformat()} for item in news],
     }
@@ -278,6 +280,7 @@ def main():
             payload = build_ticker(ticker, benchmark)
             write_json(DIST / "data" / f"{ticker}.json", payload)
             info = payload["info"]
+            light = payload["lights"]
             price = info.get("currentPrice") or info.get("regularMarketPrice") or payload["lastClose"]
             previous = info.get("previousClose") or payload["prevClose"]
             index.append(
@@ -290,6 +293,7 @@ def main():
                     "name": info.get("longName") or info.get("shortName") or ticker,
                     "korean": korean_name(ticker),
                     "aliases": universe.get(ticker, []),
+                    "light": {"color": light["color"], "score": light["score"]} if light else None,
                 }
             )
             print("OK", ticker, flush=True)

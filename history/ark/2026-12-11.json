@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-11",
+ "buy": [
+  {
+   "ticker": "XE",
+   "company": "X-Energy Inc",
+   "shares": 280180,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 63318,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "KTOS",
+   "company": "Kratos Defense & Security Solutions, Inc.",
+   "shares": 29054,
+   "funds": [
+    "ARKK",
+    "ARKX"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "SDGR",
+   "company": "Schrodinger Inc",
+   "shares": 32517,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 18098,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "LHX",
+   "company": "L3Harris Technologies, Inc.",
+   "shares": 2535,
+   "funds": [
+    "ARKX"
+   ]
+  }
+ ]
+}

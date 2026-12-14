@@ -1,0 +1,168 @@
+{
+ "start": "2026-12-14",
+ "end": "2026-12-14",
+ "netBuy": [
+  {
+   "isin": "US25459W4583",
+   "name": "DIREXION DAILY SEMICONDUCTORS BULL 3X SHS ETF",
+   "buy": 135548797.0,
+   "sell": 50154297.0,
+   "net": 85394499.0,
+   "ticker": "SOXL"
+  },
+  {
+   "isin": "US67066G1040",
+   "name": "NVIDIA CORP",
+   "buy": 92291889.0,
+   "sell": 8231871.0,
+   "net": 84060018.0,
+   "ticker": "NVDA"
+  },
+  {
+   "isin": "US03703U1079",
+   "name": "ANTHROPIC PBC CL. A O.N.",
+   "buy": 32692407.0,
+   "sell": 8193934.0,
+   "net": 24498473.0,
+   "ticker": "ANT"
+  },
+  {
+   "isin": "US74347X8314",
+   "name": "PROSHARES ULTRAPRO QQQ ETF",
+   "buy": 23448274.0,
+   "sell": 9604054.0,
+   "net": 13844220.0,
+   "ticker": "TQQQ"
+  },
+  {
+   "isin": "US88160R1014",
+   "name": "TESLA INC",
+   "buy": 26006075.0,
+   "sell": 12275830.0,
+   "net": 13730245.0,
+   "ticker": "TSLA"
+  },
+  {
+   "isin": "US9229083632",
+   "name": "VANGUARD SP 500 ETF SPLR 39326002188 US9229084135",
+   "buy": 11426180.0,
+   "sell": 1106256.0,
+   "net": 10319923.0,
+   "ticker": "VOO"
+  },
+  {
+   "isin": "US46436E7186",
+   "name": "ISHARES 0-3 MONTH TREASURY BOND ETF",
+   "buy": 10602896.0,
+   "sell": 720393.0,
+   "net": 9882503.0,
+   "ticker": "SGOV"
+  },
+  {
+   "isin": "US25461H2913",
+   "name": "DIREX DAI SEMI BE 3X ETF-USD SPLR 2642142633002 US25461H5726",
+   "buy": 33954544.0,
+   "sell": 24815629.0,
+   "net": 9138915.0,
+   "ticker": "SOXS"
+  },
+  {
+   "isin": "US02079K3059",
+   "name": "ALPHABET INC CL A",
+   "buy": 12948909.0,
+   "sell": 4662714.0,
+   "net": 8286195.0,
+   "ticker": "GOOGL"
+  },
+  {
+   "isin": "US8085247976",
+   "name": "SCHWAB US DIVIDEND EQUITY ETF",
+   "buy": 10901376.0,
+   "sell": 2741177.0,
+   "net": 8160199.0,
+   "ticker": "SCHD"
+  }
+ ],
+ "netSell": [
+  {
+   "isin": "US60770K1079",
+   "name": "MODERNA INC",
+   "buy": 492290.0,
+   "sell": 7709395.0,
+   "net": -7217105.0,
+   "ticker": "MRNA"
+  },
+  {
+   "isin": "US5951121038",
+   "name": "MICRON TECHNOLOGY INC",
+   "buy": 27332705.0,
+   "sell": 33797803.0,
+   "net": -6465099.0,
+   "ticker": "MU"
+  },
+  {
+   "isin": "US6974351057",
+   "name": "PALO ALTO NETWORKS INC",
+   "buy": 805433.0,
+   "sell": 6491574.0,
+   "net": -5686141.0,
+   "ticker": "PANW"
+  },
+  {
+   "isin": "US77926X3200",
+   "name": "ROUNDHILL MEMORY ETF",
+   "buy": 81562.0,
+   "sell": 4608366.0,
+   "net": -4526805.0,
+   "ticker": "DRAM"
+  },
+  {
+   "isin": "US69608A1088",
+   "name": "PALANTIR TECHNOLOGIES INC CL A",
+   "buy": 3936573.0,
+   "sell": 8190659.0,
+   "net": -4254086.0,
+   "ticker": "PLTR"
+  },
+  {
+   "isin": "US5738741041",
+   "name": "MARVELL TECHNOLOGY INC",
+   "buy": 826527.0,
+   "sell": 5056470.0,
+   "net": -4229943.0,
+   "ticker": "MRVL"
+  },
+  {
+   "isin": "US6792951054",
+   "name": "OKTA INC",
+   "buy": 434138.0,
+   "sell": 4420230.0,
+   "net": -3986092.0,
+   "ticker": "OKTA"
+  },
+  {
+   "isin": "US0378331005",
+   "name": "APPLE INC",
+   "buy": 1525313.0,
+   "sell": 5432384.0,
+   "net": -3907071.0,
+   "ticker": "AAPL"
+  },
+  {
+   "isin": "US4330001060",
+   "name": "HIMS N HERS HEALTH INC CL A EXOF 007853532 KYG671451212",
+   "buy": 165406.0,
+   "sell": 3988523.0,
+   "net": -3823116.0,
+   "ticker": "HIMS"
+  },
+  {
+   "isin": "US64110L1061",
+   "name": "NETFLIX INC",
+   "buy": 58536.0,
+   "sell": 3116828.0,
+   "net": -3058292.0,
+   "ticker": "NFLX"
+  }
+ ]
+}

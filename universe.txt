@@ -121,3 +121,4 @@ SQQQ,나스닥인버스
 SOXL,반도체3배
 QLD,나스닥2배
 UPRO,S&P3배
+IREN,아이렌

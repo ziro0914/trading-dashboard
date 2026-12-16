@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-14",
+ "buy": [
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 333808,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 142285,
+   "funds": [
+    "ARKG"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA Corporation",
+   "shares": 42518,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "SDGR",
+   "company": "Schrodinger Inc",
+   "shares": 41086,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 32189,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

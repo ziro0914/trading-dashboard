@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-15",
+ "buy": [
+  {
+   "ticker": "ABSI",
+   "company": "Absci Corp",
+   "shares": 7264230,
+   "funds": [
+    "ARKK",
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "CRCL",
+   "company": "Circle Internet Group, Inc",
+   "shares": 198403,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "ARCT",
+   "company": "Arcturus Therapeutics Holdings Inc",
+   "shares": 123923,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "COIN",
+   "company": "Coinbase Global, Inc.",
+   "shares": 89660,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "SYM",
+   "company": "Symbotic Inc.",
+   "shares": 70938,
+   "funds": [
+    "ARKQ"
+   ]
+  },
+  {
+   "ticker": "TSM",
+   "company": "Taiwan Semiconductor Manufacturing Company Limited",
+   "shares": 33515,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "CAT",
+   "company": "Caterpillar Inc",
+   "shares": 8621,
+   "funds": [
+    "ARKQ"
+   ]
+  },
+  {
+   "ticker": "DE",
+   "company": "Deere & Co",
+   "shares": 3756,
+   "funds": [
+    "ARKQ"
+   ]
+  },
+  {
+   "ticker": "DASH",
+   "company": "Doordash, Inc.",
+   "shares": 3661,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "ABNB",
+   "company": "Airbnb, Inc.",
+   "shares": 3389,
+   "funds": [
+    "ARKF"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA Corporation",
+   "shares": 353619,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "ARKY",
+   "company": "ARK Active Autocallable Income ETF",
+   "shares": 150000,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 50600,
+   "funds": [
+    "ARKQ"
+   ]
+  },
+  {
+   "ticker": "CDNA",
+   "company": "CareDx, Inc.",
+   "shares": 39421,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "ADPT",
+   "company": "Adaptive Biotechnologies Corporation",
+   "shares": 38890,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "AMZN",
+   "company": "Amazon.com Inc",
+   "shares": 31451,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "ILMN",
+   "company": "Illumina, Inc.",
+   "shares": 28182,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "SDGR",
+   "company": "Schrodinger Inc",
+   "shares": 28106,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 16087,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "shares": 11984,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "NTRA",
+   "company": "Natera, Inc.",
+   "shares": 9037,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

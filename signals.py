@@ -7,6 +7,8 @@ import math
 import numpy as np
 import pandas as pd
 
+import lights
+
 # (티커, 레버리지 배수). 첫 종목이 주력이다.
 HOLDINGS = [
     ("SOXL", 3),
@@ -248,8 +250,10 @@ def build(load_history, load_name=lambda ticker: None) -> dict:
     items, errors = [], []
     for ticker, leverage in HOLDINGS:
         try:
-            item = analyze(ticker, load_history(ticker), leverage)
+            hist = load_history(ticker)
+            item = analyze(ticker, hist, leverage)
             item["name"] = load_name(ticker) or ticker
+            item["lights"] = lights.evaluate(hist["Close"], hist["Volume"] if "Volume" in hist else None)
             items.append(item)
         except Exception as error:
             errors.append(ticker)

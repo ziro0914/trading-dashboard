@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-16",
+ "buy": [
+  {
+   "ticker": "ABSI",
+   "company": "Absci Corp",
+   "shares": 1121299,
+   "funds": [
+    "ARKK",
+    "ARKG"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "CDNA",
+   "company": "CareDx, Inc.",
+   "shares": 63995,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA Corporation",
+   "shares": 11638,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 6982,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 2443,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "AMZN",
+   "company": "Amazon.com Inc",
+   "shares": 1954,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "shares": 977,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

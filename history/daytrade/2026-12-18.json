@@ -1,0 +1,890 @@
+{
+ "date": "2026-12-18",
+ "created": "2026-12-18T13:53:44.338767+00:00",
+ "universe": 97,
+ "hits": 9,
+ "others": [
+  {
+   "ticker": "CSCO",
+   "close": 125.22,
+   "breakout": 0.0386,
+   "volumeRatio": 1.7324
+  },
+  {
+   "ticker": "ORCL",
+   "close": 120.01,
+   "breakout": 0.0537,
+   "volumeRatio": 1.216
+  },
+  {
+   "ticker": "PLTR",
+   "close": 194.8,
+   "breakout": 0.0339,
+   "volumeRatio": 1.0132
+  },
+  {
+   "ticker": "ASML",
+   "close": 1396.2,
+   "breakout": 0.0007,
+   "volumeRatio": 1.0352
+  },
+  {
+   "ticker": "ARM",
+   "close": 192.6,
+   "breakout": 0.0538,
+   "volumeRatio": 2.1988
+  },
+  {
+   "ticker": "ANET",
+   "close": 219.67,
+   "breakout": 0.0762,
+   "volumeRatio": 1.1994
+  }
+ ],
+ "cashPerTrade": 1666.6667,
+ "trades": [
+  {
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "sector": "Technology",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "MU",
+    "close": 859.81,
+    "change": 0.0724,
+    "priorHigh": 801.79,
+    "breakout": 0.0724,
+    "volumeRatio": 1.2652,
+    "dollarVolume": 43471219647.5647,
+    "high20": 877.0
+   },
+   "others": [],
+   "earnings": "2027-03-24",
+   "news": [
+    {
+     "title": "Micron Stock Falls After Earnings Beat, $19 Billion Buyback - Micron Technology (NASDAQ:MU)",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXE4aTJvV2VMcGdEM3hDeHBKbXBGOFRteTBpQzhpNW9mVjlWdkxOc19qOXE4MzZHaXZKYUN3UWNWV3RrTGo5NWNMcE5lZmR6cGFBNDZLZ0VYT2lRbU14MGZpdU82c3Jzc2hIdWhYU1phNmRKdUpCQVRSUkFSeVhaSURmZUNublJzclRfZVZsal9nbmR5dTZfS00tSUlWU2x4OFFqdXJVZldlZHdjOGU5UklhTQ?oc=5",
+     "time": "2026-12-18T13:43:19+00:00"
+    },
+    {
+     "title": "Raymond James Adjusts Price Target on Micron Technology to $990 From $1,500",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-adjusts-price-target-131924781.html",
+     "time": "2026-12-18T13:19:24+00:00"
+    },
+    {
+     "title": "MU Stock Faces Wall Street Split After Q1 Beat – Wolfe Sees Long-Term Memory Deals With ‘Real Teeth’ Supporting Cash Flow",
+     "source": "Stocktwits",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/mu-stock-faces-wall-street-131821338.html",
+     "time": "2026-12-18T13:18:21+00:00"
+    },
+    {
+     "title": "Morgan Stanley Adjusts Price Target on Micron Technology to $1,000 From $1,080",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-131630584.html",
+     "time": "2026-12-18T13:16:30+00:00"
+    },
+    {
+     "title": "KeyBanc Adjusts Price Target on Micron Technology to $1,000 From $1,750",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/keybanc-adjusts-price-target-micron-131552722.html",
+     "time": "2026-12-18T13:15:52+00:00"
+    },
+    {
+     "title": "Needham Adjusts Price Target on Micron Technology to $1,100 From $1,650",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/needham-adjusts-price-target-micron-131511485.html",
+     "time": "2026-12-18T13:15:11+00:00"
+    },
+    {
+     "title": "Micron dips on guidance: What Wall Street's saying (MU)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdkVfdUs3U3NNWU1iRlJEMkI4TTd2RFBZczIwa2FVZmh2STA1c1JQQW1LbkpucDJvSXZtSFh5Z1pXZm51RGI5aVVuU29GTFFhV0VfUjhmSWR1UWRVM1RrcnFJX3lrWEpMUWxmNjdYYUpmLVlxMUFicWJ0VVpGaE0wY082Vmx6Q0F1X2xTRHhlOA?oc=5",
+     "time": "2026-12-18T12:52:18+00:00"
+    },
+    {
+     "title": "Why Is Sandisk Stock Falling on Friday?",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcU5lWFpvaWZKNDNMTGNEMHc4cHhKV3BIZ0Vhb1U3c0FOMFFlakRWNTJHOExFdkdGT2lTdUpIV3BhUGJuUnpFbTlwVnFaZXVzVDFuZG5HLU5XQWU1YUVFTkdWMFdyaHVkdDNjYUwtLWNxR1BhbDlLYnZHc3JXN0dHMG85ZDJYRGpXM2R1YmVLSHpxTUkzREE?oc=5",
+     "time": "2026-12-18T11:49:44+00:00"
+    }
+   ],
+   "plan": {
+    "level": 877.0,
+    "risk": 31.28,
+    "atr": 62.5517,
+    "stop": 845.72,
+    "target": 908.28,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 859.81
+   },
+   "daily": {
+    "dates": [
+     "2026-11-05",
+     "2026-11-06",
+     "2026-11-09",
+     "2026-11-10",
+     "2026-11-11",
+     "2026-11-12",
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17"
+    ],
+    "close": [
+     656.39,
+     690.0,
+     733.15,
+     725.11,
+     811.3,
+     798.44,
+     778.31,
+     719.02,
+     712.42,
+     705.27,
+     690.44,
+     594.51,
+     707.7,
+     629.79,
+     601.25,
+     646.95,
+     690.46,
+     731.58,
+     719.51,
+     761.1,
+     727.08,
+     678.12,
+     665.15,
+     739.08,
+     709.77,
+     756.75,
+     739.65,
+     743.26,
+     801.79,
+     859.81
+    ],
+    "high": [
+     761.81,
+     724.8,
+     744.74,
+     745.64,
+     827.58,
+     799.7,
+     796.18,
+     739.12,
+     726.99,
+     722.96,
+     760.01,
+     669.0,
+     720.69,
+     672.07,
+     604.95,
+     654.44,
+     703.5,
+     738.3,
+     759.72,
+     774.8,
+     743.43,
+     682.13,
+     688.56,
+     739.76,
+     776.73,
+     764.42,
+     806.34,
+     776.59,
+     811.11,
+     877.0
+    ],
+    "low": [
+     650.0,
+     676.0,
+     689.65,
+     699.63,
+     763.05,
+     764.57,
+     750.25,
+     716.38,
+     666.88,
+     687.33,
+     689.28,
+     585.25,
+     666.66,
+     622.22,
+     548.13,
+     607.27,
+     669.84,
+     686.64,
+     712.93,
+     736.01,
+     705.61,
+     653.88,
+     658.35,
+     664.01,
+     705.0,
+     719.56,
+     738.27,
+     742.0,
+     777.7,
+     811.67
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "9:50",
+     "bars": 73,
+     "target": 0.2145,
+     "stop": 0.2714,
+     "neither": 0.5141,
+     "green": 0.4527,
+     "avgR": -0.0775,
+     "closeMedian": 875.5031,
+     "closeP5": 854.0989,
+     "closeP95": 898.204,
+     "verdict": [
+      "손절가 쪽으로 기울어짐: 목표가 먼저 44% vs 손익분기 50%.",
+      "리플레이의 51%는 청산 시각까지 어느 쪽에도 닿지 않아, 마감 직전 가격이 결과를 정합니다."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 2,
+     "target": 1,
+     "stop": 1,
+     "neither": 0,
+     "avgR": -0.0,
+     "trades": [
+      {
+       "date": "2026-12-14",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-12-17",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 1,
+    "limitedBy": "최대 손실",
+    "entry": 877.0,
+    "stop": 845.72,
+    "target": 908.28,
+    "cost": 877.0,
+    "lossAtStop": 31.28,
+    "gainAtTarget": 31.28,
+    "paper": true
+   },
+   "result": null
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "sector": "Technology",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "AVGO",
+    "close": 389.05,
+    "change": 0.0787,
+    "priorHigh": 360.68,
+    "breakout": 0.0787,
+    "volumeRatio": 1.2708,
+    "dollarVolume": 16534585576.2024,
+    "high20": 389.64
+   },
+   "others": [],
+   "earnings": "2027-03-03",
+   "news": [
+    {
+     "title": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/technology/ai/articles/prediction-broadcom-become-5-trillion-132002159.html",
+     "time": "2026-12-18T13:20:02+00:00"
+    },
+    {
+     "title": "Before You Buy Broadcom Stock, Settle This",
+     "source": "Trefis",
+     "link": "https://finance.yahoo.com/technology/ai/articles/buy-broadcom-stock-settle-122751012.html",
+     "time": "2026-12-18T12:27:51+00:00"
+    },
+    {
+     "title": "Why Is Broadcom Stock Trading Lower Friday?",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczUxblR5cWR4cmFTYzM2M3dUNGg3QXFYZ3pXTU9GUzVod1J4dEVKTktyaDY1X2ZNcWx3ZUlzODZIVFNQLXZPOG9VV2s4QXU2UVhKVW5Za29lbEt6YkJFTWk4S0doZUpVdWpFdkJnNHB5OGNzMDMtRDE2QWRWRlU2R1VNbFgtWTN5U3RfVkR2SXd1RFpfaEw2TzJkUQ?oc=5",
+     "time": "2026-12-18T12:23:07+00:00"
+    },
+    {
+     "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/technology/articles/nvidia-vs-broadcom-vs-micron-114002617.html",
+     "time": "2026-12-18T11:40:02+00:00"
+    },
+    {
+     "title": "What Could Send Broadcom Stock Higher?",
+     "source": "Trefis",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/could-send-broadcom-stock-higher-112001798.html",
+     "time": "2026-12-18T11:20:01+00:00"
+    },
+    {
+     "title": "Broadcom Stock Forecast: Wells Fargo Views AVGO as One of the Top Semiconductor Picks for 2027. Here’s Why",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWkZMRzhlTXh2U2wyTnIwZXotUWdaSGlwRlowZzAtUXE5Z09OWWZwSk9kU1IyOElWQVFfaE1NT01hVXg2bW1LTllrZFFnY2E5SWRaRFlvOTBMWDkwd3JOOHBTellrVjctSVI0ajItbnBpU3pMQUE5clNEbTAtcWJUYVRfbjZ1RWxjb0xIb2dsSEhpRkdOMWVkU2cxVVIxSTFESm8tSy1veEUzemprRU9DbkFQVGlOM1BjdDVnNGhQeDBwZDRqX0ZJSHcycGxiQQ?oc=5",
+     "time": "2026-12-18T11:04:56+00:00"
+    },
+    {
+     "title": "Broadcom Inc. (AVGO) Stock Forecasts",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaW9wbGJqbFgzNzJKbm5xdDFZSEdZTnBSdW1kTjlKTUlCUTcxRGkzZ3JrVGo5SnZpdERVOEhDZVNsc01HNmwzZXhiZDZIbktJV2xlLWJ5Z3lyWXlnTnZCWmhlYXptbkZ1QXVic1NxWHI3VmdMbjB4R0pUVmNHaFU0TW84TkkyYkRUdk5zREh3?oc=5",
+     "time": "2026-12-18T09:11:15+00:00"
+    },
+    {
+     "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-just-082001515.html",
+     "time": "2026-12-18T08:20:01+00:00"
+    }
+   ],
+   "plan": {
+    "level": 389.64,
+    "risk": 9.68,
+    "atr": 19.3554,
+    "stop": 379.96,
+    "target": 399.32,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 389.05
+   },
+   "daily": {
+    "dates": [
+     "2026-11-05",
+     "2026-11-06",
+     "2026-11-09",
+     "2026-11-10",
+     "2026-11-11",
+     "2026-11-12",
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17"
+    ],
+    "close": [
+     291.53,
+     293.69,
+     319.48,
+     331.98,
+     345.22,
+     364.36,
+     347.01,
+     333.4,
+     341.6,
+     354.05,
+     346.65,
+     304.41,
+     313.55,
+     301.08,
+     300.86,
+     312.34,
+     324.3,
+     341.86,
+     340.36,
+     344.08,
+     317.18,
+     310.22,
+     312.04,
+     316.37,
+     322.66,
+     350.8,
+     348.12,
+     349.95,
+     360.68,
+     389.05
+    ],
+    "high": [
+     314.0,
+     311.52,
+     323.05,
+     334.67,
+     356.85,
+     369.82,
+     358.47,
+     337.74,
+     344.0,
+     357.34,
+     369.26,
+     343.01,
+     324.46,
+     309.18,
+     301.27,
+     313.13,
+     329.82,
+     346.06,
+     343.88,
+     345.67,
+     328.92,
+     311.5,
+     315.1,
+     318.05,
+     345.7,
+     353.22,
+     366.17,
+     359.22,
+     368.52,
+     389.64
+    ],
+    "low": [
+     290.12,
+     289.77,
+     304.29,
+     316.69,
+     344.31,
+     354.72,
+     337.67,
+     327.8,
+     330.13,
+     340.74,
+     345.0,
+     301.02,
+     304.56,
+     297.8,
+     278.0,
+     304.75,
+     318.8,
+     330.0,
+     334.93,
+     337.81,
+     312.8,
+     300.75,
+     305.55,
+     306.69,
+     322.03,
+     329.5,
+     348.07,
+     349.71,
+     352.07,
+     368.0
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "9:55",
+     "bars": 72,
+     "target": 0.1896,
+     "stop": 0.2894,
+     "neither": 0.521,
+     "green": 0.4332,
+     "avgR": -0.1193,
+     "closeMedian": 389.1428,
+     "closeP5": 382.4755,
+     "closeP95": 396.2908,
+     "verdict": [
+      "손절가 쪽으로 기울어짐: 목표가 먼저 40% vs 손익분기 50%.",
+      "리플레이의 52%는 청산 시각까지 어느 쪽에도 닿지 않아, 마감 직전 가격이 결과를 정합니다."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 4,
+     "target": 3,
+     "stop": 1,
+     "neither": 0,
+     "avgR": 0.5,
+     "trades": [
+      {
+       "date": "2026-10-06",
+       "entryTime": "10:05",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-11-11",
+       "entryTime": "11:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-11-12",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-17",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 4,
+    "limitedBy": "현금",
+    "entry": 389.64,
+    "stop": 379.96,
+    "target": 399.32,
+    "cost": 1558.5601,
+    "lossAtStop": 38.72,
+    "gainAtTarget": 38.72,
+    "paper": true
+   },
+   "result": null
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms, Inc.",
+   "sector": "Communication Services",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "META",
+    "close": 703.8,
+    "change": 0.0382,
+    "priorHigh": 687.34,
+    "breakout": 0.0239,
+    "volumeRatio": 1.1056,
+    "dollarVolume": 11943626552.8442,
+    "high20": 712.45
+   },
+   "others": [],
+   "earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "Update: Market Chatter: Meta Platforms Launches AI Limits for Employees to Curb Costs",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-platforms-launches-115753383.html",
+     "time": "2026-12-18T11:57:53+00:00"
+    },
+    {
+     "title": "Market Chatter: Meta Platforms Loses UK Legal Challenge Over Ofcom Fees and Potential Fines",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/technology/articles/market-chatter-meta-platforms-loses-112701972.html",
+     "time": "2026-12-18T11:27:01+00:00"
+    },
+    {
+     "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZmZ5V1JvN1F1OWx2WlFqbWtGNTF5d0NxT1FWMklJdy1JY3FObmtKOWhCSUVYSE1WY1AwVlIzaHVfZW4zTm9rc2lqazh6R2RRS1o4T0t5bHljTWtGbXVYTnZCSnJtUF9taUVlWE56TmUzemVDUmZ0WnB4QWRfeVVkNlh1T2gzdlk3VXJvZVJlMktrTExUXzVQRmt0X2FKMUtXbnN2SnBHMHpmTHU1NkVnVDZMd2h1V3FEbTRJUkQzazVTTWJiT1ZUVm1MdUIwTjU2X1dSX0xFeDJUaFJqYkNxT3EzZ3hxMzg1RkhmLQ?oc=5",
+     "time": "2026-12-18T11:05:17+00:00"
+    },
+    {
+     "title": "JPMorgan Likes Just Two Magnificent 7 Stocks For 2027 - TalkMarkets",
+     "source": "Howl.Link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zWmxLcW5wbFFGTUZDa0VOU25Hb1Jfa3VIOEhBZEhfcW1ibmRIUkFmcEhFOWRCczYzVWQw?oc=5",
+     "time": "2026-12-18T05:04:00+00:00"
+    },
+    {
+     "title": "JPMorgan likes just two Magnificent 7 stocks for 2027",
+     "source": "Invezz",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnlJQ2RhUzRsV2wwZ0pjdjlJcWtFM21wSXNIbXljRFgzZG45M3J6M1dZbmsxZHY2WUNlUkZzWjIxa1RfVHdnT1FWWHB0SldtUDkxSk9oVmZ2WE02WUdYcTRRcHgyTGZnaXdsb1k0ZnNGd0ZzOUFjVnVTSEpGWEZ5Sjh0Y20zQWhrRUlHZ0hDNUJxc1k?oc=5",
+     "time": "2026-12-18T04:53:04+00:00"
+    },
+    {
+     "title": "Meta Stock Rises 3.8% as Tech Stocks Rally (Dec 17)",
+     "source": "Gotrade",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42T0FMT0paNDJCdllPUWp3bHd2V1JrN0dWMERTOGhwN0Ewai1oQzBLVWNhVk1SUTJaT3hVdFFyVDY5dDg3YmhiRzNvZ3BKUVdmZ1M4UUhpSy12OS03ek9MUXhNdi03SmNuaEtTSV82by04dU5qSzRaWmJOd19yUQ?oc=5",
+     "time": "2026-12-18T03:00:00+00:00"
+    },
+    {
+     "title": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc3dqWWRiVV9nWlZUTXVnN2ZmTDN5S1RUOVlDTTVSenhZSzNFVl9BY252TFRqbG56Q21BMW1XS3d3OUNBRmV1VVhXMWliUVVUVUFUbmZUS3BDLTdITFd6V1JKcHJNa1FqMDUxaFhuT1k1amZpdUdzNWZLTnFmb1NLZGp4YTZNZnI1TE82THRYOUQwZUF5NVR2RTd2bE9fTV80RTFEdUt3c1plN1Y1OU1YQWFsWmZoTzh3MFFaNU91VVV0X3lObU9FNVRseW1sVEtiUVE?oc=5",
+     "time": "2026-12-18T00:22:30+00:00"
+    },
+    {
+     "title": "Meta Platforms (META) Up 3.8%: GF Value $904.16 vs $703.80",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWjJ6Y3RmZmlXTDdRUXUzU29VTmxud0RhZVVNQm5oREM3RGJNSGcwLW9SZFlVOHRZQ3FISkszRzdONnc0V0wzcnVHN3N2aDB3Yk9NSVFhZ1lBVkxkTEVLeWVHQTJHbUhTZXNuTm05Q3M0MHdSV0FXTGlWaUE3NWJISEI4MXB2UEZqT3FKZV9mY1hVdw?oc=5",
+     "time": "2026-12-17T22:18:03+00:00"
+    }
+   ],
+   "plan": {
+    "level": 712.45,
+    "risk": 13.3,
+    "atr": 26.5949,
+    "stop": 699.15,
+    "target": 725.75,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 703.8
+   },
+   "daily": {
+    "dates": [
+     "2026-11-05",
+     "2026-11-06",
+     "2026-11-09",
+     "2026-11-10",
+     "2026-11-11",
+     "2026-11-12",
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17"
+    ],
+    "close": [
+     605.08,
+     610.15,
+     641.37,
+     641.39,
+     628.77,
+     623.61,
+     641.69,
+     626.41,
+     618.87,
+     616.38,
+     596.22,
+     560.84,
+     597.6,
+     589.82,
+     609.89,
+     628.96,
+     633.47,
+     647.97,
+     646.3,
+     627.51,
+     625.7,
+     650.6,
+     660.62,
+     651.17,
+     649.34,
+     687.34,
+     659.14,
+     657.72,
+     677.91,
+     703.8
+    ],
+    "high": [
+     634.99,
+     625.6,
+     647.25,
+     647.28,
+     648.45,
+     630.32,
+     643.91,
+     640.7,
+     627.48,
+     620.81,
+     630.06,
+     588.69,
+     602.46,
+     600.32,
+     611.06,
+     636.62,
+     641.85,
+     652.55,
+     655.75,
+     636.97,
+     651.29,
+     659.18,
+     669.3,
+     662.75,
+     673.42,
+     688.0,
+     692.65,
+     678.41,
+     681.31,
+     712.45
+    ],
+    "low": [
+     583.8,
+     606.66,
+     630.0,
+     635.5,
+     627.97,
+     618.92,
+     624.79,
+     620.14,
+     613.51,
+     610.3,
+     595.78,
+     558.68,
+     579.78,
+     584.26,
+     567.75,
+     620.8,
+     621.8,
+     631.79,
+     637.71,
+     625.0,
+     622.45,
+     637.32,
+     655.2,
+     639.75,
+     642.8,
+     660.53,
+     657.19,
+     657.71,
+     661.55,
+     687.5
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "10:10",
+     "bars": 69,
+     "target": 0.2076,
+     "stop": 0.253,
+     "neither": 0.5394,
+     "green": 0.4394,
+     "avgR": -0.0843,
+     "closeMedian": 711.221,
+     "closeP5": 702.4962,
+     "closeP95": 721.234,
+     "verdict": [
+      "손익분기 근처: 한쪽에 닿은 경우 중 목표가 먼저 45% (손익분기 50%).",
+      "리플레이의 54%는 청산 시각까지 어느 쪽에도 닿지 않아, 마감 직전 가격이 결과를 정합니다."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 7,
+     "target": 2,
+     "stop": 1,
+     "neither": 4,
+     "avgR": -0.0837,
+     "trades": [
+      {
+       "date": "2026-09-24",
+       "entryTime": "10:10",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-01",
+       "entryTime": "10:45",
+       "outcome": "close",
+       "r": 0.0202
+      },
+      {
+       "date": "2026-12-07",
+       "entryTime": "11:10",
+       "outcome": "close",
+       "r": -0.5601
+      },
+      {
+       "date": "2026-12-08",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.5879
+      },
+      {
+       "date": "2026-12-11",
+       "entryTime": "10:25",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-14",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-12-17",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.4584
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 2,
+    "limitedBy": "현금",
+    "entry": 712.45,
+    "stop": 699.15,
+    "target": 725.75,
+    "cost": 1424.9,
+    "lossAtStop": 26.6,
+    "gainAtTarget": 26.6,
+    "paper": true
+   },
+   "result": null
+  }
+ ]
+}

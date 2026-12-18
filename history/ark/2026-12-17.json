@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-17",
+ "buy": [
+  {
+   "ticker": "ACHR",
+   "company": "Archer Aviation Inc.",
+   "shares": 901777,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ],
+ "sell": []
+}

@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-21",
+ "buy": [
+  {
+   "ticker": "ACHR",
+   "company": "Archer Aviation Inc.",
+   "shares": 570260,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 11451,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia Corp",
+   "shares": 10500,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "AMZN",
+   "company": "Amazon.com Inc",
+   "shares": 8846,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "META",
+   "company": "Meta Platforms, Inc.",
+   "shares": 3270,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

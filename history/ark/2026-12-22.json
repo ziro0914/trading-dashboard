@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-22",
+ "buy": [
+  {
+   "ticker": "ACHR",
+   "company": "Archer Aviation Inc.",
+   "shares": 944962,
+   "funds": [
+    "ARKK",
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "KLAR",
+   "company": "Klarna Group PLC",
+   "shares": 107240,
+   "funds": [
+    "ARKF"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 9361,
+   "funds": [
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 7860,
+   "funds": [
+    "ARKX"
+   ]
+  }
+ ]
+}

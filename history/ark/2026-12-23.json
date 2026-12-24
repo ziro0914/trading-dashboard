@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-23",
+ "buy": [
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 38709,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "TSM",
+   "company": "Taiwan Semiconductor Manufacturing Company Limited",
+   "shares": 25733,
+   "funds": [
+    "ARKK",
+    "ARKW"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 57255,
+   "funds": [
+    "ARKK",
+    "ARKW"
+   ]
+  },
+  {
+   "ticker": "ANT",
+   "company": "Anthropic, PBC",
+   "shares": 10463,
+   "funds": [
+    "ARKW"
+   ]
+  }
+ ]
+}

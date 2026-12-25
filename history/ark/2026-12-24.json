@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-24",
+ "buy": [
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG",
+   "shares": 25401,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "TSLA",
+   "company": "Tesla Inc",
+   "shares": 8760,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

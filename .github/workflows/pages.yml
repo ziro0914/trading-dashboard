@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      telegram:
+        description: "텔레그램 신호등도 보내기"
+        type: boolean
+        default: false
   schedule:
     # 평일 미국장 개장 전(13:00 UTC)과 마감 뒤(21:30 UTC)
     - cron: "0 13 * * 1-5"
@@ -47,6 +52,13 @@ jobs:
           git add history/daytrade
           git diff --staged --quiet || (git commit -m "모의매매 기록 저장" && git push)
       - run: python build_site.py
+      - name: 텔레그램 신호등 알림 (개장 전·마감 뒤, 비밀값 없으면 건너뜀)
+        if: github.event.schedule == '0 13 * * 1-5' || github.event.schedule == '30 21 * * 1-5' || inputs.telegram
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python telegram_notify.py
       - name: 순위 기록 저장
         run: |
           git config user.name "github-actions[bot]"

@@ -1258,7 +1258,14 @@ function renderSignal(item) {
   const chart = card("가격과 매매 구간 (최근 180일)", chartBox("sigChart", false));
   const levels = card("가격대", levelRows(item),
     el("p", "muted", "매수·익절 가격은 가까운 지지·저항(최고·최저가, 이동평균, 볼린저밴드)에서 고르고, 없으면 ATR(하루 평균 변동폭) 배수로 정합니다. 손절은 단타로 산 물량에만 적용하는 기준입니다."));
-  main.append(head, chart, levels);
+  if (item.lights) {
+    const lamp = el("div");
+    lamp.append(el("div", "muted", "주식신호등 (추세·MACD·RSI·거래량·52주 고점)"), lightHero(item.lights));
+    head.insertBefore(lamp, head.querySelector(".verdict"));
+    main.append(head, lightCard(item.lights, "신호등 지표별 신호"), chart, levels);
+  } else {
+    main.append(head, chart, levels);
+  }
   side.append(positionCard(item), backtestCard(item), decayCard(item), indicatorCard(item));
   $("sigDetail").replaceChildren(main, side);
 
@@ -1282,7 +1289,10 @@ async function routeSignals(hash) {
       const a = el("a");
       a.href = `#signals/${item.ticker}`;
       a.dataset.ticker = item.ticker;
-      a.append(document.createTextNode(item.ticker), el("small", item.signal, SIGNALS[item.signal]));
+      const name = el("span");
+      if (item.lights) name.append(lightDot(item.lights.color));
+      name.append(item.ticker);
+      a.append(name, el("small", item.signal, SIGNALS[item.signal]));
       return a;
     }));
     $("sigNote").textContent = items.length
@@ -1301,6 +1311,48 @@ const LIGHTS = { green: "초록", yellow: "노랑", red: "빨강" };
 const LIGHT_VERDICT = { green: "초록불 · 흐름 우호적", yellow: "노란불 · 관망", red: "빨간불 · 주의" };
 const LIGHT_ORDER = ["green", "yellow", "red"];
 function lightDot(color) { return el("span", `tl-dot ${color || ""}`); }
+function lightHero(lights) {
+  const lamp = el("div", "tl-lamp");
+  lamp.setAttribute("aria-hidden", "true");
+  ["red", "yellow", "green"].forEach((c) => lamp.append(el("span", `${c}${c === lights.color ? " on" : ""}`)));
+  const verdict = el("div");
+  verdict.append(el("div", `tl-verdict tl-text ${lights.color}`, LIGHT_VERDICT[lights.color]),
+    el("div", "muted", `점수 ${lights.score > 0 ? "+" : ""}${lights.score} · 초록 ${lights.counts.green} · 노랑 ${lights.counts.yellow} · 빨강 ${lights.counts.red}`));
+  const hero = el("div", "tl-hero");
+  hero.append(lamp, verdict);
+  return hero;
+}
+function lightCard(lights, title = "지표별 신호") {
+  const list = el("ul", "tl-rows");
+  lights.lights.forEach((item) => {
+    const li = el("li");
+    li.append(lightDot(item.color), el("b", "", item.name), el("span", "value", item.value), el("span", "muted", item.text));
+    list.append(li);
+  });
+  return card(title, list,
+    el("p", "muted", "초록 +1, 노랑 0, 빨강 −1을 더해 종합합니다. 초록이 많을수록 추세·탄력이 좋은 상태, 빨강이 많을수록 약한 상태입니다. 앞으로의 주가를 보장하지 않습니다."));
+}
+const LIGHT_PERIODS = ["1년", "3년", "5년"];
+function drawLightChart(data) {
+  const windows = data.windows || {};
+  const available = LIGHT_PERIODS.filter((p) => windows[p]);
+  if (!available.includes(state.lightPeriod)) state.lightPeriod = available[0] || "전체";
+  const w = windows[state.lightPeriod];
+  if (!w) return;
+  $("lightPeriods").replaceChildren(...available.map((period) => {
+    const button = el("button", "", period);
+    button.type = "button";
+    button.setAttribute("aria-pressed", String(period === state.lightPeriod));
+    button.addEventListener("click", () => { state.lightPeriod = period; drawLightChart(data); });
+    return button;
+  }));
+  const dollars = (v) => `$${Number(v).toLocaleString("en-US", { maximumFractionDigits: 2 })}`;
+  draw("light", $("lightChart"), [
+    line(data.ticker, w.close, css("--s1")),
+    line("50일 평균", w.ma50, css("--s2")),
+    line("200일 평균", w.ma200, css("--s3")),
+  ], w.dates, dollars);
+}
 function renderLightBoard() {
   const filter = state.lightFilter || "all";
   const rated = state.index.filter((item) => item.light);
@@ -1360,30 +1412,17 @@ async function openLight(ticker) {
   title.append(el("h1", "", ticker), el("span", "muted", info.longName || info.shortName || ""));
   const quote = el("div", "quote");
   quote.append(el("span", "price", `$${number(price)}`), el("span", `change ${tone(ratio)}`, arrow(ratio)));
-  const lamp = el("div", "tl-lamp");
-  lamp.setAttribute("aria-hidden", "true");
-  ["red", "yellow", "green"].forEach((c) => lamp.append(el("span", `${c}${c === lights.color ? " on" : ""}`)));
-  const verdict = el("div");
-  verdict.append(el("div", `tl-verdict tl-text ${lights.color}`, LIGHT_VERDICT[lights.color]),
-    el("div", "muted", `점수 ${lights.score > 0 ? "+" : ""}${lights.score} · 초록 ${lights.counts.green} · 노랑 ${lights.counts.yellow} · 빨강 ${lights.counts.red}`));
-  const hero = el("div", "tl-hero");
-  hero.append(lamp, verdict);
-  const stockLink = el("a", "back", "종목 화면에서 차트·뉴스 보기 →");
+  const stockLink = el("a", "back", "종목 화면에서 뉴스·MDD 더 보기 →");
   stockLink.href = `?t=${encodeURIComponent(ticker)}#stock`;
-  head.append(title, quote, hero, el("p", "muted", `${data.priceDate} 종가 기준`), stockLink);
-  const list = el("ul", "tl-rows");
-  lights.lights.forEach((item) => {
-    const li = el("li");
-    const name = el("b", "", item.name);
-    li.append(lightDot(item.color), name, el("span", "value", item.value), el("span", "muted", item.text));
-    list.append(li);
-  });
-  const detail = card("지표별 신호", list,
-    el("p", "muted", "초록이 많을수록 추세·탄력이 좋은 상태, 빨강이 많을수록 약한 상태입니다. 앞으로의 주가를 보장하지 않습니다."));
+  head.append(title, quote, lightHero(lights), el("p", "muted", `${data.priceDate} 종가 기준`), stockLink);
+  const periods = el("div", "periods");
+  periods.id = "lightPeriods";
+  const chart = card("주가", periods, chartBox("lightChart", false));
   const main = el("div", "stack"), side = el("div", "stack");
-  main.append(head);
-  side.append(detail);
+  main.append(head, chart);
+  side.append(lightCard(lights));
   box.replaceChildren(main, side);
+  drawLightChart({ ...data, ticker });
   renderLightBoard();
 }
 function routeLights() {

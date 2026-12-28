@@ -54,3 +54,13 @@ def test_build_skips_failures():
     payload = signals.build(loader)
     assert [item["ticker"] for item in payload["items"]] == ["SOXL"]
     assert "PLTR" in payload["errors"]
+
+
+def test_build_adds_traffic_lights():
+    hist = fake_history()
+    hist["Volume"] = 1_000_000.0
+
+    payload = signals.build(lambda ticker: hist if ticker == "SOXL" else None)
+    light = payload["items"][0]["lights"]
+    assert light["color"] in {"green", "yellow", "red"}
+    assert len(light["lights"]) == 6

@@ -176,6 +176,26 @@ details summary { cursor: pointer; font-size: 14px; }
 .tl-mix i { display: block; height: 100%; }
 .tl-mix .green { background: var(--tl-green); } .tl-mix .yellow { background: var(--tl-yellow); } .tl-mix .red { background: var(--tl-red); }
 #lightTest td:first-child { white-space: normal; }
+.bs-hero { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin: 6px 0 4px; }
+.bs-lamps { display: flex; gap: 9px; padding: 10px 14px; background: #1b1f27; border-radius: 10px; }
+.bs-lamps span { width: 30px; height: 30px; border-radius: 50%; background: #3a3f49; opacity: .5; }
+.bs-lamps span.on { opacity: 1; background: radial-gradient(circle at 40% 40%, #ffe2a8, #f29a1d 55%, #b95f00); box-shadow: 0 0 14px 3px rgba(242, 154, 29, .55); }
+.bs-count { font-size: 20px; font-weight: 700; }
+.bs-count.c2 { color: var(--tl-yellow-text); } .bs-count.c3 { color: var(--up); }
+.bs-dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; background: var(--line); }
+.bs-dot.on { background: #f29a1d; box-shadow: 0 0 6px rgba(242, 154, 29, .7); }
+.bs-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 10px 0 4px; }
+.bs-steps div { padding: 7px 8px; font-size: 12.5px; text-align: center; background: var(--panel); border-radius: 6px; }
+.bs-steps div.now { color: #fff; background: var(--accent); font-weight: 600; }
+.bs-steps b { display: block; font-size: 14px; }
+.guide h3 { margin: 18px 0 6px; font-size: 16px; }
+.guide h3:first-of-type { margin-top: 4px; }
+.guide p { margin: 4px 0; }
+.guide ul { margin: 4px 0; padding-left: 20px; }
+.guide li { margin: 3px 0; }
+.guide .hl { color: var(--tl-yellow-text); font-weight: 600; }
+.guide table { margin: 8px 0; }
+@media (max-width: 480px) { .bs-lamps span { width: 24px; height: 24px; } .bs-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 footer { padding-top: 12px; }
 
 @media (max-width: 860px) {
@@ -211,6 +231,7 @@ footer { padding-top: 12px; }
     <a href="#gurus" data-view="gurus">대가 투자자</a>
     <a href="#signals" data-view="signals">매매 신호</a>
     <a href="#lights" data-view="lights">주식신호등</a>
+    <a href="#guide" data-view="guide">매수 기준</a>
     <a href="#trades" data-view="trades">모의매매</a>
   </nav>
 </header>
@@ -268,6 +289,15 @@ footer { padding-top: 12px; }
           <span class="muted" id="tags"></span>
         </div>
         <div class="quote"><span class="price" id="price"></span><span class="change" id="change"></span></div>
+      </section>
+      <section class="card" id="buyCard" hidden>
+        <div class="card-head"><h2>매수 신호 5개</h2><a class="muted" href="#guide">기준 보기</a></div>
+        <div class="bs-hero"><div class="bs-lamps" id="buyLamps"></div><div><div class="bs-count" id="buyCount"></div><div class="muted" id="buyAction"></div></div></div>
+        <div class="bs-steps" id="buySteps"></div>
+        <ul class="tl-rows" id="buyRows"></ul>
+        <h2 style="margin-top:14px">얼마나 살지: 이만큼 빠진 해는 몇 번이었나</h2>
+        <div class="scroll"><table id="buyDepths"></table></div>
+        <p class="muted" id="buyNote"></p>
       </section>
       <div class="layout">
         <div class="stack">
@@ -348,6 +378,62 @@ footer { padding-top: 12px; }
       <p id="lightTestVerdict"></p>
       <div class="scroll"><table id="lightTest"></table></div>
       <p class="muted" id="lightTestNote"></p>
+    </section>
+  </div>
+
+  <div id="viewGuide" class="stack" hidden>
+    <section class="card guide">
+      <h2>미국주식 매수 타이밍: 신호 5개</h2>
+      <p class="muted">출처: 겨울잠(@gyeoul_jam) 게시물 「미국주식 매수 타이밍」과 그 안에 인용된 책 106~117쪽 내용을 정리했습니다. 수치는 게시물 기준(2026년 12월 28~29일)입니다. 매수 추천이 아니라 참고 기준입니다.</p>
+      <div class="risk" id="guideNow"></div>
+
+      <h3>하나. 공포지수 20 미만</h3>
+      <p>CNN이 매일 발표하는 공포·탐욕 지수(Fear &amp; Greed Index)입니다. 0에 가까울수록 공포, 100에 가까울수록 탐욕입니다.</p>
+      <p class="hl">20 아래로 내려가면 켜집니다.</p>
+      <p>2026년에는 3월, 10월, 11월에 20 아래로 내려갔고, 게시물 작성일(12월 29일)에는 52였습니다.</p>
+
+      <h3>둘. VIX 30 이상</h3>
+      <p>앞으로 한 달 동안 시장이 얼마나 출렁일지 보여주는 숫자입니다(S&amp;P500 옵션으로 계산하는 변동성 지수).</p>
+      <p class="hl">30을 넘으면 켜집니다. 시장이 겁에 질린 상태입니다.</p>
+
+      <h3>셋. RSI 30 이하</h3>
+      <p>너무 빨리, 많이 팔렸는지 알려주는 숫자입니다(14일 상대강도지수).</p>
+      <p class="hl">하루 단위로 30 이하, 일주일 단위로 35 이하를 봅니다. 둘 중 하나면 켜집니다.</p>
+
+      <h3>넷. 고점에서 내려온 폭</h3>
+      <p>그해 고점 대비 최대 하락률을 해마다 쟀을 때의 평균을 기준으로 씁니다.</p>
+      <ul>
+        <li>S&amp;P500(SPY, 1993~2026년, 34년): 해마다 평균 <b>-14.2%</b> 빠졌고, 평균보다 더 빠진 해는 12번입니다. <span class="hl">그래서 -14%부터 신호로 셉니다.</span></li>
+        <li>나스닥100(QQQ, 1999~2026년): 해마다 평균 <b>-20.5%</b> 빠졌고, 평균보다 더 빠진 해는 8번입니다. 2026년에도 11월에 -19.9%까지 갔습니다. <span class="hl">QQQ는 -20%부터 신호로 셉니다.</span></li>
+      </ul>
+      <p class="muted">이 사이트의 종목 화면에서는 종목마다 자기 과거 기록으로 해마다 평균 낙폭을 다시 계산해 기준으로 쓰고, 지금 낙폭은 52주 고점 대비로 잽니다.</p>
+
+      <h3>다섯. 200일 평균선 이탈</h3>
+      <p>200일선은 최근 200거래일의 평균 가격입니다.</p>
+      <p class="hl">주가가 200일선보다 5% 넘게 아래로 내려오면 켜집니다.</p>
+      <p>예: 애플은 2025년 3월 210달러에서 이 신호가 켜졌고, 4월에 172달러까지 더 빠졌다가 연말에는 272달러였습니다. (결과를 알고 고른 과거 사례입니다.)</p>
+
+      <h3>켜진 개수를 센다</h3>
+      <table>
+        <tr><th>켜진 개수</th><th>행동</th></tr>
+        <tr><td>0개</td><td>매달 사던 것만 산다</td></tr>
+        <tr><td>1개</td><td>지켜본다</td></tr>
+        <tr><td>2개</td><td>살 돈을 준비한다</td></tr>
+        <tr><td>3개 이상</td><td class="hl">비중을 늘린다</td></tr>
+      </table>
+
+      <h3>얼마나 살지는 확률로 정한다</h3>
+      <p>S&amp;P500이 34년 중 그 깊이까지 내려간 해의 수(SPY 수정종가 1993~2026년):</p>
+      <table>
+        <tr><th>고점 대비</th><th>해의 수</th><th>대략</th></tr>
+        <tr><td>-10%</td><td>17번</td><td>2년에 한 번</td></tr>
+        <tr><td>-14%</td><td>12번</td><td>3년에 한 번</td></tr>
+        <tr><td>-20%</td><td>6번</td><td>6년에 한 번</td></tr>
+        <tr><td>-30%</td><td>3번</td><td>11년에 한 번</td></tr>
+        <tr><td>-47%</td><td>1번</td><td>34년에 한 번 (2008년)</td></tr>
+      </table>
+      <p class="hl">드물게 오는 가격일수록 더 산다.</p>
+      <p class="muted">종목 화면의 「매수 신호 5개」 카드에서 같은 표를 그 종목의 과거 기록으로 계산해 보여주고, 각 깊이에 해당하는 가격(52주 고점 기준)도 함께 적었습니다.</p>
     </section>
   </div>
 
@@ -762,6 +848,62 @@ function stat(label, value) {
   row.append(el("span", "", label), el("span", "", value));
   return row;
 }
+
+const BUY_STEPS = [["0개", "매달 사던 것만"], ["1개", "지켜본다"], ["2개", "살 돈 준비"], ["3개+", "비중 늘리기"]];
+const BUY_ACTIONS = ["매달 사던 것만 산다", "지켜본다", "살 돈을 준비한다", "비중을 늘린다"];
+function renderBuySignals() {
+  const own = state.stock.buySignals;
+  const market = state.market?.marketSignals;
+  $("buyCard").hidden = !own;
+  if (!own) return;
+  const items = [...(market || []), ...own.signals];
+  const count = items.filter((item) => item.on).length;
+  $("buyLamps").replaceChildren(...items.map((item) => {
+    const lamp = el("span", item.on ? "on" : "");
+    lamp.title = item.name;
+    return lamp;
+  }));
+  const step = Math.min(count, 3);
+  $("buyCount").textContent = `${items.length}개 중 ${count}개 켜짐`;
+  $("buyCount").className = `bs-count c${step}`;
+  $("buyAction").textContent = `→ ${BUY_ACTIONS[step]}`;
+  $("buySteps").replaceChildren(...BUY_STEPS.map(([n, text], i) => {
+    const box = el("div", i === step ? "now" : "");
+    box.append(el("b", "", n), text);
+    return box;
+  }));
+  $("buyRows").replaceChildren(...items.map((item) => {
+    const li = el("li");
+    li.append(el("span", `bs-dot${item.on ? " on" : ""}`), el("b", "", item.name), el("span", "value", item.value), el("span", "muted", item.rule));
+    return li;
+  }));
+  const head = el("tr");
+  head.append(...["고점 대비", "이만큼 빠진 해", "대략", "그 가격"].map((t) => el("th", "", t)));
+  const rows = own.depths.map((row) => {
+    const tr = el("tr");
+    const every = row.every == null ? "없었음" : row.every < 1.5 ? "거의 매년" : `${Math.round(row.every)}년에 한 번`;
+    tr.append(el("td", "", `${(row.depth * 100).toFixed(0)}%`), el("td", "", `${row.count}번 / ${row.years}년`),
+      el("td", "", every), el("td", "", `$${number(row.price)}`));
+    if (own.gapHigh <= row.depth) tr.className = "now";
+    return tr;
+  });
+  $("buyDepths").className = "levels";
+  $("buyDepths").replaceChildren(head, ...rows);
+  const first = own.drops[0]?.year, last = own.drops[own.drops.length - 1]?.year;
+  $("buyNote").textContent = `해마다 그해 고점 대비 최대 하락률(${first}~${last}년, 수정종가)로 셌습니다. 이 종목의 해마다 평균 낙폭은 ${(own.average * 100).toFixed(1)}%이고, ` +
+    `가격은 52주 고점 $${number(own.high)} 기준입니다. 지금 52주 고점 대비 ${signed(own.gapHigh)}. 공포지수·VIX는 시장 전체 신호라 모든 종목에 같습니다. 참고용이며 매수 추천이 아닙니다.`;
+}
+function renderGuide() {
+  const market = state.market;
+  if (!market?.marketSignals) { $("guideNow").replaceChildren(); return; }
+  const fear = market.fear;
+  $("guideNow").replaceChildren(
+    riskCell("지금 공포지수", fear ? `${fear.score.toFixed(0)} (${fear.rating})` : "자료 없음"),
+    riskCell("지금 VIX", market.vix == null ? "-" : market.vix.toFixed(1)),
+    riskCell("시장 신호", `${market.marketSignals.filter((item) => item.on).length}개 켜짐 / 2개`),
+    riskCell("기준일", market.date || "-"),
+  );
+}
 function renderStock() {
   const { ticker, info } = state.stock;
   $("stock").hidden = false;
@@ -795,6 +937,7 @@ function renderStock() {
   newsList("news", state.stock.news);
   renderStar();
   renderTechnical(state.stock.technical);
+  renderBuySignals();
 
   const head = ["기간", `${ticker} MDD`];
   if (state.stock.benchmark) head.push(`${state.stock.benchmark} MDD`);
@@ -1586,7 +1729,7 @@ function route() {
   const view = location.hash.startsWith("#trades") ? "trades"
     : location.hash.startsWith("#signals") ? "signals"
     : location.hash.startsWith("#lights") ? "lights"
-    : ["#stock", "#flows", "#gurus"].includes(location.hash) ? location.hash.slice(1) : "home";
+    : ["#stock", "#flows", "#gurus", "#guide"].includes(location.hash) ? location.hash.slice(1) : "home";
   $("viewHome").hidden = view !== "home";
   $("viewTrades").hidden = view !== "trades";
   $("viewSignals").hidden = view !== "signals";
@@ -1597,6 +1740,7 @@ function route() {
   $("viewStock").hidden = view !== "stock";
   $("viewFlows").hidden = view !== "flows";
   $("viewGurus").hidden = view !== "gurus";
+  $("viewGuide").hidden = view !== "guide";
   document.querySelectorAll(".tabs a").forEach((link) => {
     if (link.dataset.view === view) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -1617,7 +1761,8 @@ async function main() {
   if (!index) throw new Error("index");
   state.index = index.tickers;
   $("updated").textContent = `데이터 갱신: ${new Date(index.updated).toLocaleString("ko-KR")} · ${index.tickers.length}개 종목`;
-  if (market) { renderStrip(market); renderIndices(market); }
+  state.market = market;
+  if (market) { renderStrip(market); renderIndices(market); renderGuide(); }
   renderMovers();
   renderWatchlist();
   renderEarnings();

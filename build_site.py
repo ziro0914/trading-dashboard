@@ -24,6 +24,7 @@ from data import (
     short_name,
 )
 import ark_trades
+import buy_signals
 import daytrade
 import etf_flows
 import light_stats
@@ -142,6 +143,22 @@ def light_index(stats) -> dict | None:
     }
 
 
+def build_buy_signals(ticker, hist) -> dict | None:
+    try:
+        return buy_signals.ticker_signals(hist["Close"], hist["Adj Close"])
+    except Exception as error:
+        print("BUY SIGNALS FAIL", ticker, repr(error)[:160], flush=True)
+        return None
+
+
+def load_fear():
+    try:
+        return buy_signals.load_fear_greed()
+    except Exception as error:
+        print("FEAR GREED FAIL", repr(error)[:200], flush=True)
+        return None
+
+
 def build_ticker(ticker, benchmark) -> dict:
     hist = load_history(ticker)
     if len(hist) < 2:
@@ -174,6 +191,7 @@ def build_ticker(ticker, benchmark) -> dict:
         "technical": technical_summary(hist["Close"]),
         "lights": lights.evaluate(hist["Close"], hist["Volume"]),
         "lightStats": build_light_stats(ticker, hist, info),
+        "buySignals": build_buy_signals(ticker, hist),
         "windows": windows,
         "news": [{**item, "time": item["time"].isoformat()} for item in news],
     }
@@ -195,8 +213,12 @@ def build_market() -> dict:
                 }
             )
     spx, vix = market["^GSPC"].dropna(), market["^VIX"].dropna()
+    vix_last = float(vix.iloc[-1]) if len(vix) else None
+    fear = load_fear()
     return {
         "rows": rows,
+        "fear": fear,
+        "marketSignals": buy_signals.market_signals(fear, vix_last),
         "spxGap": float(spx.iloc[-1] / spx.tail(200).mean() - 1) if len(spx) >= 200 else None,
         "vix": float(vix.iloc[-1]) if len(vix) else None,
         "date": day(spx.index[-1]),

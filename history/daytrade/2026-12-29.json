@@ -1,0 +1,971 @@
+{
+ "date": "2026-12-29",
+ "created": "2026-12-29T13:53:44.232015+00:00",
+ "universe": 97,
+ "hits": 9,
+ "others": [
+  {
+   "ticker": "ABBV",
+   "close": 293.21,
+   "breakout": 0.0006,
+   "volumeRatio": 0.606
+  },
+  {
+   "ticker": "SNOW",
+   "close": 302.31,
+   "breakout": 0.0086,
+   "volumeRatio": 0.3941
+  },
+  {
+   "ticker": "VZ",
+   "close": 51.33,
+   "breakout": 0.0008,
+   "volumeRatio": 0.5994
+  },
+  {
+   "ticker": "MCD",
+   "close": 287.81,
+   "breakout": 0.001,
+   "volumeRatio": 0.5407
+  },
+  {
+   "ticker": "RBLX",
+   "close": 78.48,
+   "breakout": 0.0051,
+   "volumeRatio": 0.6366
+  },
+  {
+   "ticker": "T",
+   "close": 24.48,
+   "breakout": 0.0016,
+   "volumeRatio": 0.4469
+  }
+ ],
+ "cashPerTrade": 1666.6667,
+ "trades": [
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "sector": "Technology",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "AVGO",
+    "close": 404.12,
+    "change": 0.0144,
+    "priorHigh": 399.79,
+    "breakout": 0.0108,
+    "volumeRatio": 0.4697,
+    "dollarVolume": 6412131550.5249,
+    "high20": 404.65
+   },
+   "others": [],
+   "earnings": "2027-03-03",
+   "news": [
+    {
+     "title": "AVGO Stock Back Above $400: Erste Upgrade and a $0.72 Dividend Paid December 31",
+     "source": "FinanceFeeds",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbVpMRFpYRUFIeG9zaDBNSkhjM0JnNndyUFdDbmNpOVlRQnZaNW9XaVJXaGYtTmNROS1jbHYtcHVkVllVQzRYb04xX1F2OHhMYzA1RlBwVERDYmRKZ0E5VWd4SG1tb2l6U2IxNDFib1I2YlJpU2pnQg?oc=5",
+     "time": "2026-12-29T12:32:22+00:00"
+    },
+    {
+     "title": "Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-teams-frore-systems-cool-112122900.html",
+     "time": "2026-12-29T11:21:22+00:00"
+    },
+    {
+     "title": "Broadcom: The Footnote Answered For The CEO (AVGO)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2R0Vm1qMlRHbWk3LXhwVjJkcENDOUd4UDZPNGlDNzdQRS11OGYzdktnam5POENQTGZGWmp6MGE0TVdJcFRJWFgtNThWSDh5N3NZTm5Rd0dkS1NiSUtWYUxNdVBCd0xHeDlPeXhKZGxmRVBiWWdwV3JHSHg3QVcyVHFjVnZfZWRpZmU4?oc=5",
+     "time": "2026-12-29T11:13:56+00:00"
+    },
+    {
+     "title": "Frore Systems Collaborates with Broadcom to Deliver LiquidJet to Cool Next-Generation 3.5D AI XPUs",
+     "source": "PR Newswire",
+     "link": "https://finance.yahoo.com/technology/ai/articles/frore-systems-collaborates-broadcom-deliver-105100968.html",
+     "time": "2026-12-29T10:51:00+00:00"
+    },
+    {
+     "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-delivers-101302220.html",
+     "time": "2026-12-29T10:13:02+00:00"
+    },
+    {
+     "title": "What's Going On With Broadcom Stock Tuesday?",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMHhSRTR6VThid280Vk9rVFl6b2dLS3h5ZXBFc3VTSmN1cjBQZl9HY0tIcUpUcE9NSjRuc3VtUHJtTGFXZWIwZ3lUSVo0dmJHcTNvdTNINWRYbWdOUGtwb29iWTR0YS1OZFlYVlF6VWJOUUdUd3VJUkJYWEh6RjhmdHkwNzEwWjFIN0pBalo1dnd6eThKbml6ZTdWd0ZFTVk?oc=5",
+     "time": "2026-12-29T10:00:15+00:00"
+    },
+    {
+     "title": "Broadcom (AVGO) Up 1.4%: GF Value $492.41 vs $404.12",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHpicWktc2JwekNyeTNlMEpadVdJY3BjS1g2dDJuVzQxUXMxNWJnQ3U2bXJNcXRVT0ZJRmZZMkUwdDVkZWN5UTd5V3h1WW8yQllTbVB0N3B6TVo0ZlBrQlpkRWc3MnF4dEl3dHZYN1FFeGxpWWdxOTdrNVhDVXplNlNZU3ZfYTZKY3c?oc=5",
+     "time": "2026-12-29T00:30:28+00:00"
+    },
+    {
+     "title": "Dear Broadcom Stock Fans, Mark Your Calendars for January 1",
+     "source": "Barchart",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dear-broadcom-stock-fans-mark-204451398.html",
+     "time": "2026-12-28T20:44:51+00:00"
+    }
+   ],
+   "plan": {
+    "level": 404.65,
+    "risk": 8.55,
+    "atr": 17.0966,
+    "stop": 396.1,
+    "target": 413.2,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 404.12
+   },
+   "daily": {
+    "dates": [
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-28"
+    ],
+    "close": [
+     347.01,
+     333.4,
+     341.6,
+     354.05,
+     346.65,
+     304.41,
+     313.55,
+     301.08,
+     300.86,
+     312.34,
+     324.3,
+     341.86,
+     340.36,
+     344.08,
+     317.18,
+     310.22,
+     312.04,
+     316.37,
+     322.66,
+     350.8,
+     348.12,
+     349.95,
+     360.68,
+     389.05,
+     391.05,
+     399.79,
+     388.94,
+     399.65,
+     398.38,
+     404.12
+    ],
+    "high": [
+     358.47,
+     337.74,
+     344.0,
+     357.34,
+     369.26,
+     343.01,
+     324.46,
+     309.18,
+     301.27,
+     313.13,
+     329.82,
+     346.06,
+     343.88,
+     345.67,
+     328.92,
+     311.5,
+     315.1,
+     318.05,
+     345.7,
+     353.22,
+     366.17,
+     359.22,
+     368.52,
+     389.64,
+     395.0,
+     403.0,
+     389.69,
+     400.68,
+     401.18,
+     404.65
+    ],
+    "low": [
+     337.67,
+     327.8,
+     330.13,
+     340.74,
+     345.0,
+     301.02,
+     304.56,
+     297.8,
+     278.0,
+     304.75,
+     318.8,
+     330.0,
+     334.93,
+     337.81,
+     312.8,
+     300.75,
+     305.55,
+     306.69,
+     322.03,
+     329.5,
+     348.07,
+     349.71,
+     352.07,
+     368.0,
+     381.96,
+     389.83,
+     378.66,
+     384.0,
+     396.32,
+     393.62
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "9:55",
+     "bars": 72,
+     "target": 0.2794,
+     "stop": 0.3653,
+     "neither": 0.3553,
+     "green": 0.455,
+     "avgR": -0.0862,
+     "closeMedian": 404.6078,
+     "closeP5": 398.5187,
+     "closeP95": 410.681,
+     "verdict": [
+      "손절가 쪽으로 기울어짐: 목표가 먼저 43% vs 손익분기 50%."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 6,
+     "target": 3,
+     "stop": 1,
+     "neither": 2,
+     "avgR": 0.3675,
+     "trades": [
+      {
+       "date": "2026-10-06",
+       "entryTime": "10:05",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-11-11",
+       "entryTime": "11:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-11-12",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-17",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-18",
+       "entryTime": "11:40",
+       "outcome": "close",
+       "r": 0.2449
+      },
+      {
+       "date": "2026-12-21",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.0399
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 4,
+    "limitedBy": "현금",
+    "entry": 404.65,
+    "stop": 396.1,
+    "target": 413.2,
+    "cost": 1618.6,
+    "lossAtStop": 34.2,
+    "gainAtTarget": 34.2,
+    "paper": true
+   },
+   "result": null
+  },
+  {
+   "ticker": "BRK-B",
+   "name": "Berkshire Hathaway Inc.",
+   "sector": "Financial Services",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "BRK-B",
+    "close": 589.19,
+    "change": 0.0023,
+    "priorHigh": 587.84,
+    "breakout": 0.0023,
+    "volumeRatio": 0.6201,
+    "dollarVolume": 1901021542.8772,
+    "high20": 591.53
+   },
+   "others": [],
+   "earnings": "2027-03-01",
+   "news": [
+    {
+     "title": "Warren Buffett Drank Pepsi for Nearly 50 Years. Then a Former Neighbor Got Him to Try Cherry Coke. A Few Years After He Switched, He Started Buying Coca-Cola Stock, and It Now Pays Berkshire $848 Million a Year in Dividends",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPMWV3Ry1QeXRid1VmaUgzdF9BRXFFTUxoeTFVX3M2UXVfSm96TFhOTjJhZm1ZS1dkM1FFYnJIcVl2MHIzaE5SSWNUdlU5c2NvN3JOSTMtOEc2UWxsWFJDSjh2WjBObzJZMTNGRmYtQzBLVUVQNlJmQjhGbGhhTS1CVlpidkN6NDQ3cWVoNk05cXI2RlZVZ0d3R0tOc184elpDYm5nZVA4eGY5dDVweTJKb3NmVTBVQlY0Tm1Ja2tXMGthSURYMU1oRmtHcVRVMDFwbThCNXg0VVNMQTVScUtUYWpaVkcxd1BSbHEyOENQQnNmR1ktSUxUMk9QNzNEdGotR2FHUFJJUGhpRzZOSERSbkZiSV9fcW90UmI3Q3Q1bTd0NjJDeF9Ia2tZZVppMG5aSDh0NW9yRnBOdDRzcW9LblR2U2JONmZ5RjRTbVE5ODdOUFVGTndRdC1GRQ?oc=5",
+     "time": "2026-12-29T11:37:00+00:00"
+    },
+    {
+     "title": "Greg Abel Plowed $14.4 Billion Into Warren Buffett's Favorite Stock During the First 9 Months of 2026, and He Might be Even More Aggressive in 2027",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOUNzdFhWV3RiWDQ0NWpwTW5qUmNZUlpJYjl3WHFiXzBmb3B2ZW9PVWlfQWdTaUI4N2lMTWd2OFlwcVlEWW50dXE1cjB1RkZuUTlrbkxYWXAtcVFlYk9EMUJXdjZFRWpEcUhPcHFWcTFud0o3bXhPdEVkSHo3UVQ5ZGFiTGRDMVd4bzBYRHNjcGRFa2d0a2VhUDBOYUl6QXVPM0tqaDFRR0VPNDBaSVdPU0lBOGRoZWxuTlltVDBtcVBYME9ndkhadnNZMmpPbmE2S2V6Yi1GMHNMcXhNcjlUZjdqcFdPN0tESi1mS05ENE16b05HeVhF?oc=5",
+     "time": "2026-12-29T09:15:02+00:00"
+    },
+    {
+     "title": "Warren Buffett's Berkshire Hathaway Stock Nears 52-Week High",
+     "source": "Aktualita.co",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzS3Vtc1B4ZFQwREtYbk1CYnNPS3Z2UFN5aWRaXy1YSWZpSXp1aVlramM3akNoN2ZRbTVQNkIwYzBuZjBFblRLNS1PSkp6VzcxdWs3ZHlRakJ5UGxRR3ZvbmJFLW9XN1laR2Z2a3VKVGcySWJWVUpNYg?oc=5",
+     "time": "2026-12-29T08:00:12+00:00"
+    },
+    {
+     "title": "Berkshire Hathaway (BRK.B) Looks Pricey As The Valuation Debate Heats Up",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDlEbVBKU2JxeHdaMDFCQ25RZE1qc0NCNFpBN0lPdHJ4R0c3V1g3cnZ5QkROeWhmYkRFenJGajlpXzgtRjY5SDVKb0JUYXpaVjBxLVgzMm5pLXdUbGFMOXQ3ZFhQZF9XTGk5UHZIQ2IwS2oxbW5zM1F1MDNoSk95d3FmcXAzMmNEQTZBNVoxZ1NheVFOOXdFSFdIYw?oc=5",
+     "time": "2026-12-29T05:08:00+00:00"
+    },
+    {
+     "title": "Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today?",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY3NDbTA3YjZlU08tRlgwYUFNdG5LVGhjX0pnMnI4VEp2WjZJM2lQS3BkWXhZTlo5dXJTNGVCc2M0dGw3LWp5Ym1LanByaWF2Ym54MzFqZVo4UHZMQ0NzR0VQWWtGMm44OERJSXNsdTc0dnhSeE9DaTZlZTJmUkx4NXBlOFlKR2FoUG1aTDdXcmxPSHY5LWNHcWlSdmJmU05U?oc=5",
+     "time": "2026-12-29T01:06:00+00:00"
+    },
+    {
+     "title": "Is Berkshire Hathaway (BRK.B) Overvalued After 0.2% Rally?",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tWW1QNlZGd2xjS3J6aU9FVlQtTWwxeWI5VzlBLURDM0F2b0ltMFpZVTQxMWUzNnZkZDFFZzcxdHI0WTN5TmZ6UUdlWWRJQ1U?oc=5",
+     "time": "2026-12-29T00:49:24+00:00"
+    },
+    {
+     "title": "Berkshire Hathaway (BRK.A) Stock Could Be 25% Undervalued On Rising Rates",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd19ldWQyc2U4dFVjMkIzdFh6RkFPVS1MUnhtUEl1N09zMmh6UzQ3N2FNdEtCSW1QTlVjX2tnOWRHaU5aVHBORDIxTjNEX1NhaXBBS3Z2WUd0ZDZ3SHBCVk1rSUhpNXpKRFBCUGU4OGFyalhFOU1Kb0VDdHZEQWY0TkxNMTBiQmJqR205dm5JajJCY0ZFRTRlM01sblo5cml6Sy0weEx1TmR4TUdsZjBCdnhOeFllcEJYZlVYTlpGQy1EaVFTb0NPWlFCWVg5MXIySGc1VUttWjRMT1JPZ1huUkpjVTjSAeoBQVVfeXFMT1NnVkh5LW51YWpkM0Rld1RleWRuTHc0M3FsWEx2Wk40b1FDc2RIWVlsdzVXaVlMWlhsemtVa0FUalJNYzZFcmc4MVhKMEJBV3pMQ09OaHFPUkNUN0dwRnl5aV9RR1h1NW9Sa3BPLWplOFRwVzRKNzlweHEyaGRWdVRDY0M4dDZydUlEejFJRkNxNFhHNHdsb1NZVWxZUVNmQS1xQXZHY21Mbnh3SnBicjZtUjY4MGI1bDFtQXd6bGk5dFJuNlNRTnBOTzNxSHhNTWZHeWU5U1A1VmpjaHNYQXM0TFFwSU05dURR?oc=5",
+     "time": "2026-12-28T21:09:41+00:00"
+    },
+    {
+     "title": "Berkshire Is Up 18.3% in Abel’s First Year as CEO: Take Profits, or Buy More?",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTlRZ2xIM2JVLWF2anhSUTNFMnJzZ3VWRjhvMEtMbzNXWW05LUp3MGhXa2JHM2tWd2JkYWZ0V3ltcHZxVk5iSE85OWtJa1NQX0dpYzRleXAtWXdjOEFUQjZZd2xDU0RWRGQ1Y3ZPQnVUOXBxT1RIc0Izczh2STZnckJFZmYzVUV6aFdKSllCQTg0R0hCWl9kV0doMjBuNGs?oc=5",
+     "time": "2026-12-28T20:06:11+00:00"
+    }
+   ],
+   "plan": {
+    "level": 591.53,
+    "risk": 3.84,
+    "atr": 7.685,
+    "stop": 587.69,
+    "target": 595.37,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 589.19
+   },
+   "daily": {
+    "dates": [
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-28"
+    ],
+    "close": [
+     592.94,
+     592.85,
+     586.76,
+     574.62,
+     572.04,
+     570.0,
+     572.36,
+     577.21,
+     579.32,
+     580.79,
+     574.12,
+     573.72,
+     575.96,
+     574.46,
+     581.95,
+     576.28,
+     577.37,
+     571.49,
+     563.55,
+     560.72,
+     561.38,
+     554.25,
+     558.17,
+     566.62,
+     576.17,
+     577.74,
+     584.17,
+     585.42,
+     587.84,
+     589.19
+    ],
+    "high": [
+     595.15,
+     595.83,
+     592.01,
+     583.72,
+     573.13,
+     576.89,
+     575.6,
+     579.79,
+     581.47,
+     583.73,
+     583.04,
+     577.73,
+     578.52,
+     575.0,
+     585.0,
+     587.87,
+     578.5,
+     577.92,
+     572.55,
+     565.14,
+     564.29,
+     562.02,
+     558.77,
+     567.21,
+     578.69,
+     580.26,
+     585.0,
+     588.49,
+     588.5,
+     591.53
+    ],
+    "low": [
+     590.19,
+     588.55,
+     586.04,
+     573.09,
+     565.6,
+     566.52,
+     568.35,
+     571.34,
+     573.28,
+     579.5,
+     573.82,
+     573.72,
+     567.13,
+     568.43,
+     578.37,
+     575.1,
+     573.8,
+     568.2,
+     561.71,
+     559.62,
+     560.5,
+     552.41,
+     549.59,
+     555.01,
+     567.38,
+     574.8,
+     580.6,
+     584.87,
+     585.76,
+     588.33
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "9:50",
+     "bars": 73,
+     "target": 0.4189,
+     "stop": 0.2964,
+     "neither": 0.2847,
+     "green": 0.5689,
+     "avgR": 0.1297,
+     "closeMedian": 591.6519,
+     "closeP5": 588.9077,
+     "closeP95": 594.3031,
+     "verdict": [
+      "목표가 쪽으로 기울어짐: 목표가 먼저 59% vs 손익분기 50%."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 12,
+     "target": 3,
+     "stop": 3,
+     "neither": 6,
+     "avgR": -0.0163,
+     "trades": [
+      {
+       "date": "2026-10-14",
+       "entryTime": "14:10",
+       "outcome": "close",
+       "r": 0.8024
+      },
+      {
+       "date": "2026-10-15",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-10-20",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": 0.505
+      },
+      {
+       "date": "2026-10-21",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.1878
+      },
+      {
+       "date": "2026-10-22",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-11-02",
+       "entryTime": "10:40",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-11-03",
+       "entryTime": "11:00",
+       "outcome": "close",
+       "r": -0.2323
+      },
+      {
+       "date": "2026-11-04",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-11-05",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-11-12",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-12-23",
+       "entryTime": "10:00",
+       "outcome": "close",
+       "r": -0.5921
+      },
+      {
+       "date": "2026-12-28",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.4905
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 2,
+    "limitedBy": "현금",
+    "entry": 591.53,
+    "stop": 587.69,
+    "target": 595.37,
+    "cost": 1183.0601,
+    "lossAtStop": 7.68,
+    "gainAtTarget": 7.68,
+    "paper": true
+   },
+   "result": null
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks, Inc.",
+   "sector": "Technology",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "ANET",
+    "close": 234.69,
+    "change": 0.0006,
+    "priorHigh": 234.54,
+    "breakout": 0.0006,
+    "volumeRatio": 0.7284,
+    "dollarVolume": 1284247162.3596,
+    "high20": 236.23
+   },
+   "others": [],
+   "earnings": "2027-02-09",
+   "news": [
+    {
+     "title": "Arista Networks (ANET) Up 0.1%: GF Value $200.48 vs $234.69",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNalBFVmFBVTRMZlFxUnBrSDFtOVZ1dmFiR2ZvbllkOGZnY3FpY0U4b0xPWUNTQWdnV0lZZVZyYm1CVm8wWl8xNTcyVFU2dXBYWEZUWEsxc2duRzJVTjJHQ3Nib3BHY2FTU1NMb29YbWl6a1NOU29fUTlmZHJ5bkdlTTJHWi1vVDhEdlBUdnZmdnRHb1E?oc=5",
+     "time": "2026-12-29T01:00:29+00:00"
+    },
+    {
+     "title": "Arista: Defies Gravity As AI Rebounds - Hefty Growth Premium (NYSE:ANET)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGpjOXcyWGZOWWpMMWtXT3BndDZQZ3VLWXEyZEpMTjJ1bUdTU1RhMlhvSW44RHhDdVY0bEY1V0RNTURfR1lqdEEySzRkMmQ4bFBhX09wUlNPX05oNDhvbW5JRFJIdGxqSWkxdzVNdXF2NG1SbWtKY0QyWUF2enc4QllTUE4xeHk1ZHV3UEZPd1hoWTZ2dlFQVkMyRmNGREE?oc=5",
+     "time": "2026-12-28T18:54:33+00:00"
+    },
+    {
+     "title": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/technology/ai/articles/ciscos-networking-growth-accelerates-beat-164000510.html",
+     "time": "2026-12-28T16:40:00+00:00"
+    },
+    {
+     "title": "Here's How Much $1,000 Invested In Arista Networks 10 Years Ago Would Be Worth Today",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFgxZ294bjF3VTF6bVRCMWs1Nm1jcjV1OFRxNjhFRXhkZnoxVl85WlVNTGpCOEVBYUQ5c3pUbmxIVEtlaEZEdFJVU282SGNLeURZZDh3V2xGYmM1YWphVTR1RTJtelMybFNIdF9PSks2aGZ6QU1QNTBYNE1DZUZNUVUyYjQ5SER2VzRYOFExYnJUbmxRTk40eVhEbWZ4d0dBTm16bGhpaWpBcksxOGg1cm93NjZ5T2h4LXRqejJSenJXZV9S?oc=5",
+     "time": "2026-12-28T15:41:19+00:00"
+    },
+    {
+     "title": "Buy 3 Women-Led Companies With Stocks Poised to Soar in 2027",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2FGaDNMQWRRWDdJempudms2UER6M0FPMm9IazB5ZHpRRVkyWmNUa2VQaHMtaklrN2twRHhYS0wzXzBFUllBMjZKSTh5SG82RFROZW4wOVJqa09PWmxzbDd1V196d0FXSm9fUFE4amowQlJRM0JVV3RSdGhKRjN6bFV1SWZadGFjaEota3VmN2pjZEczN21GWm95VEd2VFR1VnRYTXMtdldjRGNFczdpdDd3cDBjdkE?oc=5",
+     "time": "2026-12-28T14:00:00+00:00"
+    },
+    {
+     "title": "U.S. Global Leaders Growth Fund's Arista Networks Inc(ANET) Holding History",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0V5TEJmTzRaZWdQYUl4NHVZOS1EWXlPY01YNlJFNW90aTBBcVRHZ2FqaTVMWUZJUmtWcmMwSUxaU1pTamt2NmpHcHlNcElQTkxEcUNLdXlJNGZBaF9lbTNrd0M2NmotaU9OYzlsb29OYVpKWFJTUENVbDlsakpFYUdDYlFnMTNWTDdHUWt3?oc=5",
+     "time": "2026-12-28T13:27:09+00:00"
+    },
+    {
+     "title": "Arista Networks, Inc. (ANET) Is a Trending Stock: Facts to Know Before Betting on It",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-inc-anet-trending-130010418.html",
+     "time": "2026-12-28T13:00:10+00:00"
+    },
+    {
+     "title": "The Bet Behind Arista Networks (ANET)'s 78% Run",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRTZWcFBUdGIyOC1BRDg5RVNaLS1ndk9WOHJWMUdMSnBzbnpuc1pCelE1ejdDTDlaUmhCWllNNl9ncUF1R3JWYUo2N0JQbjQ3d1hXTEdmaG1BN1Z1ckwtZ3VZamVJY2lkZEhjTFhORk02TjBncmVFdkF1ZS0wcEFHMU1JM254WXRmS05SdUZJc1kzV2pQRk5MY1hVRThCUjlpRFB1ZWF2TjVhSU41M0IxVA?oc=5",
+     "time": "2026-12-27T00:14:52+00:00"
+    }
+   ],
+   "plan": {
+    "level": 236.23,
+    "risk": 5.11,
+    "atr": 10.2142,
+    "stop": 231.12,
+    "target": 241.34,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 234.69
+   },
+   "daily": {
+    "dates": [
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-28"
+    ],
+    "close": [
+     197.29,
+     187.02,
+     186.42,
+     193.94,
+     189.59,
+     167.62,
+     178.31,
+     168.56,
+     163.99,
+     174.73,
+     182.13,
+     195.71,
+     198.88,
+     201.15,
+     196.05,
+     191.2,
+     193.62,
+     195.0,
+     188.07,
+     189.56,
+     189.23,
+     190.48,
+     204.11,
+     219.67,
+     226.2,
+     230.67,
+     226.3,
+     231.83,
+     234.54,
+     234.69
+    ],
+    "high": [
+     212.155,
+     191.08,
+     191.63,
+     195.23,
+     200.42,
+     185.82,
+     187.48,
+     175.415,
+     165.0,
+     175.09,
+     184.79,
+     197.56,
+     199.61,
+     204.66,
+     197.38,
+     194.7,
+     198.62,
+     196.41,
+     201.75,
+     192.0,
+     204.05,
+     196.268,
+     206.22,
+     219.97,
+     229.68,
+     231.83,
+     226.735,
+     232.39,
+     236.23,
+     235.438
+    ],
+    "low": [
+     195.26,
+     184.44,
+     183.12,
+     182.425,
+     189.56,
+     165.41,
+     177.01,
+     164.9,
+     154.51,
+     166.86,
+     178.634,
+     184.665,
+     193.87,
+     192.51,
+     190.275,
+     186.32,
+     190.2,
+     191.0,
+     187.66,
+     184.59,
+     188.84,
+     187.54,
+     194.45,
+     208.628,
+     217.41,
+     226.71,
+     221.1,
+     223.88,
+     231.45,
+     232.5
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "10:05",
+     "bars": 70,
+     "target": 0.3273,
+     "stop": 0.3471,
+     "neither": 0.3256,
+     "green": 0.4903,
+     "avgR": -0.0206,
+     "closeMedian": 236.2328,
+     "closeP5": 232.594,
+     "closeP95": 239.8892,
+     "verdict": [
+      "손익분기 근처: 한쪽에 닿은 경우 중 목표가 먼저 49% (손익분기 50%)."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 9,
+     "target": 3,
+     "stop": 0,
+     "neither": 6,
+     "avgR": 0.32,
+     "trades": [
+      {
+       "date": "2026-10-06",
+       "entryTime": "10:25",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-10-07",
+       "entryTime": "13:20",
+       "outcome": "close",
+       "r": -0.259
+      },
+      {
+       "date": "2026-11-12",
+       "entryTime": "10:00",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-16",
+       "entryTime": "15:05",
+       "outcome": "close",
+       "r": -0.0718
+      },
+      {
+       "date": "2026-12-17",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-18",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": 0.1746
+      },
+      {
+       "date": "2026-12-21",
+       "entryTime": "10:05",
+       "outcome": "close",
+       "r": 0.171
+      },
+      {
+       "date": "2026-12-23",
+       "entryTime": "10:05",
+       "outcome": "close",
+       "r": -0.1599
+      },
+      {
+       "date": "2026-12-24",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": 0.0249
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 7,
+    "limitedBy": "현금",
+    "entry": 236.23,
+    "stop": 231.12,
+    "target": 241.34,
+    "cost": 1653.61,
+    "lossAtStop": 35.77,
+    "gainAtTarget": 35.77,
+    "paper": true
+   },
+   "result": null
+  }
+ ]
+}

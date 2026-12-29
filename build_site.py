@@ -26,6 +26,7 @@ from data import (
 import ark_trades
 import daytrade
 import etf_flows
+import light_stats
 import lights
 import signals
 from flows import load_flows, load_saved_days, load_ticker_map, save_day, save_ticker_map
@@ -104,6 +105,43 @@ def build_window(hist, benchmark, years, compare) -> dict:
     return result
 
 
+def build_light_stats(ticker, hist, info) -> dict | None:
+    """신호등 주별·월별 통계. 실패해도 종목 화면은 그대로 만든다."""
+    try:
+        result = light_stats.summarize(hist["Close"], hist["Volume"], hist["Adj Close"])
+    except Exception as error:
+        print("LIGHT STATS FAIL", ticker, repr(error)[:160], flush=True)
+        return None
+    if result and result["long"]:
+        name = f"{info.get('longName') or ''} {info.get('shortName') or ''}"
+        result["long"]["leveraged"] = info.get("quoteType") == "ETF" and light_stats.is_leveraged(name)
+    return result
+
+
+def build_light_backtest(tickers, benchmark):
+    """장기 점수가 과거에 실제로 도움이 됐는지 목록의 개별 주식으로 확인한다."""
+    frames = []
+    for ticker in tickers:
+        try:
+            if load_info(ticker).get("quoteType") == "EQUITY":
+                hist = load_history(ticker)
+                frames.append(light_stats.samples(hist["Close"], hist["Volume"], hist["Adj Close"], benchmark))
+        except Exception as error:
+            print("LIGHT BACKTEST FAIL", ticker, repr(error)[:160], flush=True)
+    write_json(DIST / "data" / "light-backtest.json", light_stats.backtest(frames))
+
+
+def light_index(stats) -> dict | None:
+    """목록 화면에 쓸 만큼만 줄인 통계. 색은 오래된 것부터 g·y·r 한 글자씩."""
+    if not stats:
+        return None
+    return {
+        "weeks": "".join(row["color"][0] for row in stats["weeks"]),
+        "months": "".join(row["color"][0] for row in stats["months"]),
+        "long": stats["long"],
+    }
+
+
 def build_ticker(ticker, benchmark) -> dict:
     hist = load_history(ticker)
     if len(hist) < 2:
@@ -135,6 +173,7 @@ def build_ticker(ticker, benchmark) -> dict:
         "earnings": day(earnings),
         "technical": technical_summary(hist["Close"]),
         "lights": lights.evaluate(hist["Close"], hist["Volume"]),
+        "lightStats": build_light_stats(ticker, hist, info),
         "windows": windows,
         "news": [{**item, "time": item["time"].isoformat()} for item in news],
     }
@@ -294,6 +333,7 @@ def main():
                     "korean": korean_name(ticker),
                     "aliases": universe.get(ticker, []),
                     "light": {"color": light["color"], "score": light["score"]} if light else None,
+                    "lightStats": light_index(payload["lightStats"]),
                 }
             )
             print("OK", ticker, flush=True)
@@ -301,6 +341,11 @@ def main():
             failed.append(ticker)
             print("FAIL", ticker, repr(error)[:160], flush=True)
         time.sleep(PAUSE_SECONDS)
+
+    try:
+        build_light_backtest([ticker for ticker in tickers if ticker in universe and ticker not in failed], benchmark)
+    except Exception as error:
+        print("LIGHT BACKTEST FAIL", repr(error)[:200], flush=True)
 
     write_json(
         DIST / "data" / "index.json",

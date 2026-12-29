@@ -168,6 +168,14 @@ details summary { cursor: pointer; font-size: 14px; }
 .tl-board th:nth-child(2), .tl-board td:nth-child(2) { white-space: normal; text-align: left; }
 .tl-board button { padding: 0; color: var(--link); text-align: left; }
 .tl-board tr[aria-current="true"] td { background: var(--panel); }
+.tl-strip { display: inline-flex; gap: 3px; vertical-align: middle; }
+.tl-strip .tl-dot { width: 10px; height: 14px; margin: 0; border-radius: 2px; vertical-align: 0; }
+.tl-strip .tl-dot:last-child { outline: 1px solid var(--muted); outline-offset: 1px; }
+.tl-board small { display: block; color: var(--muted); font-size: 12px; }
+.tl-mix { display: flex; width: 100%; min-width: 72px; height: 10px; overflow: hidden; border-radius: 3px; background: var(--line); }
+.tl-mix i { display: block; height: 100%; }
+.tl-mix .green { background: var(--tl-green); } .tl-mix .yellow { background: var(--tl-yellow); } .tl-mix .red { background: var(--tl-red); }
+#lightTest td:first-child { white-space: normal; }
 footer { padding-top: 12px; }
 
 @media (max-width: 860px) {
@@ -177,6 +185,9 @@ footer { padding-top: 12px; }
   .bar { gap: 10px; }
 }
 @media (max-width: 480px) {
+  .tl-strip { gap: 2px; }
+  .tl-strip .tl-dot { width: 7px; }
+  .tl-mix { min-width: 48px; }
   .indices { gap: 10px; }
   .index .value { font-size: 16px; }
   .index svg { height: 32px; }
@@ -325,10 +336,18 @@ footer { padding-top: 12px; }
     <div class="layout" id="lightDetail" hidden></div>
     <section class="card">
       <h2>주식신호등</h2>
+      <div class="periods" id="lightModes"></div>
       <div class="periods" id="lightFilters"></div>
+      <p class="muted" id="lightModeNote" hidden></p>
       <div class="scroll"><table class="tl-board" id="lightBoard"></table></div>
       <p class="muted" id="lightNote">종목마다 장기·단기 추세, MACD, RSI, 거래량, 52주 고점 거리를 초록(우호)·노랑(중립)·빨강(주의)으로 매기고,
         초록 +1, 노랑 0, 빨강 −1을 더해 종합 신호를 냅니다. 하루 종가 기준 참고용이며 매수·매도 추천이 아닙니다.</p>
+    </section>
+    <section class="card" id="lightTestCard" hidden>
+      <h2>이 점수, 과거엔 맞았을까?</h2>
+      <p id="lightTestVerdict"></p>
+      <div class="scroll"><table id="lightTest"></table></div>
+      <p class="muted" id="lightTestNote"></p>
     </section>
   </div>
 
@@ -1301,43 +1320,205 @@ const LIGHTS = { green: "초록", yellow: "노랑", red: "빨강" };
 const LIGHT_VERDICT = { green: "초록불 · 흐름 우호적", yellow: "노란불 · 관망", red: "빨간불 · 주의" };
 const LIGHT_ORDER = ["green", "yellow", "red"];
 function lightDot(color) { return el("span", `tl-dot ${color || ""}`); }
+const LIGHT_CODES = { g: "green", y: "yellow", r: "red" };
+const LIGHT_MODES = { day: "오늘", week: "주별", month: "월별", long: "장기 후보" };
+const LONG_GRADES = { good: ["장기 후보", "green"], watch: ["지켜보기", "yellow"], weak: ["보류", "red"] };
+const LIGHT_MODE_NOTES = {
+  week: "한 칸이 한 주이고 맨 오른쪽(테두리)이 이번 주입니다. 그 주의 초록 일수에서 빨강 일수를 뺀 값이 전체의 1/3 이상이면 초록, −1/3 이하면 빨강입니다.",
+  month: "한 칸이 한 달이고 맨 오른쪽(테두리)이 이번 달입니다. 그 달의 초록 일수에서 빨강 일수를 뺀 값이 전체의 1/3 이상이면 초록, −1/3 이하면 빨강입니다.",
+  long: "수익률과 최대낙폭은 최근 1년 기준입니다. 장기 점수(100점) = 최근 1년 신호 50점 + 최근 3개월 신호 30점 + 장기 추세가 초록이던 날의 비율 20점. 65점 이상이고 최근 3개월에 초록이 빨강보다 많으면 장기 후보, 45점 미만이면 보류입니다. 신호가 1년치보다 짧은 종목과 레버리지·인버스 ETF는 뺐습니다. 실적과 주가 수준(PER 등)은 보지 않으니 사기 전에 따로 확인하세요.",
+};
+const points = (v) => `${v > 0 ? "+" : ""}${v}`;
+const wholePercent = (v) => `${Math.round(v * 100)}%`;
+const colorCount = (code, color) => [...code].filter((c) => LIGHT_CODES[c] === color).length;
+function lightStrip(colors, unit) {
+  const strip = el("span", "tl-strip");
+  strip.setAttribute("role", "img");
+  strip.setAttribute("aria-label", `최근 ${colors.length}${unit}: ${colors.map((c) => LIGHTS[c]).join(", ")}`);
+  strip.append(...colors.map(lightDot));
+  return strip;
+}
+function lightMix(green, yellow, red) {
+  const bar = el("div", "tl-mix");
+  bar.setAttribute("role", "img");
+  bar.setAttribute("aria-label", `초록 ${wholePercent(green)}, 노랑 ${wholePercent(yellow)}, 빨강 ${wholePercent(red)}`);
+  [["green", green], ["yellow", yellow], ["red", red]].forEach(([color, share]) => {
+    const part = el("i", color);
+    part.style.width = `${share * 100}%`;
+    bar.append(part);
+  });
+  return bar;
+}
+function lightName(item, sub) {
+  const td = el("td");
+  const button = el("button", "", `${item.ticker} · ${displayName(item)}`);
+  button.type = "button";
+  button.addEventListener("click", () => { openLight(item.ticker); window.scrollTo(0, 0); });
+  td.append(button);
+  if (sub) td.append(el("small", "", sub));
+  return td;
+}
+function lightSignal(color, text) {
+  const td = el("td");
+  td.append(lightDot(color), el("span", `tl-text ${color}`, text || LIGHTS[color]));
+  return td;
+}
+function cellWith(node) { const td = el("td"); td.append(node); return td; }
+function periodView(key, unit) {
+  const net = (item) => colorCount(item.lightStats[key], "green") - colorCount(item.lightStats[key], "red");
+  const last = (item) => LIGHT_CODES[item.lightStats[key].slice(-1)];
+  return {
+    items: state.index.filter((item) => item.lightStats?.[key]),
+    group: last, labels: LIGHTS,
+    sort: (a, b) => net(b) - net(a) || b.light.score - a.light.score,
+    head: [`이번 ${unit}`, "종목", `최근 12${unit === "달" ? "개월" : "주"}`, "초록", "빨강"],
+    cells: (item) => [lightSignal(last(item)), lightName(item),
+      cellWith(lightStrip([...item.lightStats[key]].map((c) => LIGHT_CODES[c]), unit === "달" ? "개월" : "주")),
+      el("td", "", colorCount(item.lightStats[key], "green")), el("td", "", colorCount(item.lightStats[key], "red"))],
+  };
+}
+function lightView(mode) {
+  if (mode === "week") return periodView("weeks", "주");
+  if (mode === "month") return periodView("months", "달");
+  if (mode === "long") {
+    const etf = state.lightKind === "etf";
+    return {
+      items: state.index.filter((item) => item.lightStats?.long && !item.lightStats.long.leveraged && (item.type === "ETF") === etf),
+      group: (item) => LONG_GRADES[item.lightStats.long.grade][1],
+      labels: Object.fromEntries(Object.values(LONG_GRADES).map(([label, color]) => [color, label])),
+      sort: (a, b) => b.lightStats.long.score - a.lightStats.long.score || b.lightStats.long.quarter - a.lightStats.long.quarter,
+      head: ["점수", "종목", "1년 신호", "수익률", "최대낙폭"],
+      cells: (item) => {
+        const long = item.lightStats.long, [label, color] = LONG_GRADES[long.grade];
+        return [lightSignal(color, long.score),
+          lightName(item, `${label} · 1년 중 초록 ${wholePercent(long.green)}, 빨강 ${wholePercent(long.red)}`),
+          cellWith(lightMix(long.green, long.yellow, long.red)),
+          el("td", tone(long.return1y), signed(long.return1y)), el("td", "", percent(long.mdd1y))];
+      },
+    };
+  }
+  return {
+    items: state.index.filter((item) => item.light),
+    group: (item) => item.light.color, labels: LIGHTS,
+    sort: (a, b) => b.light.score - a.light.score || b.change - a.change,
+    head: ["신호", "종목", "현재가", "등락", "점수"],
+    cells: (item) => [lightSignal(item.light.color), lightName(item), el("td", "", `$${number(item.price)}`),
+      el("td", tone(item.change), signed(item.change)), el("td", "", points(item.light.score))],
+  };
+}
+function lightButton(pressed, action, ...content) {
+  const button = el("button");
+  button.type = "button";
+  button.append(...content);
+  button.setAttribute("aria-pressed", String(pressed));
+  button.addEventListener("click", () => { action(); renderLightBoard(); });
+  return button;
+}
 function renderLightBoard() {
-  const filter = state.lightFilter || "all";
-  const rated = state.index.filter((item) => item.light);
-  const counts = Object.fromEntries(LIGHT_ORDER.map((c) => [c, rated.filter((item) => item.light.color === c).length]));
-  $("lightFilters").replaceChildren(...["all", ...LIGHT_ORDER].map((key) => {
-    const button = el("button");
-    button.type = "button";
-    if (key === "all") button.append(`전체 ${rated.length}`);
-    else button.append(lightDot(key), `${LIGHTS[key]} ${counts[key]}`);
-    button.setAttribute("aria-pressed", String(key === filter));
-    button.addEventListener("click", () => { state.lightFilter = key; renderLightBoard(); });
-    return button;
-  }));
-  const rows = rated.filter((item) => filter === "all" || item.light.color === filter)
-    .sort((a, b) => b.light.score - a.light.score || b.change - a.change);
-  const head = el("tr");
-  ["신호", "종목", "현재가", "등락", "점수"].forEach((t) => head.append(el("th", "", t)));
+  const mode = state.lightMode || "day", filter = state.lightFilter || "all";
+  const view = lightView(mode);
+  $("lightModes").replaceChildren(...Object.entries(LIGHT_MODES).map(([key, label]) =>
+    lightButton(key === mode, () => { state.lightMode = key; state.lightFilter = "all"; }, label)));
+  const kinds = mode !== "long" ? [] : [["stock", "주식"], ["etf", "ETF"]].map(([key, label]) =>
+    lightButton(key === (state.lightKind || "stock"), () => { state.lightKind = key; state.lightFilter = "all"; }, label));
+  const count = (color) => view.items.filter((item) => view.group(item) === color).length;
+  $("lightFilters").replaceChildren(...kinds, ...["all", ...LIGHT_ORDER].map((key) =>
+    lightButton(key === filter, () => { state.lightFilter = key; },
+      ...(key === "all" ? [`전체 ${view.items.length}`] : [lightDot(key), `${view.labels[key]} ${count(key)}`]))));
+  $("lightModeNote").hidden = !LIGHT_MODE_NOTES[mode];
+  $("lightModeNote").textContent = LIGHT_MODE_NOTES[mode] || "";
   const current = new URLSearchParams(location.search).get("t");
-  $("lightBoard").replaceChildren(head, ...rows.map((item) => {
+  const head = el("tr");
+  view.head.forEach((t) => head.append(el("th", "", t)));
+  const rows = view.items.filter((item) => filter === "all" || view.group(item) === filter).sort(view.sort).map((item) => {
     const tr = el("tr");
     tr.setAttribute("aria-current", String(item.ticker === current));
-    const signal = el("td");
-    signal.append(lightDot(item.light.color), el("span", `tl-text ${item.light.color}`, LIGHTS[item.light.color]));
-    const name = el("td");
-    const button = el("button", "", `${item.ticker} · ${displayName(item)}`);
-    button.type = "button";
-    button.addEventListener("click", () => { openLight(item.ticker); window.scrollTo(0, 0); });
-    name.append(button);
-    tr.append(signal, name, el("td", "", `$${number(item.price)}`), el("td", tone(item.change), signed(item.change)),
-      el("td", "", `${item.light.score > 0 ? "+" : ""}${item.light.score}`));
+    tr.append(...view.cells(item));
     return tr;
-  }));
-  if (!rated.length) {
+  });
+  $("lightBoard").classList.toggle("long", mode === "long");
+  if (view.items.length) $("lightBoard").replaceChildren(head, ...rows);
+  else {
     const tr = el("tr");
     tr.append(el("td", "muted", "아직 신호등 자료가 없습니다. 다음 자동 갱신 뒤에 나타납니다."));
     $("lightBoard").replaceChildren(tr);
   }
+  renderLightTest(mode === "long" && state.lightKind !== "etf").catch(() => { $("lightTestCard").hidden = true; });
+}
+async function renderLightTest(show) {
+  $("lightTestCard").hidden = true;
+  if (!show) return;
+  state.lightTest ??= load("data/light-backtest.json");
+  const test = await state.lightTest;
+  if (!test || state.lightMode !== "long" || state.lightKind === "etf") return;
+  const row = (label, color, data) => {
+    const tr = el("tr"), name = el("td"), year = data.year;
+    if (color) name.append(lightDot(color));
+    name.append(label);
+    const mean = year.mean == null ? el("td", "", "-") : el("td", tone(year.mean), signed(year.mean));
+    tr.append(name, mean, el("td", "", percent(year.median)), el("td", "", percent(year.beat)), el("td", "", number(year.count, 0)));
+    return tr;
+  };
+  const head = el("tr");
+  ["그때 등급", "1년 뒤 평균", "중간값", "SPY 이긴 비율", "표본"].forEach((t) => head.append(el("th", "", t)));
+  $("lightTest").replaceChildren(head,
+    ...Object.entries(LONG_GRADES).map(([key, [label, color]]) => row(label, color, test.grades[key])),
+    row("등급 상관없이 전체", null, test.all));
+  const good = test.grades.good.year, all = test.all.year;
+  if (good.median == null || all.median == null) {
+    $("lightTestVerdict").textContent = "아직 비교할 만큼 과거 자료가 없습니다.";
+  } else {
+    const gap = (good.median - all.median) * 100, beat = (good.beat - all.beat) * 100;
+    const size = `1년 뒤 수익률 중간값이 전체보다 ${Math.abs(gap).toFixed(1)}%p ${gap >= 0 ? "높았고" : "낮았고"}, SPY를 이긴 비율은 ${Math.abs(beat).toFixed(1)}%p ${beat >= 0 ? "높았습니다" : "낮았습니다"}.`;
+    $("lightTestVerdict").textContent = gap >= 3 && beat >= 3
+      ? `장기 후보는 아무거나 골랐을 때보다 나았습니다. ${size}`
+      : gap <= -3 && beat <= -3
+        ? `장기 후보가 오히려 아무거나 골랐을 때보다 못했습니다. ${size} 순위를 그대로 믿지 마세요.`
+        : `장기 후보라고 뚜렷하게 낫지는 않았습니다. ${size} 순위는 추세 확인용으로만 보세요.`;
+  }
+  $("lightTestNote").textContent = `${test.from}부터 ${test.to}까지 매달 마지막 거래일에 주식 ${test.tickers}개를 그날까지의 신호로만 등급을 매기고, 그 뒤 수익률을 모았습니다. ` +
+    "지금 잘 알려진 종목만 넣었기 때문에 수익률 자체는 실제보다 좋게 나옵니다. 등급끼리의 차이만 비교하세요. 달마다 기간이 겹쳐 표본 수만큼 확실한 결과는 아니며, 세금과 수수료는 반영하지 않았습니다.";
+  $("lightTestCard").hidden = false;
+}
+function lightPeriodTable(rows, unit) {
+  const table = el("table"), head = el("tr");
+  [unit === "month" ? "달" : "주", "초록·노랑·빨강(일)", "수익률"].forEach((t) => head.append(el("th", "", t)));
+  const short = (day) => `${Number(day.slice(5, 7))}/${Number(day.slice(8))}`;
+  table.append(head, ...[...rows].reverse().map((row) => {
+    const tr = el("tr"), name = el("td");
+    name.append(lightDot(row.color), unit === "month" ? `${row.end.slice(0, 4)}.${row.end.slice(5, 7)}` : `${short(row.start)}~${short(row.end)}`);
+    tr.append(name, el("td", "", `${row.green} · ${row.yellow} · ${row.red}`),
+      row.return == null ? el("td", "", "-") : el("td", tone(row.return), signed(row.return)));
+    return tr;
+  }));
+  return table;
+}
+function lightStatCards(stats) {
+  if (!stats) return [];
+  const cards = [], long = stats.long;
+  if (long) {
+    const [label, color] = LONG_GRADES[long.grade];
+    const list = el("div");
+    [["1년 신호", `초록 ${wholePercent(long.green)} · 노랑 ${wholePercent(long.yellow)} · 빨강 ${wholePercent(long.red)}`],
+      ["최근 3개월 (초록 − 빨강)", `${long.quarter > 0 ? "+" : ""}${wholePercent(long.quarter)}`],
+      ["장기 추세가 초록이던 날", wholePercent(long.trend)],
+      ["1년 수익률", signed(long.return1y)], ["1년 최대낙폭", percent(long.mdd1y)]].forEach(([name, value]) => {
+      const row = el("div", "stat");
+      row.append(el("span", "", name), el("span", "", value));
+      list.append(row);
+    });
+    const verdict = long.leveraged
+      ? el("div", "tl-verdict", "레버리지·인버스 ETF · 장기 순위 제외")
+      : el("div", `tl-verdict tl-text ${color}`, `${label} · ${long.score}점`);
+    const note = long.leveraged
+      ? "오르내림만 반복해도 값이 깎이는 상품이라 신호가 좋아도 장기 후보로 올리지 않습니다."
+      : "신호등 추세만 본 점수입니다. 실적과 주가 수준은 따로 확인하세요.";
+    cards.push(card("장기 점수", verdict, lightMix(long.green, long.yellow, long.red), list, el("p", "muted", note)));
+  } else {
+    cards.push(card("장기 점수", el("p", "muted", "신호가 1년치보다 짧아 장기 점수를 매기지 않습니다.")));
+  }
+  cards.push(card("월별 신호", lightPeriodTable(stats.months, "month")), card("주별 신호", lightPeriodTable(stats.weeks, "week")));
+  return cards;
 }
 async function openLight(ticker) {
   history.replaceState(null, "", `?t=${encodeURIComponent(ticker)}#lights`);
@@ -1381,8 +1562,14 @@ async function openLight(ticker) {
   const detail = card("지표별 신호", list,
     el("p", "muted", "초록이 많을수록 추세·탄력이 좋은 상태, 빨강이 많을수록 약한 상태입니다. 앞으로의 주가를 보장하지 않습니다."));
   const main = el("div", "stack"), side = el("div", "stack");
-  main.append(head);
+  const [longCard, ...periodCards] = lightStatCards(data.lightStats);
+  main.append(head, ...(longCard ? [longCard] : []));
   side.append(detail);
+  if (periodCards.length) {
+    const duo = el("div", "duo");
+    duo.append(...periodCards);
+    main.append(duo);
+  }
   box.replaceChildren(main, side);
   renderLightBoard();
 }

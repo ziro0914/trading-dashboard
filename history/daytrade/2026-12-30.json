@@ -1,0 +1,977 @@
+{
+ "date": "2026-12-30",
+ "created": "2026-12-30T13:53:43.639176+00:00",
+ "universe": 97,
+ "hits": 9,
+ "others": [
+  {
+   "ticker": "BRK-B",
+   "close": 590.88,
+   "breakout": 0.0029,
+   "volumeRatio": 0.4415
+  },
+  {
+   "ticker": "SNOW",
+   "close": 303.62,
+   "breakout": 0.0043,
+   "volumeRatio": 0.3746
+  },
+  {
+   "ticker": "RBLX",
+   "close": 78.98,
+   "breakout": 0.0064,
+   "volumeRatio": 0.8158
+  },
+  {
+   "ticker": "ABBV",
+   "close": 295.04,
+   "breakout": 0.0062,
+   "volumeRatio": 0.4128
+  },
+  {
+   "ticker": "MCD",
+   "close": 290.14,
+   "breakout": 0.0081,
+   "volumeRatio": 0.5078
+  },
+  {
+   "ticker": "VZ",
+   "close": 51.45,
+   "breakout": 0.0023,
+   "volumeRatio": 0.5033
+  }
+ ],
+ "cashPerTrade": 1666.6667,
+ "trades": [
+  {
+   "ticker": "CSCO",
+   "name": "Cisco Systems, Inc.",
+   "sector": "Technology",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "CSCO",
+    "close": 134.95,
+    "change": 0.0208,
+    "priorHigh": 133.23,
+    "breakout": 0.0129,
+    "volumeRatio": 0.657,
+    "dollarVolume": 2837242715.8386,
+    "high20": 135.28
+   },
+   "others": [],
+   "earnings": "2027-02-10",
+   "news": [
+    {
+     "title": "Cisco Stock Passes HSBC’s $133 Target as Growth Extends Beyond AI",
+     "source": "JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmk1Q1dzbzljWlBNWW12aDF1c1FvUENpLTNsaGRTNFdRYlJpX1VVUy1qVDA1eGp4ZkdpLUNXZ09Na0FCSnVTTEMtWGJRbWFiNVRfM01fMmN0X1ZhUUpFMk1OWW9FZ0o3VXhGUktxeFV4dDB4NzN2Q1liaWk5VEZDRTl2THZwbjY2UDFFOS16M21HUlVmVkVLVjN4OWl4SjFwdnNSNg?oc=5",
+     "time": "2026-12-30T13:36:00+00:00"
+    },
+    {
+     "title": "Cisco Stock Passes HSBC's $133 Target. Where Does Growth Come From Now?",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSG8zcVlZeENLaV9YLU80TlVyb3VBSTVkSmtXeEVGVlVEOGdkS01oVnFMLU5GU3Z5cUgzN2FXUVBNNFJUZ2pWaXB4T3dWbldFeTNNWnE2WTdMZDZDU2VRa3FOQzVnNllWTDI2cHcwUHpFWmpENlFxS2dOWHc2TGNGNVlQOTBDUXNVNzZvYWpyeW13SllicElyX1k4TXdxM3lZQ1gydldSUFhYY0ZpZTNTUkt5MzZVVkZRTXNKSWNnbl92d2YtN1Jz?oc=5",
+     "time": "2026-12-30T10:53:02+00:00"
+    },
+    {
+     "title": "Cisco Stock Hits Record High – Is More Upside Ahead in 2027?",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejN4RXVYSWhLV0UwUUhzVkU5M1RYSFQxTHJqc1k5ckNma0dIYkZiUXdya1hVbzNGbTh1SmhEVFRvMUxPejk1V1pTRjMxc1F5YnVSMHB4a2NKaEZQUzhOMHJnQS1seldsU2pRcWJMX3kxakphU1VjaU16ZWthSHh1U253VGNsODhFU3l0UllBLXg?oc=5",
+     "time": "2026-12-30T10:29:00+00:00"
+    },
+    {
+     "title": "Cisco Systems (CSCO) Jumps 2.1%, GF Score 86/100",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXZ0cXpPT0VGNjEyQkMwT3FzeFRQSVQzMFhxeTN4RWZBX2ppVVJOcVVBSjhIendrVFBvM3NpbFpmeE9HbGZCcjY5czZQN2tfOWpHZ2xqM00ta1hEU3M2WGhWbnFTVExJZWVhNWNqNVNXMWplWVpQYzczTGlPcDdwdFVSUHdTNGNk?oc=5",
+     "time": "2026-12-30T00:51:46+00:00"
+    },
+    {
+     "title": "Cisco Systems Inc. stock outperforms competitors on strong trading day",
+     "source": "MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa3hkM2lldmUzdzZrWk1HVG9NQkNZS2s1U3Y0azljMDdOYU1fWll2czFyV1plVEhaaTc3Qzk1UFBlalJGY2NVbTdmeXZILTdkM0ZYOFE0VXBOWGRvLUg4N1I5eG9zVDZKalJQSEpFd1Y2ZWh1akNDMXdOUHJPME4yVEF1RXp1Zms2Z3JwckJkN2F3XzNWVXVRaTE3aUM1b1dsQzhKLWgtRHh2Zi1YeXpNUFNRRlFkU3dyUGxLcXI1R2lwMnpaMXdud3BCSDZBNkJKUDFJeEJLdzJNYTVGTXlGVw?oc=5",
+     "time": "2026-12-29T21:31:00+00:00"
+    },
+    {
+     "title": "Cisco Stock Hits a Record as AI Sales Head Toward $9 Billion",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWVpMcWJHMzhqaGxwYWFUbW9Yc3dvc0k2TTJjWWFBcC1tbWx0bHYtemdvT25VQ0w5bGdRNm1fVTNCVDlIZVFfMFFDQy01MXFoNFlmZFp4eS1oUnlWbmhhTDJPM2JpVUt4WUFHTFBzTmUyT0h0d2RlcGlaWlZ6cDBKbDkxWlp1Q2NEQTF5WFFHSDlBNVJkb1BRUXlxSUFaT0FNNFc2V2V1WFhoNnBrOGVBOHZGN2ZvQ0t5bFhn?oc=5",
+     "time": "2026-12-29T20:10:26+00:00"
+    },
+    {
+     "title": "Cisco Shares Could Swing Over 8% as Q4 Earnings Put $9 Billion AI Order Target to the Test",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wdlNIZ25uWHlRUFBzRmg2LS1NYVdXdG1GRHBMTlFNZGhZaUl0Z1VvTG9Jb0FjbkM5aG5VSmVmNVRpWnUwUlNUNU1KeUx1NzlncDA3SzQ0MjdqZEpKNVhOLTBjbDR3WXZDa05BbFFKc0w0ZnlZM1E?oc=5",
+     "time": "2026-12-29T19:36:03+00:00"
+    },
+    {
+     "title": "Cisco Stock Hits New 52-Week High: What's Going On?",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wyUk1fcFlPcTRMX3pGMUdZRzFfcF9rdVZtWkhRaGlMSnkxdjRRT2pMZDhYeE1fekNPZVo3N2psLWdrUGZfYVdUdHN2RTd1ZzhtTGtjVnNXaDVhMEdQZGU3Z0l6NEtVTlcyV2VGeGJuN0tOb0txUkFaRXZqOGVtNFdiUTlJQ2tXVjdYM1pTcXE3MjBoZEJ1V0hXNy0ySjlEd1FYbjVMYkxoTnYydVE?oc=5",
+     "time": "2026-12-29T18:27:39+00:00"
+    }
+   ],
+   "plan": {
+    "level": 135.28,
+    "risk": 2.09,
+    "atr": 4.1829,
+    "stop": 133.19,
+    "target": 137.37,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 134.95
+   },
+   "daily": {
+    "dates": [
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "close": [
+     94.52,
+     95.11,
+     97.18,
+     94.7,
+     90.64,
+     96.8,
+     93.99,
+     94.2,
+     97.04,
+     98.13,
+     101.68,
+     101.44,
+     109.06,
+     109.46,
+     110.64,
+     117.01,
+     120.57,
+     116.08,
+     117.58,
+     119.01,
+     118.44,
+     120.15,
+     125.22,
+     130.97,
+     131.5,
+     130.62,
+     131.09,
+     133.23,
+     132.2,
+     134.95
+    ],
+    "high": [
+     96.22,
+     96.97,
+     97.83,
+     99.26,
+     95.17,
+     97.24,
+     96.0,
+     94.46,
+     97.1,
+     98.5,
+     102.01,
+     101.95,
+     111.72,
+     109.65,
+     114.07,
+     119.62,
+     121.0,
+     121.24,
+     120.42,
+     124.49,
+     121.05,
+     121.9,
+     126.14,
+     132.32,
+     132.36,
+     131.43,
+     132.4,
+     133.97,
+     133.57,
+     135.28
+    ],
+    "low": [
+     93.9,
+     93.66,
+     94.22,
+     94.38,
+     89.99,
+     94.61,
+     92.67,
+     91.03,
+     95.3,
+     96.94,
+     98.75,
+     100.63,
+     104.93,
+     107.21,
+     108.61,
+     111.7,
+     116.68,
+     115.89,
+     114.66,
+     117.53,
+     115.98,
+     117.53,
+     120.24,
+     125.68,
+     129.01,
+     129.28,
+     129.9,
+     131.36,
+     131.66,
+     131.8
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "9:50",
+     "bars": 73,
+     "target": 0.349,
+     "stop": 0.3004,
+     "neither": 0.3506,
+     "green": 0.5095,
+     "avgR": 0.0338,
+     "closeMedian": 135.1653,
+     "closeP5": 133.7703,
+     "closeP95": 136.7019,
+     "verdict": [
+      "손익분기 근처: 한쪽에 닿은 경우 중 목표가 먼저 54% (손익분기 50%)."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 11,
+     "target": 4,
+     "stop": 2,
+     "neither": 5,
+     "avgR": 0.2771,
+     "trades": [
+      {
+       "date": "2026-10-05",
+       "entryTime": "10:00",
+       "outcome": "close",
+       "r": 0.3446
+      },
+      {
+       "date": "2026-10-06",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-03",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-07",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-12-08",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-09",
+       "entryTime": "12:05",
+       "outcome": "close",
+       "r": 0.2569
+      },
+      {
+       "date": "2026-12-14",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-12-17",
+       "entryTime": "11:20",
+       "outcome": "close",
+       "r": 0.0295
+      },
+      {
+       "date": "2026-12-18",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-24",
+       "entryTime": "9:55",
+       "outcome": "close",
+       "r": 0.247
+      },
+      {
+       "date": "2026-12-29",
+       "entryTime": "10:00",
+       "outcome": "close",
+       "r": 0.1699
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 12,
+    "limitedBy": "현금",
+    "entry": 135.28,
+    "stop": 133.19,
+    "target": 137.37,
+    "cost": 1623.36,
+    "lossAtStop": 25.08,
+    "gainAtTarget": 25.08,
+    "paper": true
+   },
+   "result": null
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks, Inc.",
+   "sector": "Technology",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "PANW",
+    "close": 507.71,
+    "change": 0.0152,
+    "priorHigh": 500.95,
+    "breakout": 0.0135,
+    "volumeRatio": 0.6494,
+    "dollarVolume": 2683094991.8427,
+    "high20": 513.68
+   },
+   "others": [],
+   "earnings": "2027-02-16",
+   "news": [
+    {
+     "title": "Palo Alto Networks, Inc. (PANW) Stock Forecasts",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG5xemctaXNqTFlrVENwWnB6ZDJnN0E1MFNoUm45NE5peEE4UWprYkRiYTljN1M3blVnNG5jMnVtNkpFRXYybWFGaFpUejVBRWhseXZrMjU1NHktNGVwcVZEZVltaWt2ODUzVnZaemo0cnVsREY4Q3R3OVBxYnRBM3NYNk16U3Y2cWc?oc=5",
+     "time": "2026-12-30T13:50:02+00:00"
+    },
+    {
+     "title": "PANW Stock Hits Record High In Premarket — StoneX Downgrades Shares Over Capital Allocation Strategy",
+     "source": "Stocktwits",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/panw-stock-hits-record-high-131039134.html",
+     "time": "2026-12-30T13:10:39+00:00"
+    },
+    {
+     "title": "PANW Stock: StoneX Downgrades Palo Alto Networks as Valuation Looks Stretched",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHZ1SmsyTFJjbVpKYkhjY3pKdXJ3azN4ek5OVC05eVAycDEzeGhXejNEQ0lYdzNtV05fUTBUMjFsV3R2SWtMbnVQUFVmY2lRNkNSenZLNzJQR2VmS045a1dWcTZCbkdwaWNVcUZKM3VKVmVzbnBGNmNWNlc5aDFBZTRkWllhTllFczNfaXcyeTdOWWhPbjFzT21pbnZGd0s3dWgza0J5U0RpUQ?oc=5",
+     "time": "2026-12-30T12:59:41+00:00"
+    },
+    {
+     "title": "Palo Alto Networks Hits Record High as Cybersecurity Stocks Rally on Spending Hopes",
+     "source": "CoinCodex",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmg1eGxJWXpucU5WbWl6QUVMeWRWcWJJclZ5OTU1ejRBOHJoX1hIZFgtVjZpbzlXMnBrUFE4LTRlb1pWREd6d0tib2dIN2xCSXpWU1BQTW5qWXk2SWp2U24tYXZVNTNrT1g5aldwbHdITHJpazVrWkt4WDUzcHZtem1nWlI5MjhPOXJKTlB6cDdQOHFDRUY5dHFEcnBRWWszSE1wY3pHTVNMY2xjOVg3YWVOVTQ2WXVuV00wOQ?oc=5",
+     "time": "2026-12-30T12:06:00+00:00"
+    },
+    {
+     "title": "StoneX downgrades Palo Alto Networks stock rating to Hold on valuation",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVkRDWVAxcXFUajYxQzZpMEhvaEdNR0c1U3V1TTJ4aVY1Q3FjM29YekZMVEhiV1VRdWFYMGhOcGVXQjhfNFIzQ1l5SzVERmhHcW1oaDhlYWZoTzEyR2VIMDdQOWFiN1lvaUUxQjBfY0lRLUd2VFZaLTM0dlRiQlI2VXVGdi14MnlyUTVob1d3N0s5emJ4MFhJZ3FIQnpVcjBWRjdHVF9ST0xQaU9ZN1hPV29TVldHNVFrR3hPdXZKTVd5YXNaT1pLeDlB?oc=5",
+     "time": "2026-12-30T11:44:14+00:00"
+    },
+    {
+     "title": "Michael Burry Bet Against Palo Alto Stock. It Just Closed Above $500",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY0ptcElMcG9oS25rSk9scUhRelpzTk55a1pibEt4eEhYajU4N19hOWpoZnJfSExoMlhCXzRnZGt5VU1KS0otZ0Z1ZTJmeFUtM1lhTEY5dVVsX0dJcVB2aXdjeGVZNFhlbGZFSk1NSmMwVGt4b1REa2Rjc0NoLVNtSnROVXQ2MXNsY3pRdXJ4enc0WWJsSTU2ZTBJcE5ST1JZQkJuZElSX1lTbDdyUnJZaDBaUFVVQXQ1Ty1LUlJYZWNQdnhC?oc=5",
+     "time": "2026-12-30T11:40:37+00:00"
+    },
+    {
+     "title": "Palo Alto Networks (NASDAQ:PANW) Pushes to a Record on the S&P Index as Cyber Stocks Rally",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa1R5cDIzSXM4Vjg4bi1ONHFFTXBwVm52WkdoNXg1OE80M2ZIU0tNRmdkUDh1c0phM2lMNHFhaWF0ZmxuZHJrMUpqWk5CNnMwWmcxbTN4OGZISmdaM3hraFl0aVZ4Z2NCT1lHUmxQTTF0RUpPZTc5RDJuQnFOaWJUYnhEZXJ3aWlncG90eFl4TmU4UEZSaHlkMXlCampUaTMtM3MyY0QwcHBIVW41TXFJTDM5aTZRQjgweDFPT1ljX1dSeUJGVkMyN0t6U3k?oc=5",
+     "time": "2026-12-30T11:39:00+00:00"
+    },
+    {
+     "title": "StoneX downgrades Palo Alto Networks to Hold on ‘demanding valuation’",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGdVWEYwc25SQ3BkWDhWdUNDLWNleGdlTkxUZ2hwRjRuMGxUVE5qTnozRW1acjBNeFN1S1FQYm1ESDBWMTc1c2pGOVBRd29LVGp1RldVZjN3T2tnZzlpUkxTaHRUOWtRMTFkc1BYUnNrRHhneGozbkQ4VkI1NWJzVHZBT3lrbGRrVWtkZUI1ckd6U3JobGhkLWVoR0NnbW54ZmhNTlhZaURRakZ6RnY5Z2tEaXl2eHRm?oc=5",
+     "time": "2026-12-30T11:35:10+00:00"
+    }
+   ],
+   "plan": {
+    "level": 513.68,
+    "risk": 10.5,
+    "atr": 21.002,
+    "stop": 503.18,
+    "target": 524.18,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 507.71
+   },
+   "daily": {
+    "dates": [
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "close": [
+     316.09,
+     309.29,
+     339.92,
+     361.73,
+     343.32,
+     353.43,
+     352.99,
+     356.14,
+     366.76,
+     403.96,
+     397.57,
+     404.58,
+     461.91,
+     466.61,
+     455.14,
+     471.11,
+     455.87,
+     439.12,
+     439.82,
+     430.13,
+     439.64,
+     455.27,
+     465.99,
+     487.45,
+     493.26,
+     492.88,
+     496.6,
+     500.95,
+     500.11,
+     507.71
+    ],
+    "high": [
+     319.94,
+     316.05,
+     342.36,
+     370.0,
+     366.79,
+     367.24,
+     358.88,
+     358.28,
+     367.26,
+     411.85,
+     404.8,
+     407.05,
+     474.29,
+     473.95,
+     476.0,
+     481.24,
+     466.98,
+     461.15,
+     458.42,
+     452.33,
+     448.12,
+     459.26,
+     466.89,
+     503.5,
+     501.66,
+     496.43,
+     501.0,
+     506.91,
+     503.67,
+     513.68
+    ],
+    "low": [
+     311.36,
+     301.28,
+     311.63,
+     350.52,
+     341.5,
+     350.51,
+     346.44,
+     337.23,
+     338.57,
+     378.01,
+     386.45,
+     386.45,
+     444.91,
+     455.07,
+     445.46,
+     458.0,
+     451.24,
+     437.3,
+     432.5,
+     425.4,
+     420.49,
+     439.7,
+     451.73,
+     479.33,
+     479.29,
+     483.59,
+     490.01,
+     496.8,
+     492.42,
+     499.33
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "9:50",
+     "bars": 73,
+     "target": 0.4493,
+     "stop": 0.3607,
+     "neither": 0.19,
+     "green": 0.5431,
+     "avgR": 0.0877,
+     "closeMedian": 513.6336,
+     "closeP5": 506.1659,
+     "closeP95": 520.7733,
+     "verdict": [
+      "목표가 쪽으로 기울어짐: 목표가 먼저 55% vs 손익분기 50%."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 7,
+     "target": 2,
+     "stop": 1,
+     "neither": 4,
+     "avgR": -0.0629,
+     "trades": [
+      {
+       "date": "2026-10-06",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-11-30",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-03",
+       "entryTime": "9:50",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-08",
+       "entryTime": "11:40",
+       "outcome": "close",
+       "r": -0.488
+      },
+      {
+       "date": "2026-12-18",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.4383
+      },
+      {
+       "date": "2026-12-24",
+       "entryTime": "9:55",
+       "outcome": "close",
+       "r": -0.3935
+      },
+      {
+       "date": "2026-12-29",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.1209
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 3,
+    "limitedBy": "현금",
+    "entry": 513.68,
+    "stop": 503.18,
+    "target": 524.18,
+    "cost": 1541.04,
+    "lossAtStop": 31.5,
+    "gainAtTarget": 31.5,
+    "paper": true
+   },
+   "result": null
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies Inc.",
+   "sector": "Technology",
+   "kind": "breakout",
+   "pick": {
+    "ticker": "PLTR",
+    "close": 208.53,
+    "change": 0.0083,
+    "priorHigh": 208.16,
+    "breakout": 0.0018,
+    "volumeRatio": 0.599,
+    "dollarVolume": 2370589879.1229,
+    "high20": 210.97
+   },
+   "others": [],
+   "earnings": "2027-02-01",
+   "news": [
+    {
+     "title": "Palantir Technologies (PLTR) Up 0.8% and Still Undervalued",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnJSM1BLZDF0NnBCLVFLSHJSY0lDMWU0VXp3alBoUkNJVzFKcm9SWUFsOXhzVHpvWVJpTHU5Y3lZYWFvNURHSlFwdlpGZF8wVzd0LVpXVjVNdFR2djBwQUR5dV95c09OM0Q4cjJLZ3NWVUhRNzU4aFlMcmxBQ3VrTnZHMFBJeTdsSDA2X3V1cDZKOGY5aHBHdw?oc=5",
+     "time": "2026-12-30T01:01:01+00:00"
+    },
+    {
+     "title": "Michael Burry Is Shorting Palantir Stock Again at a $500 Billion Valuation",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa081bmZBNENFcXZEQ2pxR3E1c0dPb3F1WEQxa0JqMng1UnRsd1dfRy1EemFDUlBkQnZOYkNTdE1KZHlxZ1lTcnJNbXdTNExnQkNHZ3VTMjVCZDhIaHFJdXZHSl9PQ19pS2VEX0g5NkpZRXFPdnZzbnhNNUtacVFPU3NTY05wSDVqX0dhNnRXTHRVNFc0ckJyV0tCNkZhc1czV2pJTG5YcGdxV2xDRWpodWlWc1A2a3o4WFBVUndQQUFtMERjaHZ2bjBMNzhqQQ?oc=5",
+     "time": "2026-12-29T21:04:47+00:00"
+    },
+    {
+     "title": "Palantir Technologies (NASDAQ:PLTR) Hovers Near Records After A Big Defense Win",
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0dfb1MzNmhOMGlOYzhaaGFrZzBLYl82SVQ0Ti04MGwwQ2FiakxmRmJrMkIxWHFjWnRQRnczcDhSb3ZkOVZQSXdMUWN2dkN6aWpRYXpmYWR1YTlNMF9QRXNaMkw1aW42WmdVbjN6eXk4ZjR1UGJXYWZzZmZ3eTdSTDEwVTZPTE4tZ2VkakxuQmUxdEJlMjdpNGZBV0RnQkpTenpPRGlMZDVyNUw1OEdXNjJDaHZ1MFRYOWw0bk04VFE0OWE0THZQc19qVzB2bU91?oc=5",
+     "time": "2026-12-29T18:27:00+00:00"
+    },
+    {
+     "title": "Palantir Stock Nears 52-Week High: What's Going On?",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWENXNGkxRWl0Ym02bVFRZk5sVDgzX192WUN6MWEydnFfY2JmZ0JkSV9pWXNNY2NHajZmSTdIZEV4dlVicUZQUGpIOWlXV1YxaVpNUGh5SklKelRMVlYzbEZrNnVqVzhsSV8zNFFMWWpmOWVUQ3BJVm54ajFpb1FPUkFzdWFWZmxJRHAyV2lwN1h1ekJMb0lBUDFydzNBUEM1cjJMaXlPM2RFc1JJUXc?oc=5",
+     "time": "2026-12-29T18:12:00+00:00"
+    },
+    {
+     "title": "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again",
+     "source": "TipRanks",
+     "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-says-ai-bubble-173201946.html",
+     "time": "2026-12-29T17:32:01+00:00"
+    },
+    {
+     "title": "Palantir (PLTR) Stock Looks Rich Against Its Cash Flow Outlook",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX21ybzd5RTBZdkYxcFZHU3U0QW5iRWtlclNTUmN6LW5jQWRYZ2lRcHpRUjQ1WUZpSmRMYkRzODZ1TUxDTkZRT2ExZEdjaUNOQXNuRU5LS0JiNmFMR2s4UXM4UHp5eDVmbGxLMkVKYURrRDM2VUQ2WmF1VzFkWHBDNlpDVVBBY1Y0ejlURzUzWXpJSHFNbkloeFZZM214UVpHQ05BbF9IcUMzSUl3ZVJDT1YxbEdMRWE5REZ4bFItRHB0YkVpeWVZY1M2THdEYjl0S2NtOFFqZ9IB3AFBVV95cUxOMGFCUDVBYk0xRUNITGJPSXpSUzVQTHFVT0hCc1Q1M1p0d1g3TWU2VzhPWGhfWE82eWprQ21rUWxPWDFjbU4zQS1jcVF5eXNfYmtQVzFVRkFkNzRnSkRtd0hMVGhzUFo3ZW1lakZqS0RrR1RLZFpKR01vNEw3V1FVTmtnXzNHNlFfR1JhSmc5NnBRdHNmaktpdnU1LXlZT29WTlZTUGNjc0lvMnp5MHRZLWllMmVONmtWRHhta3lzQkRvZzFPdWJaQ1V0cjAtM2JIMkdUUEJwMGpCVjJk?oc=5",
+     "time": "2026-12-29T09:07:50+00:00"
+    },
+    {
+     "title": "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More.",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcER1Y25RRXY1dDd0dHJObzk2bFllLXhoN29henItMlZGS2VfU2lOMGpLT3pPSnZFQlNlM1YxajJmbl8wMEV3YnZULXlhUnlHTk1EZ2NGcXdzZ05iOUJuYUh3dEs0S3dNa1lSa0tsZHJ4TzFjdUgxaFJqM205blV1SVhlRFRvT0tUWGRYZTFWSGxCOXZ1T1JHQjdDMkM1cmM1d0Q2WGpZME9MVTdUUGZpVjdENkM2Vk1wdjRQenFuYWFRWW5vb3dEYU5YUFRfZWNtckJMaw?oc=5",
+     "time": "2026-12-29T08:41:02+00:00"
+    },
+    {
+     "title": "Palantir Technologies (NASDAQ: PLTR) Stock Trades At 69x Sales, But A Contract Growth Slowdown Clouds The Outlook",
+     "source": "Foreign Policy Journal",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZlc2M0ZPWk83eEhVMGZhM3o5dEhiOWg5WmoteEVSc1ZOX3p3N2pTVTVLNUhnZmwtR2lnSDBvWVd5aXV6bGU3WU1mQlpxMWNIcUdvd0NEeXd5WkdreXhQUTFPZXdMOTBVYktTUUJ4Y21ncE9fZjIzSjdjZ2IxWUhDZXdNUEJta3VZZDdtSTRvWVhGa3ZRNUhvMGZEMG4xZ1Z4YXAwdWp0NXM3OGVWUHJETThCeEFxZ2w0djVndzFEaXBXeU1rcUVBMzNGWUQxMHZZTTlrclNCMTJMN215M0ktTmtadXNhTFJoTml2RVB2QQ?oc=5",
+     "time": "2026-12-29T02:55:00+00:00"
+    }
+   ],
+   "plan": {
+    "level": 210.97,
+    "risk": 3.7,
+    "atr": 7.4059,
+    "stop": 207.27,
+    "target": 214.67,
+    "targetR": 1.0,
+    "noEntryBefore": "09:45",
+    "noEntryAfter": "15:30",
+    "flatBy": "15:55",
+    "prevClose": 208.53
+   },
+   "daily": {
+    "dates": [
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "close": [
+     160.39,
+     156.56,
+     156.67,
+     153.68,
+     143.49,
+     159.36,
+     161.18,
+     163.59,
+     172.17,
+     168.39,
+     180.55,
+     183.84,
+     181.77,
+     177.92,
+     177.56,
+     184.42,
+     188.41,
+     180.87,
+     179.83,
+     175.89,
+     177.96,
+     182.96,
+     194.8,
+     204.26,
+     207.04,
+     205.75,
+     207.83,
+     208.16,
+     206.82,
+     208.53
+    ],
+    "high": [
+     166.09,
+     162.59,
+     158.44,
+     167.13,
+     152.51,
+     161.19,
+     163.02,
+     164.75,
+     173.22,
+     174.17,
+     182.37,
+     184.36,
+     184.885,
+     184.395,
+     181.09,
+     187.02,
+     189.35,
+     192.22,
+     180.998,
+     182.73,
+     182.415,
+     184.04,
+     195.95,
+     206.32,
+     210.97,
+     206.25,
+     208.53,
+     209.55,
+     207.65,
+     209.923
+    ],
+    "low": [
+     158.68,
+     153.91,
+     153.5,
+     153.2,
+     142.28,
+     154.57,
+     157.62,
+     151.51,
+     164.8,
+     168.29,
+     170.65,
+     179.911,
+     180.93,
+     176.822,
+     174.28,
+     178.8,
+     181.69,
+     180.36,
+     173.11,
+     175.78,
+     175.501,
+     177.23,
+     186.74,
+     194.15,
+     204.71,
+     202.0,
+     203.33,
+     206.94,
+     203.05,
+     206.84
+    ]
+   },
+   "timemachine": {
+    "replay": {
+     "replays": 10000,
+     "seed": 19,
+     "startTime": "9:50",
+     "bars": 73,
+     "target": 0.3964,
+     "stop": 0.4264,
+     "neither": 0.1772,
+     "green": 0.4869,
+     "avgR": -0.0286,
+     "closeMedian": 211.0144,
+     "closeP5": 208.3736,
+     "closeP95": 213.7224,
+     "verdict": [
+      "손익분기 근처: 한쪽에 닿은 경우 중 목표가 먼저 48% (손익분기 50%)."
+     ]
+    },
+    "history": {
+     "sessions": 60,
+     "fired": 10,
+     "target": 1,
+     "stop": 2,
+     "neither": 7,
+     "avgR": -0.0864,
+     "trades": [
+      {
+       "date": "2026-10-08",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-10-09",
+       "entryTime": "11:30",
+       "outcome": "target",
+       "r": 1.0
+      },
+      {
+       "date": "2026-12-02",
+       "entryTime": "9:55",
+       "outcome": "close",
+       "r": 0.2554
+      },
+      {
+       "date": "2026-12-03",
+       "entryTime": "11:45",
+       "outcome": "close",
+       "r": -0.6028
+      },
+      {
+       "date": "2026-12-08",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.3091
+      },
+      {
+       "date": "2026-12-09",
+       "entryTime": "9:55",
+       "outcome": "close",
+       "r": 0.0603
+      },
+      {
+       "date": "2026-12-10",
+       "entryTime": "9:50",
+       "outcome": "stop",
+       "r": -1.0
+      },
+      {
+       "date": "2026-12-17",
+       "entryTime": "12:35",
+       "outcome": "close",
+       "r": 0.5838
+      },
+      {
+       "date": "2026-12-18",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": 0.396
+      },
+      {
+       "date": "2026-12-21",
+       "entryTime": "9:50",
+       "outcome": "close",
+       "r": -0.2481
+      }
+     ]
+    }
+   },
+   "ticket": {
+    "account": 5000.0,
+    "cash": 1666.6667,
+    "maxLoss": 50.0,
+    "shares": 7,
+    "limitedBy": "현금",
+    "entry": 210.97,
+    "stop": 207.27,
+    "target": 214.67,
+    "cost": 1476.79,
+    "lossAtStop": 25.9,
+    "gainAtTarget": 25.9,
+    "paper": true
+   },
+   "result": null
+  }
+ ]
+}

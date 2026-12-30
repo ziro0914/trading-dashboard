@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-29",
+ "buy": [],
+ "sell": [
+  {
+   "ticker": "TSLA",
+   "company": "Tesla Inc",
+   "shares": 8682,
+   "funds": [
+    "ARKK"
+   ]
+  }
+ ]
+}

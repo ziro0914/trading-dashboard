@@ -67,7 +67,7 @@ def daily(close: pd.Series, vol: pd.Series | None = None) -> pd.DataFrame:
     score, count = table.sum(axis=1), table.notna().sum(axis=1)
     cut = np.maximum(2, np.ceil(count / 3))
     overall = points(score >= cut, score <= -cut)
-    return pd.DataFrame({"signal": overall, "trend": trend})[days >= lights.MIN_DAYS]
+    return pd.DataFrame({"signal": overall, "trend": trend, "score": score})[days >= lights.MIN_DAYS]
 
 
 def net_color(net: float) -> str:

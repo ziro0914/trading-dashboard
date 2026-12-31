@@ -264,6 +264,41 @@ def build_daytrade():
     write_json(DIST / "data" / "daytrade.json", summary)
 
 
+def build_swing():
+    """스윙 모의 계좌(history/swing/portfolio.json)와 검증 결과를 화면용 하나로 묶는다."""
+    def read(path):
+        try:
+            return json.loads(path.read_text())
+        except Exception:
+            return None
+
+    history = daytrade.ROOT / "history"
+    research = {"portfolio": (read(history / "swing" / "backtest.json") or {}).get("periods")}
+    intraday = read(history / "daytrade-backtest.json")
+    if intraday:
+        tests = [v["test"] for v in intraday["grid"].values() if v.get("test") is not None]
+        research["intraday"] = {
+            "from": intraday["hourly"]["from"], "cut": intraday["hourly"]["cut"], "to": intraday["hourly"]["to"],
+            "rules": len(tests), "positiveTest": sum(t > 0 for t in tests), "bestTest": max(tests) if tests else None,
+            "baseline": {k: intraday["baselinePerf"][k].get("avgR") for k in ("train", "test")},
+        }
+    swing_rules = read(history / "swing-backtest.json")
+    if swing_rules:
+        def find(**want):
+            return next((r for r in swing_rules["rows"] if all(r["rule"][k] == v for k, v in want.items())), None)
+        chosen = find(signal="breakout", lights_green=True, regime=False, stop_atr=1.5, exit="red")
+        random = find(signal="random", regime=False, stop_atr=1.5, exit="red")
+        if chosen and random:
+            research["rule"] = {
+                "from": swing_rules["from"], "testFrom": swing_rules["testFrom"],
+                "train": chosen["train"]["avgR"], "test": chosen["test"]["avgR"],
+                "trainRandom": random["train"]["avgR"], "testRandom": random["test"]["avgR"],
+                "trades": chosen["all"]["trades"], "positiveYears": chosen["all"]["positiveYears"],
+                "years": chosen["all"]["yearCount"],
+            }
+    write_json(DIST / "data" / "swing.json", {"portfolio": read(history / "swing" / "portfolio.json"), "research": research})
+
+
 def daily_bars(ticker) -> pd.DataFrame:
     """매매 신호용 일봉(분할·배당 반영 시가·고가·저가·종가), 최근 5년."""
     hist = yf.Ticker(ticker).history(period="5y", auto_adjust=True)
@@ -330,6 +365,10 @@ def main():
     write_json(DIST / "data" / "ark-history.json", ark_trades.load_saved_days())
 
     build_daytrade()
+    try:
+        build_swing()
+    except Exception as error:
+        print("SWING FAIL", repr(error)[:200], flush=True)
     try:
         build_signals()
     except Exception as error:

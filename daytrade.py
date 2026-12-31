@@ -16,6 +16,8 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 
+import quant
+
 ROOT = Path(__file__).parent
 POSTS = ROOT / "history" / "daytrade"
 ET = ZoneInfo("America/New_York")
@@ -128,31 +130,46 @@ def session_bars(bars: pd.DataFrame, day: date) -> pd.DataFrame:
     return local.dropna(subset=["Open", "High", "Low", "Close"])
 
 
-def run_rule(day_bars: pd.DataFrame, level: float, risk: float, day: date) -> dict:
-    """하루에 규칙 한 번: 9:45 이후 처음 5분봉 '종가'가 기준가 위 → 그 종가에 진입.
-    다음 봉부터 손절 먼저, 그다음 목표가를 본다(한 봉이 둘 다 건드리면 손절). 청산 시각에 정리."""
+def vwap(day_bars: pd.DataFrame) -> pd.Series:
+    """그날 9:30부터 각 봉까지의 거래량 가중 평균가."""
+    typical = (day_bars["High"] + day_bars["Low"] + day_bars["Close"]) / 3
+    volume = day_bars["Volume"].fillna(0).astype(float) if "Volume" in day_bars else pd.Series(1.0, index=day_bars.index)
+    total = volume.cumsum()
+    return ((typical * volume).cumsum() / total.where(total > 0)).fillna(typical.expanding().mean())
+
+
+def run_rule(day_bars: pd.DataFrame, level: float, risk: float, day: date, rule=None) -> dict:
+    """하루에 규칙 한 번: 9:45 이후 처음 5분봉 '종가'가 기준가 위(v2는 VWAP 위도) → 그 종가에 진입.
+    다음 봉부터 손절 먼저, 그다음 목표가를 본다(한 봉이 둘 다 건드리면 손절). 청산 시각에 정리.
+    rule.breakeven_r 가 있으면 고가가 진입가 + 그 R 에 닿은 다음 봉부터 손절가를 진입가로 올린다."""
+    rule = rule or quant.with_(quant.V1, target_r=TARGET_R)
     times = session_times(day)
     first, last_entry = slot_of(NO_ENTRY_BEFORE), slot_of(times["no_entry_after"]) - 1
     flat_slot = slot_of(times["flat_by"]) - 1
+    average = vwap(day_bars) if rule.vwap and not day_bars.empty else None
     entry_row = None
     for stamp, row in day_bars.iterrows():
         if first <= row["slot"] <= last_entry and row["Close"] > level:
+            if average is not None and row["Close"] <= average.loc[stamp]:
+                continue
             entry_row = (stamp, row)
             break
     if entry_row is None:
         return {"triggered": False}
     stamp, row = entry_row
     entry = float(row["Close"])
-    stop, target = entry - risk, entry + TARGET_R * risk
-    outcome, exit_price, exit_slot = "close", None, None
+    stop, target = entry - risk, entry + rule.target_r * risk
+    outcome, exit_price, exit_slot, moved = "close", None, None, False
     after = day_bars[(day_bars["slot"] > row["slot"]) & (day_bars["slot"] <= flat_slot)]
     for _, bar in after.iterrows():
         if bar["Low"] <= stop:
-            outcome, exit_price, exit_slot = "stop", stop, int(bar["slot"])
+            outcome, exit_price, exit_slot = ("breakeven" if moved else "stop"), stop, int(bar["slot"])
             break
         if bar["High"] >= target:
             outcome, exit_price, exit_slot = "target", target, int(bar["slot"])
             break
+        if rule.breakeven_r is not None and not moved and bar["High"] >= entry + rule.breakeven_r * risk:
+            stop, moved = entry, True
     if exit_price is None:
         if after.empty:
             return {"triggered": False}
@@ -162,7 +179,7 @@ def run_rule(day_bars: pd.DataFrame, level: float, risk: float, day: date) -> di
         "entrySlot": int(row["slot"]),
         "entryTime": slot_label(int(row["slot"]) + 1),  # 봉이 닫히는 시각
         "entry": entry,
-        "stop": stop,
+        "stop": entry - risk,
         "target": target,
         "outcome": outcome,
         "exit": float(exit_price),

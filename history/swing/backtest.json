@@ -1,0 +1,75 @@
+{
+ "created": "2026-12-31T06:28:32.013276+00:00",
+ "tickers": 97,
+ "periods": {
+  "학습 2016~2022": {
+   "from": "2016-01-04",
+   "to": "2022-12-30",
+   "equity": 243891.8295,
+   "return": 1.4389,
+   "cagr": 0.1361,
+   "mdd": -0.3179,
+   "trades": 254,
+   "winRate": 0.3031,
+   "avgR": 0.6256,
+   "avgDays": 45.811,
+   "exposure": 0.9311,
+   "spyReturn": 1.1577,
+   "spyMdd": -0.3372,
+   "spyCagr": 0.1164,
+   "random": {
+    "seeds": 10,
+    "cagrMedian": 0.1341,
+    "cagrP10": 0.0916,
+    "cagrP90": 0.1636,
+    "mddMedian": -0.327
+   }
+  },
+  "검증 2023~": {
+   "from": "2023-01-03",
+   "to": "2026-12-30",
+   "equity": 338115.6519,
+   "return": 2.3812,
+   "cagr": 0.3572,
+   "mdd": -0.3005,
+   "trades": 183,
+   "winRate": 0.2295,
+   "avgR": 0.8023,
+   "avgDays": 37.3607,
+   "exposure": 0.9605,
+   "spyReturn": 1.0152,
+   "spyMdd": -0.1876,
+   "spyCagr": 0.192,
+   "random": {
+    "seeds": 10,
+    "cagrMedian": 0.1935,
+    "cagrP10": 0.1057,
+    "cagrP90": 0.2606,
+    "mddMedian": -0.2484
+   }
+  },
+  "전체 2016~": {
+   "from": "2016-01-04",
+   "to": "2026-12-30",
+   "equity": 742031.0785,
+   "return": 6.4203,
+   "cagr": 0.2001,
+   "mdd": -0.3179,
+   "trades": 435,
+   "winRate": 0.2805,
+   "avgR": 0.7227,
+   "avgDays": 43.0897,
+   "exposure": 0.9429,
+   "spyReturn": 3.33,
+   "spyMdd": -0.3372,
+   "spyCagr": 0.1427,
+   "random": {
+    "seeds": 10,
+    "cagrMedian": 0.149,
+    "cagrP10": 0.1146,
+    "cagrP90": 0.1835,
+    "mddMedian": -0.327
+   }
+  }
+ }
+}

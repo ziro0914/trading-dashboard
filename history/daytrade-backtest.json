@@ -1,0 +1,1738 @@
+{
+ "created": "2026-12-31T06:17:53.967582+00:00",
+ "hourly": {
+  "from": "2024-04-12",
+  "to": "2026-12-30",
+  "cut": "2025-11-28"
+ },
+ "baseline": "목표1R",
+ "best": {
+  "name": "신호등초록+목표2R·본전1R",
+  "target_r": 2.0,
+  "breakeven_r": 1.0,
+  "vwap": false,
+  "lights_min": 1,
+  "rank": "dollarVolume",
+  "regime": false,
+  "risk_off_picks": 1,
+  "near_fill": true,
+  "min_rvol": 0.0
+ },
+ "top": [
+  {
+   "rule": {
+    "name": "신호등초록+목표2R·본전1R",
+    "target_r": 2.0,
+    "breakeven_r": 1.0,
+    "vwap": false,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": false,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1223,
+    "trades": 446,
+    "days": 286,
+    "winRate": 0.4955,
+    "avgR": 0.0474,
+    "totalR": 21.1463,
+    "pnl": 1057.3166,
+    "profitFactor": 1.1802,
+    "maxDrawdownR": 8.504,
+    "sharpe": 1.1632,
+    "target": 17,
+    "stop": 71,
+    "breakeven": 10,
+    "close": 348
+   },
+   "test": {
+    "planned": 819,
+    "trades": 286,
+    "days": 174,
+    "winRate": 0.451,
+    "avgR": -0.0621,
+    "totalR": -17.7694,
+    "pnl": -888.4686,
+    "profitFactor": 0.781,
+    "maxDrawdownR": 21.0131,
+    "sharpe": -1.7463,
+    "target": 1,
+    "stop": 42,
+    "breakeven": 2,
+    "close": 241
+   },
+   "all": {
+    "planned": 2042,
+    "trades": 732,
+    "days": 460,
+    "winRate": 0.4781,
+    "avgR": 0.0046,
+    "totalR": 3.377,
+    "pnl": 168.8479,
+    "profitFactor": 1.017,
+    "maxDrawdownR": 22.9483,
+    "sharpe": 0.1185,
+    "target": 18,
+    "stop": 113,
+    "breakeven": 12,
+    "close": 589
+   }
+  },
+  {
+   "rule": {
+    "name": "신호등초록+시장국면+목표2R·본전1R",
+    "target_r": 2.0,
+    "breakeven_r": 1.0,
+    "vwap": false,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": true,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1031,
+    "trades": 384,
+    "days": 261,
+    "winRate": 0.4948,
+    "avgR": 0.047,
+    "totalR": 18.0538,
+    "pnl": 902.6893,
+    "profitFactor": 1.1769,
+    "maxDrawdownR": 8.1516,
+    "sharpe": 1.1526,
+    "target": 15,
+    "stop": 64,
+    "breakeven": 9,
+    "close": 296
+   },
+   "test": {
+    "planned": 631,
+    "trades": 229,
+    "days": 151,
+    "winRate": 0.4454,
+    "avgR": -0.0664,
+    "totalR": -15.2111,
+    "pnl": -760.5569,
+    "profitFactor": 0.7641,
+    "maxDrawdownR": 18.3507,
+    "sharpe": -1.903,
+    "target": 1,
+    "stop": 32,
+    "breakeven": 2,
+    "close": 194
+   },
+   "all": {
+    "planned": 1662,
+    "trades": 613,
+    "days": 412,
+    "winRate": 0.4763,
+    "avgR": 0.0046,
+    "totalR": 2.8426,
+    "pnl": 142.1324,
+    "profitFactor": 1.0171,
+    "maxDrawdownR": 20.3881,
+    "sharpe": 0.1195,
+    "target": 16,
+    "stop": 96,
+    "breakeven": 11,
+    "close": 490
+   }
+  },
+  {
+   "rule": {
+    "name": "신호등초록+목표2R",
+    "target_r": 2.0,
+    "breakeven_r": null,
+    "vwap": false,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": false,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1223,
+    "trades": 446,
+    "days": 286,
+    "winRate": 0.509,
+    "avgR": 0.0469,
+    "totalR": 20.9233,
+    "pnl": 1046.1637,
+    "profitFactor": 1.1748,
+    "maxDrawdownR": 9.3225,
+    "sharpe": 1.1462,
+    "target": 17,
+    "stop": 72,
+    "breakeven": 0,
+    "close": 357
+   },
+   "test": {
+    "planned": 819,
+    "trades": 286,
+    "days": 174,
+    "winRate": 0.4545,
+    "avgR": -0.0628,
+    "totalR": -17.9647,
+    "pnl": -898.2327,
+    "profitFactor": 0.7813,
+    "maxDrawdownR": 21.2084,
+    "sharpe": -1.7603,
+    "target": 1,
+    "stop": 43,
+    "breakeven": 0,
+    "close": 242
+   },
+   "all": {
+    "planned": 2042,
+    "trades": 732,
+    "days": 460,
+    "winRate": 0.4877,
+    "avgR": 0.004,
+    "totalR": 2.9586,
+    "pnl": 147.931,
+    "profitFactor": 1.0147,
+    "maxDrawdownR": 23.9621,
+    "sharpe": 0.1035,
+    "target": 18,
+    "stop": 115,
+    "breakeven": 0,
+    "close": 599
+   }
+  },
+  {
+   "rule": {
+    "name": "신호등초록+시장국면+목표2R",
+    "target_r": 2.0,
+    "breakeven_r": null,
+    "vwap": false,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": true,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1031,
+    "trades": 384,
+    "days": 261,
+    "winRate": 0.5078,
+    "avgR": 0.0455,
+    "totalR": 17.4688,
+    "pnl": 873.4379,
+    "profitFactor": 1.1673,
+    "maxDrawdownR": 8.9701,
+    "sharpe": 1.1113,
+    "target": 15,
+    "stop": 65,
+    "breakeven": 0,
+    "close": 304
+   },
+   "test": {
+    "planned": 631,
+    "trades": 229,
+    "days": 151,
+    "winRate": 0.4498,
+    "avgR": -0.0673,
+    "totalR": -15.4064,
+    "pnl": -770.321,
+    "profitFactor": 0.7646,
+    "maxDrawdownR": 18.546,
+    "sharpe": -1.9194,
+    "target": 1,
+    "stop": 33,
+    "breakeven": 0,
+    "close": 195
+   },
+   "all": {
+    "planned": 1662,
+    "trades": 613,
+    "days": 412,
+    "winRate": 0.4861,
+    "avgR": 0.0034,
+    "totalR": 2.0623,
+    "pnl": 103.1169,
+    "profitFactor": 1.0121,
+    "maxDrawdownR": 21.4019,
+    "sharpe": 0.0864,
+    "target": 16,
+    "stop": 98,
+    "breakeven": 0,
+    "close": 499
+   }
+  },
+  {
+   "rule": {
+    "name": "신호등초록+목표3R·본전1R",
+    "target_r": 3.0,
+    "breakeven_r": 1.0,
+    "vwap": false,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": false,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1223,
+    "trades": 446,
+    "days": 286,
+    "winRate": 0.4955,
+    "avgR": 0.044,
+    "totalR": 19.6202,
+    "pnl": 981.0105,
+    "profitFactor": 1.1672,
+    "maxDrawdownR": 8.9759,
+    "sharpe": 1.0796,
+    "target": 2,
+    "stop": 71,
+    "breakeven": 10,
+    "close": 363
+   },
+   "test": {
+    "planned": 819,
+    "trades": 286,
+    "days": 174,
+    "winRate": 0.451,
+    "avgR": -0.0624,
+    "totalR": -17.8512,
+    "pnl": -892.5593,
+    "profitFactor": 0.78,
+    "maxDrawdownR": 21.0131,
+    "sharpe": -1.7563,
+    "target": 0,
+    "stop": 42,
+    "breakeven": 2,
+    "close": 242
+   },
+   "all": {
+    "planned": 2042,
+    "trades": 732,
+    "days": 460,
+    "winRate": 0.4781,
+    "avgR": 0.0024,
+    "totalR": 1.769,
+    "pnl": 88.4512,
+    "profitFactor": 1.0089,
+    "maxDrawdownR": 23.4202,
+    "sharpe": 0.0622,
+    "target": 2,
+    "stop": 113,
+    "breakeven": 12,
+    "close": 605
+   }
+  },
+  {
+   "rule": {
+    "name": "신호등초록+시장국면+VWAP+목표2R·본전1R",
+    "target_r": 2.0,
+    "breakeven_r": 1.0,
+    "vwap": true,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": true,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1031,
+    "trades": 358,
+    "days": 247,
+    "winRate": 0.4944,
+    "avgR": 0.0425,
+    "totalR": 15.2242,
+    "pnl": 761.2086,
+    "profitFactor": 1.1691,
+    "maxDrawdownR": 9.828,
+    "sharpe": 1.113,
+    "target": 12,
+    "stop": 53,
+    "breakeven": 8,
+    "close": 285
+   },
+   "test": {
+    "planned": 631,
+    "trades": 208,
+    "days": 143,
+    "winRate": 0.4663,
+    "avgR": -0.0498,
+    "totalR": -10.3635,
+    "pnl": -518.1736,
+    "profitFactor": 0.8164,
+    "maxDrawdownR": 13.4993,
+    "sharpe": -1.4439,
+    "target": 1,
+    "stop": 28,
+    "breakeven": 2,
+    "close": 177
+   },
+   "all": {
+    "planned": 1662,
+    "trades": 566,
+    "days": 390,
+    "winRate": 0.4841,
+    "avgR": 0.0086,
+    "totalR": 4.8607,
+    "pnl": 243.035,
+    "profitFactor": 1.0332,
+    "maxDrawdownR": 18.5694,
+    "sharpe": 0.2321,
+    "target": 13,
+    "stop": 81,
+    "breakeven": 10,
+    "close": 462
+   }
+  },
+  {
+   "rule": {
+    "name": "신호등초록+시장국면+목표3R·본전1R",
+    "target_r": 3.0,
+    "breakeven_r": 1.0,
+    "vwap": false,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": true,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1031,
+    "trades": 384,
+    "days": 261,
+    "winRate": 0.4948,
+    "avgR": 0.0418,
+    "totalR": 16.0593,
+    "pnl": 802.9654,
+    "profitFactor": 1.1573,
+    "maxDrawdownR": 8.4577,
+    "sharpe": 1.0307,
+    "target": 2,
+    "stop": 64,
+    "breakeven": 9,
+    "close": 309
+   },
+   "test": {
+    "planned": 631,
+    "trades": 229,
+    "days": 151,
+    "winRate": 0.4454,
+    "avgR": -0.0668,
+    "totalR": -15.293,
+    "pnl": -764.6477,
+    "profitFactor": 0.7628,
+    "maxDrawdownR": 18.3507,
+    "sharpe": -1.9162,
+    "target": 0,
+    "stop": 32,
+    "breakeven": 2,
+    "close": 195
+   },
+   "all": {
+    "planned": 1662,
+    "trades": 613,
+    "days": 412,
+    "winRate": 0.4763,
+    "avgR": 0.0013,
+    "totalR": 0.7664,
+    "pnl": 38.3178,
+    "profitFactor": 1.0046,
+    "maxDrawdownR": 20.6941,
+    "sharpe": 0.0324,
+    "target": 2,
+    "stop": 96,
+    "breakeven": 11,
+    "close": 504
+   }
+  },
+  {
+   "rule": {
+    "name": "신호등초록+목표1.5R",
+    "target_r": 1.5,
+    "breakeven_r": null,
+    "vwap": false,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": false,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1223,
+    "trades": 446,
+    "days": 286,
+    "winRate": 0.5112,
+    "avgR": 0.0409,
+    "totalR": 18.262,
+    "pnl": 913.1012,
+    "profitFactor": 1.1536,
+    "maxDrawdownR": 9.4852,
+    "sharpe": 1.0604,
+    "target": 30,
+    "stop": 72,
+    "breakeven": 0,
+    "close": 344
+   },
+   "test": {
+    "planned": 819,
+    "trades": 286,
+    "days": 174,
+    "winRate": 0.4545,
+    "avgR": -0.0526,
+    "totalR": -15.0406,
+    "pnl": -752.0304,
+    "profitFactor": 0.8169,
+    "maxDrawdownR": 19.3731,
+    "sharpe": -1.4357,
+    "target": 12,
+    "stop": 43,
+    "breakeven": 0,
+    "close": 231
+   },
+   "all": {
+    "planned": 2042,
+    "trades": 732,
+    "days": 460,
+    "winRate": 0.4891,
+    "avgR": 0.0044,
+    "totalR": 3.2214,
+    "pnl": 161.0708,
+    "profitFactor": 1.016,
+    "maxDrawdownR": 21.6918,
+    "sharpe": 0.116,
+    "target": 42,
+    "stop": 115,
+    "breakeven": 0,
+    "close": 575
+   }
+  },
+  {
+   "rule": {
+    "name": "신호등초록+시장국면+VWAP+목표2R",
+    "target_r": 2.0,
+    "breakeven_r": null,
+    "vwap": true,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": true,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1031,
+    "trades": 358,
+    "days": 247,
+    "winRate": 0.5056,
+    "avgR": 0.0408,
+    "totalR": 14.6064,
+    "pnl": 730.3211,
+    "profitFactor": 1.1581,
+    "maxDrawdownR": 10.579,
+    "sharpe": 1.0623,
+    "target": 12,
+    "stop": 54,
+    "breakeven": 0,
+    "close": 292
+   },
+   "test": {
+    "planned": 631,
+    "trades": 208,
+    "days": 143,
+    "winRate": 0.476,
+    "avgR": -0.0446,
+    "totalR": -9.287,
+    "pnl": -464.3486,
+    "profitFactor": 0.8354,
+    "maxDrawdownR": 12.4228,
+    "sharpe": -1.2834,
+    "target": 1,
+    "stop": 28,
+    "breakeven": 0,
+    "close": 179
+   },
+   "all": {
+    "planned": 1662,
+    "trades": 566,
+    "days": 390,
+    "winRate": 0.4947,
+    "avgR": 0.0094,
+    "totalR": 5.3195,
+    "pnl": 265.9725,
+    "profitFactor": 1.0357,
+    "maxDrawdownR": 18.3441,
+    "sharpe": 0.2526,
+    "target": 13,
+    "stop": 82,
+    "breakeven": 0,
+    "close": 471
+   }
+  },
+  {
+   "rule": {
+    "name": "신호등초록+시장국면+목표1.5R",
+    "target_r": 1.5,
+    "breakeven_r": null,
+    "vwap": false,
+    "lights_min": 1,
+    "rank": "dollarVolume",
+    "regime": true,
+    "risk_off_picks": 1,
+    "near_fill": true,
+    "min_rvol": 0.0
+   },
+   "train": {
+    "planned": 1031,
+    "trades": 384,
+    "days": 261,
+    "winRate": 0.5104,
+    "avgR": 0.0408,
+    "totalR": 15.653,
+    "pnl": 782.6495,
+    "profitFactor": 1.151,
+    "maxDrawdownR": 9.2873,
+    "sharpe": 1.0468,
+    "target": 27,
+    "stop": 65,
+    "breakeven": 0,
+    "close": 292
+   },
+   "test": {
+    "planned": 631,
+    "trades": 229,
+    "days": 151,
+    "winRate": 0.4498,
+    "avgR": -0.0625,
+    "totalR": -14.315,
+    "pnl": -715.7523,
+    "profitFactor": 0.7813,
+    "maxDrawdownR": 17.674,
+    "sharpe": -1.7459,
+    "target": 7,
+    "stop": 33,
+    "breakeven": 0,
+    "close": 189
+   },
+   "all": {
+    "planned": 1662,
+    "trades": 613,
+    "days": 412,
+    "winRate": 0.4878,
+    "avgR": 0.0022,
+    "totalR": 1.3379,
+    "pnl": 66.8971,
+    "profitFactor": 1.0079,
+    "maxDrawdownR": 20.2495,
+    "sharpe": 0.0576,
+    "target": 34,
+    "stop": 98,
+    "breakeven": 0,
+    "close": 481
+   }
+  }
+ ],
+ "baselinePerf": {
+  "train": {
+   "planned": 1227,
+   "trades": 440,
+   "days": 282,
+   "winRate": 0.5114,
+   "avgR": 0.025,
+   "totalR": 11.0119,
+   "pnl": 550.5974,
+   "profitFactor": 1.0952,
+   "maxDrawdownR": 8.1918,
+   "sharpe": 0.714,
+   "target": 80,
+   "stop": 69,
+   "breakeven": 0,
+   "close": 291
+  },
+  "test": {
+   "planned": 819,
+   "trades": 288,
+   "days": 175,
+   "winRate": 0.4653,
+   "avgR": -0.0501,
+   "totalR": -14.438,
+   "pnl": -721.8982,
+   "profitFactor": 0.8223,
+   "maxDrawdownR": 17.1439,
+   "sharpe": -1.4282,
+   "target": 33,
+   "stop": 43,
+   "breakeven": 0,
+   "close": 212
+  },
+  "all": {
+   "planned": 2046,
+   "trades": 728,
+   "days": 457,
+   "winRate": 0.4931,
+   "avgR": -0.0047,
+   "totalR": -3.426,
+   "pnl": -171.3007,
+   "profitFactor": 0.9826,
+   "maxDrawdownR": 18.6187,
+   "sharpe": -0.1338,
+   "target": 113,
+   "stop": 112,
+   "breakeven": 0,
+   "close": 503
+  }
+ },
+ "fiveMinute": {
+  "목표1R": {
+   "planned": 180,
+   "trades": 71,
+   "days": 41,
+   "winRate": 0.4507,
+   "avgR": -0.0725,
+   "totalR": -5.1447,
+   "pnl": -257.2351,
+   "profitFactor": 0.79,
+   "maxDrawdownR": 7.3104,
+   "sharpe": -1.7797,
+   "target": 15,
+   "stop": 12,
+   "breakeven": 0,
+   "close": 44
+  },
+  "신호등초록+목표1.5R": {
+   "planned": 180,
+   "trades": 70,
+   "days": 41,
+   "winRate": 0.4286,
+   "avgR": -0.0488,
+   "totalR": -3.4191,
+   "pnl": -170.9553,
+   "profitFactor": 0.8651,
+   "maxDrawdownR": 6.7506,
+   "sharpe": -1.0488,
+   "target": 8,
+   "stop": 13,
+   "breakeven": 0,
+   "close": 49
+  },
+  "신호등초록+목표2R": {
+   "planned": 180,
+   "trades": 70,
+   "days": 41,
+   "winRate": 0.4286,
+   "avgR": -0.0716,
+   "totalR": -5.0132,
+   "pnl": -250.6585,
+   "profitFactor": 0.8022,
+   "maxDrawdownR": 6.2738,
+   "sharpe": -1.6346,
+   "target": 2,
+   "stop": 13,
+   "breakeven": 0,
+   "close": 55
+  },
+  "신호등초록+목표2R·본전1R": {
+   "planned": 180,
+   "trades": 70,
+   "days": 41,
+   "winRate": 0.4286,
+   "avgR": -0.0716,
+   "totalR": -5.0132,
+   "pnl": -250.6585,
+   "profitFactor": 0.8022,
+   "maxDrawdownR": 6.2738,
+   "sharpe": -1.6346,
+   "target": 2,
+   "stop": 13,
+   "breakeven": 0,
+   "close": 55
+  },
+  "신호등초록+목표3R·본전1R": {
+   "planned": 180,
+   "trades": 70,
+   "days": 41,
+   "winRate": 0.4286,
+   "avgR": -0.072,
+   "totalR": -5.0396,
+   "pnl": -251.9782,
+   "profitFactor": 0.8011,
+   "maxDrawdownR": 6.5649,
+   "sharpe": -1.6088,
+   "target": 1,
+   "stop": 13,
+   "breakeven": 0,
+   "close": 56
+  },
+  "신호등초록+시장국면+목표1.5R": {
+   "planned": 92,
+   "trades": 38,
+   "days": 30,
+   "winRate": 0.3421,
+   "avgR": -0.1378,
+   "totalR": -5.2365,
+   "pnl": -261.8253,
+   "profitFactor": 0.6196,
+   "maxDrawdownR": 8.2462,
+   "sharpe": -3.0028,
+   "target": 3,
+   "stop": 4,
+   "breakeven": 0,
+   "close": 31
+  },
+  "신호등초록+시장국면+목표2R": {
+   "planned": 92,
+   "trades": 38,
+   "days": 30,
+   "winRate": 0.3421,
+   "avgR": -0.1791,
+   "totalR": -6.8074,
+   "pnl": -340.3679,
+   "profitFactor": 0.5055,
+   "maxDrawdownR": 7.7462,
+   "sharpe": -4.5658,
+   "target": 1,
+   "stop": 4,
+   "breakeven": 0,
+   "close": 33
+  },
+  "신호등초록+시장국면+목표2R·본전1R": {
+   "planned": 92,
+   "trades": 38,
+   "days": 30,
+   "winRate": 0.3421,
+   "avgR": -0.1791,
+   "totalR": -6.8074,
+   "pnl": -340.3679,
+   "profitFactor": 0.5055,
+   "maxDrawdownR": 7.7462,
+   "sharpe": -4.5658,
+   "target": 1,
+   "stop": 4,
+   "breakeven": 0,
+   "close": 33
+  },
+  "신호등초록+시장국면+목표3R·본전1R": {
+   "planned": 92,
+   "trades": 38,
+   "days": 30,
+   "winRate": 0.3421,
+   "avgR": -0.1528,
+   "totalR": -5.8074,
+   "pnl": -290.3679,
+   "profitFactor": 0.5782,
+   "maxDrawdownR": 6.7462,
+   "sharpe": -3.4319,
+   "target": 1,
+   "stop": 4,
+   "breakeven": 0,
+   "close": 33
+  },
+  "신호등초록+시장국면+VWAP+목표2R": {
+   "planned": 92,
+   "trades": 37,
+   "days": 29,
+   "winRate": 0.3243,
+   "avgR": -0.2096,
+   "totalR": -7.7549,
+   "pnl": -387.7468,
+   "profitFactor": 0.459,
+   "maxDrawdownR": 8.3203,
+   "sharpe": -5.0579,
+   "target": 1,
+   "stop": 6,
+   "breakeven": 0,
+   "close": 30
+  },
+  "신호등초록+시장국면+VWAP+목표2R·본전1R": {
+   "planned": 92,
+   "trades": 37,
+   "days": 29,
+   "winRate": 0.3243,
+   "avgR": -0.2096,
+   "totalR": -7.7549,
+   "pnl": -387.7468,
+   "profitFactor": 0.459,
+   "maxDrawdownR": 8.3203,
+   "sharpe": -5.0579,
+   "target": 1,
+   "stop": 6,
+   "breakeven": 0,
+   "close": 30
+  }
+ },
+ "grid": {
+  "목표1R": {
+   "train": 0.025,
+   "test": -0.0501,
+   "all": -0.0047,
+   "trainTrades": 440
+  },
+  "목표1.5R": {
+   "train": 0.033,
+   "test": -0.0302,
+   "all": 0.008,
+   "trainTrades": 440
+  },
+  "목표2R": {
+   "train": 0.0383,
+   "test": -0.0386,
+   "all": 0.0079,
+   "trainTrades": 440
+  },
+  "목표1.5R·본전0.75R": {
+   "train": 0.0307,
+   "test": -0.0312,
+   "all": 0.0062,
+   "trainTrades": 440
+  },
+  "목표2R·본전1R": {
+   "train": 0.0388,
+   "test": -0.0414,
+   "all": 0.0071,
+   "trainTrades": 440
+  },
+  "목표3R·본전1R": {
+   "train": 0.037,
+   "test": -0.041,
+   "all": 0.0061,
+   "trainTrades": 440
+  },
+  "VWAP+목표1R": {
+   "train": 0.0159,
+   "test": -0.0334,
+   "all": -0.0034,
+   "trainTrades": 412
+  },
+  "VWAP+목표1.5R": {
+   "train": 0.0236,
+   "test": -0.019,
+   "all": 0.007,
+   "trainTrades": 412
+  },
+  "VWAP+목표2R": {
+   "train": 0.026,
+   "test": -0.0241,
+   "all": 0.0065,
+   "trainTrades": 412
+  },
+  "VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0239,
+   "test": -0.0211,
+   "all": 0.0063,
+   "trainTrades": 412
+  },
+  "VWAP+목표2R·본전1R": {
+   "train": 0.0275,
+   "test": -0.0281,
+   "all": 0.0058,
+   "trainTrades": 412
+  },
+  "VWAP+목표3R·본전1R": {
+   "train": 0.0278,
+   "test": -0.0277,
+   "all": 0.0061,
+   "trainTrades": 412
+  },
+  "시장국면+목표1R": {
+   "train": 0.025,
+   "test": -0.0544,
+   "all": -0.0048,
+   "trainTrades": 378
+  },
+  "시장국면+목표1.5R": {
+   "train": 0.0355,
+   "test": -0.0413,
+   "all": 0.0067,
+   "trainTrades": 378
+  },
+  "시장국면+목표2R": {
+   "train": 0.039,
+   "test": -0.044,
+   "all": 0.0079,
+   "trainTrades": 378
+  },
+  "시장국면+목표1.5R·본전0.75R": {
+   "train": 0.0339,
+   "test": -0.0446,
+   "all": 0.0044,
+   "trainTrades": 378
+  },
+  "시장국면+목표2R·본전1R": {
+   "train": 0.0406,
+   "test": -0.0475,
+   "all": 0.0075,
+   "trainTrades": 378
+  },
+  "시장국면+목표3R·본전1R": {
+   "train": 0.0372,
+   "test": -0.047,
+   "all": 0.0056,
+   "trainTrades": 378
+  },
+  "시장국면+VWAP+목표1R": {
+   "train": 0.0197,
+   "test": -0.0374,
+   "all": -0.0016,
+   "trainTrades": 352
+  },
+  "시장국면+VWAP+목표1.5R": {
+   "train": 0.0286,
+   "test": -0.0286,
+   "all": 0.0073,
+   "trainTrades": 352
+  },
+  "시장국면+VWAP+목표2R": {
+   "train": 0.03,
+   "test": -0.0272,
+   "all": 0.0087,
+   "trainTrades": 352
+  },
+  "시장국면+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0289,
+   "test": -0.0334,
+   "all": 0.0057,
+   "trainTrades": 352
+  },
+  "시장국면+VWAP+목표2R·본전1R": {
+   "train": 0.0317,
+   "test": -0.0324,
+   "all": 0.0078,
+   "trainTrades": 352
+  },
+  "시장국면+VWAP+목표3R·본전1R": {
+   "train": 0.0311,
+   "test": -0.0319,
+   "all": 0.0077,
+   "trainTrades": 352
+  },
+  "다요인순위+목표1R": {
+   "train": 0.0024,
+   "test": -0.0543,
+   "all": -0.0208,
+   "trainTrades": 496
+  },
+  "다요인순위+목표1.5R": {
+   "train": -0.0004,
+   "test": -0.0417,
+   "all": -0.0173,
+   "trainTrades": 496
+  },
+  "다요인순위+목표2R": {
+   "train": 0.0095,
+   "test": -0.0464,
+   "all": -0.0133,
+   "trainTrades": 496
+  },
+  "다요인순위+목표1.5R·본전0.75R": {
+   "train": 0.0093,
+   "test": -0.0416,
+   "all": -0.0114,
+   "trainTrades": 496
+  },
+  "다요인순위+목표2R·본전1R": {
+   "train": 0.0142,
+   "test": -0.0456,
+   "all": -0.0102,
+   "trainTrades": 496
+  },
+  "다요인순위+목표3R·본전1R": {
+   "train": 0.0129,
+   "test": -0.0442,
+   "all": -0.0104,
+   "trainTrades": 496
+  },
+  "다요인순위+VWAP+목표1R": {
+   "train": 0.0017,
+   "test": -0.0474,
+   "all": -0.0181,
+   "trainTrades": 461
+  },
+  "다요인순위+VWAP+목표1.5R": {
+   "train": 0.0034,
+   "test": -0.0368,
+   "all": -0.0128,
+   "trainTrades": 461
+  },
+  "다요인순위+VWAP+목표2R": {
+   "train": 0.0136,
+   "test": -0.0379,
+   "all": -0.0071,
+   "trainTrades": 461
+  },
+  "다요인순위+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0128,
+   "test": -0.0372,
+   "all": -0.0073,
+   "trainTrades": 461
+  },
+  "다요인순위+VWAP+목표2R·본전1R": {
+   "train": 0.0178,
+   "test": -0.0388,
+   "all": -0.005,
+   "trainTrades": 461
+  },
+  "다요인순위+VWAP+목표3R·본전1R": {
+   "train": 0.0183,
+   "test": -0.0373,
+   "all": -0.0041,
+   "trainTrades": 461
+  },
+  "다요인순위+시장국면+목표1R": {
+   "train": 0.0036,
+   "test": -0.0762,
+   "all": -0.0276,
+   "trainTrades": 421
+  },
+  "다요인순위+시장국면+목표1.5R": {
+   "train": 0.0064,
+   "test": -0.0705,
+   "all": -0.0236,
+   "trainTrades": 421
+  },
+  "다요인순위+시장국면+목표2R": {
+   "train": 0.0169,
+   "test": -0.0745,
+   "all": -0.0188,
+   "trainTrades": 421
+  },
+  "다요인순위+시장국면+목표1.5R·본전0.75R": {
+   "train": 0.016,
+   "test": -0.0717,
+   "all": -0.0183,
+   "trainTrades": 421
+  },
+  "다요인순위+시장국면+목표2R·본전1R": {
+   "train": 0.021,
+   "test": -0.0735,
+   "all": -0.0159,
+   "trainTrades": 421
+  },
+  "다요인순위+시장국면+목표3R·본전1R": {
+   "train": 0.0186,
+   "test": -0.0715,
+   "all": -0.0166,
+   "trainTrades": 421
+  },
+  "다요인순위+시장국면+VWAP+목표1R": {
+   "train": 0.004,
+   "test": -0.0631,
+   "all": -0.0219,
+   "trainTrades": 390
+  },
+  "다요인순위+시장국면+VWAP+목표1.5R": {
+   "train": 0.011,
+   "test": -0.0577,
+   "all": -0.0155,
+   "trainTrades": 390
+  },
+  "다요인순위+시장국면+VWAP+목표2R": {
+   "train": 0.0218,
+   "test": -0.0577,
+   "all": -0.0089,
+   "trainTrades": 390
+  },
+  "다요인순위+시장국면+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0207,
+   "test": -0.0596,
+   "all": -0.0103,
+   "trainTrades": 390
+  },
+  "다요인순위+시장국면+VWAP+목표2R·본전1R": {
+   "train": 0.0259,
+   "test": -0.0589,
+   "all": -0.0068,
+   "trainTrades": 390
+  },
+  "다요인순위+시장국면+VWAP+목표3R·본전1R": {
+   "train": 0.0256,
+   "test": -0.0566,
+   "all": -0.0061,
+   "trainTrades": 390
+  },
+  "신호등≠빨강+목표1R": {
+   "train": 0.025,
+   "test": -0.0501,
+   "all": -0.0047,
+   "trainTrades": 440
+  },
+  "신호등≠빨강+목표1.5R": {
+   "train": 0.033,
+   "test": -0.0302,
+   "all": 0.008,
+   "trainTrades": 440
+  },
+  "신호등≠빨강+목표2R": {
+   "train": 0.0383,
+   "test": -0.0386,
+   "all": 0.0079,
+   "trainTrades": 440
+  },
+  "신호등≠빨강+목표1.5R·본전0.75R": {
+   "train": 0.0307,
+   "test": -0.0312,
+   "all": 0.0062,
+   "trainTrades": 440
+  },
+  "신호등≠빨강+목표2R·본전1R": {
+   "train": 0.0388,
+   "test": -0.0414,
+   "all": 0.0071,
+   "trainTrades": 440
+  },
+  "신호등≠빨강+목표3R·본전1R": {
+   "train": 0.037,
+   "test": -0.041,
+   "all": 0.0061,
+   "trainTrades": 440
+  },
+  "신호등≠빨강+VWAP+목표1R": {
+   "train": 0.0159,
+   "test": -0.0334,
+   "all": -0.0034,
+   "trainTrades": 412
+  },
+  "신호등≠빨강+VWAP+목표1.5R": {
+   "train": 0.0236,
+   "test": -0.019,
+   "all": 0.007,
+   "trainTrades": 412
+  },
+  "신호등≠빨강+VWAP+목표2R": {
+   "train": 0.026,
+   "test": -0.0241,
+   "all": 0.0065,
+   "trainTrades": 412
+  },
+  "신호등≠빨강+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0239,
+   "test": -0.0211,
+   "all": 0.0063,
+   "trainTrades": 412
+  },
+  "신호등≠빨강+VWAP+목표2R·본전1R": {
+   "train": 0.0275,
+   "test": -0.0281,
+   "all": 0.0058,
+   "trainTrades": 412
+  },
+  "신호등≠빨강+VWAP+목표3R·본전1R": {
+   "train": 0.0278,
+   "test": -0.0277,
+   "all": 0.0061,
+   "trainTrades": 412
+  },
+  "신호등≠빨강+시장국면+목표1R": {
+   "train": 0.025,
+   "test": -0.0544,
+   "all": -0.0048,
+   "trainTrades": 378
+  },
+  "신호등≠빨강+시장국면+목표1.5R": {
+   "train": 0.0355,
+   "test": -0.0413,
+   "all": 0.0067,
+   "trainTrades": 378
+  },
+  "신호등≠빨강+시장국면+목표2R": {
+   "train": 0.039,
+   "test": -0.044,
+   "all": 0.0079,
+   "trainTrades": 378
+  },
+  "신호등≠빨강+시장국면+목표1.5R·본전0.75R": {
+   "train": 0.0339,
+   "test": -0.0446,
+   "all": 0.0044,
+   "trainTrades": 378
+  },
+  "신호등≠빨강+시장국면+목표2R·본전1R": {
+   "train": 0.0406,
+   "test": -0.0475,
+   "all": 0.0075,
+   "trainTrades": 378
+  },
+  "신호등≠빨강+시장국면+목표3R·본전1R": {
+   "train": 0.0372,
+   "test": -0.047,
+   "all": 0.0056,
+   "trainTrades": 378
+  },
+  "신호등≠빨강+시장국면+VWAP+목표1R": {
+   "train": 0.0197,
+   "test": -0.0374,
+   "all": -0.0016,
+   "trainTrades": 352
+  },
+  "신호등≠빨강+시장국면+VWAP+목표1.5R": {
+   "train": 0.0286,
+   "test": -0.0286,
+   "all": 0.0073,
+   "trainTrades": 352
+  },
+  "신호등≠빨강+시장국면+VWAP+목표2R": {
+   "train": 0.03,
+   "test": -0.0272,
+   "all": 0.0087,
+   "trainTrades": 352
+  },
+  "신호등≠빨강+시장국면+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0289,
+   "test": -0.0334,
+   "all": 0.0057,
+   "trainTrades": 352
+  },
+  "신호등≠빨강+시장국면+VWAP+목표2R·본전1R": {
+   "train": 0.0317,
+   "test": -0.0324,
+   "all": 0.0078,
+   "trainTrades": 352
+  },
+  "신호등≠빨강+시장국면+VWAP+목표3R·본전1R": {
+   "train": 0.0311,
+   "test": -0.0319,
+   "all": 0.0077,
+   "trainTrades": 352
+  },
+  "신호등≠빨강+다요인순위+목표1R": {
+   "train": 0.0024,
+   "test": -0.0548,
+   "all": -0.0209,
+   "trainTrades": 496
+  },
+  "신호등≠빨강+다요인순위+목표1.5R": {
+   "train": -0.0004,
+   "test": -0.0422,
+   "all": -0.0174,
+   "trainTrades": 496
+  },
+  "신호등≠빨강+다요인순위+목표2R": {
+   "train": 0.0095,
+   "test": -0.0469,
+   "all": -0.0135,
+   "trainTrades": 496
+  },
+  "신호등≠빨강+다요인순위+목표1.5R·본전0.75R": {
+   "train": 0.0093,
+   "test": -0.0421,
+   "all": -0.0116,
+   "trainTrades": 496
+  },
+  "신호등≠빨강+다요인순위+목표2R·본전1R": {
+   "train": 0.0142,
+   "test": -0.0461,
+   "all": -0.0104,
+   "trainTrades": 496
+  },
+  "신호등≠빨강+다요인순위+목표3R·본전1R": {
+   "train": 0.0129,
+   "test": -0.0447,
+   "all": -0.0106,
+   "trainTrades": 496
+  },
+  "신호등≠빨강+다요인순위+VWAP+목표1R": {
+   "train": 0.0017,
+   "test": -0.048,
+   "all": -0.0183,
+   "trainTrades": 461
+  },
+  "신호등≠빨강+다요인순위+VWAP+목표1.5R": {
+   "train": 0.0034,
+   "test": -0.0374,
+   "all": -0.013,
+   "trainTrades": 461
+  },
+  "신호등≠빨강+다요인순위+VWAP+목표2R": {
+   "train": 0.0136,
+   "test": -0.0384,
+   "all": -0.0073,
+   "trainTrades": 461
+  },
+  "신호등≠빨강+다요인순위+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0128,
+   "test": -0.0377,
+   "all": -0.0075,
+   "trainTrades": 461
+  },
+  "신호등≠빨강+다요인순위+VWAP+목표2R·본전1R": {
+   "train": 0.0178,
+   "test": -0.0393,
+   "all": -0.0051,
+   "trainTrades": 461
+  },
+  "신호등≠빨강+다요인순위+VWAP+목표3R·본전1R": {
+   "train": 0.0183,
+   "test": -0.0378,
+   "all": -0.0042,
+   "trainTrades": 461
+  },
+  "신호등≠빨강+다요인순위+시장국면+목표1R": {
+   "train": 0.0036,
+   "test": -0.0762,
+   "all": -0.0276,
+   "trainTrades": 421
+  },
+  "신호등≠빨강+다요인순위+시장국면+목표1.5R": {
+   "train": 0.0064,
+   "test": -0.0705,
+   "all": -0.0236,
+   "trainTrades": 421
+  },
+  "신호등≠빨강+다요인순위+시장국면+목표2R": {
+   "train": 0.0169,
+   "test": -0.0745,
+   "all": -0.0188,
+   "trainTrades": 421
+  },
+  "신호등≠빨강+다요인순위+시장국면+목표1.5R·본전0.75R": {
+   "train": 0.016,
+   "test": -0.0717,
+   "all": -0.0183,
+   "trainTrades": 421
+  },
+  "신호등≠빨강+다요인순위+시장국면+목표2R·본전1R": {
+   "train": 0.021,
+   "test": -0.0735,
+   "all": -0.0159,
+   "trainTrades": 421
+  },
+  "신호등≠빨강+다요인순위+시장국면+목표3R·본전1R": {
+   "train": 0.0186,
+   "test": -0.0715,
+   "all": -0.0166,
+   "trainTrades": 421
+  },
+  "신호등≠빨강+다요인순위+시장국면+VWAP+목표1R": {
+   "train": 0.004,
+   "test": -0.0631,
+   "all": -0.0219,
+   "trainTrades": 390
+  },
+  "신호등≠빨강+다요인순위+시장국면+VWAP+목표1.5R": {
+   "train": 0.011,
+   "test": -0.0577,
+   "all": -0.0155,
+   "trainTrades": 390
+  },
+  "신호등≠빨강+다요인순위+시장국면+VWAP+목표2R": {
+   "train": 0.0218,
+   "test": -0.0577,
+   "all": -0.0089,
+   "trainTrades": 390
+  },
+  "신호등≠빨강+다요인순위+시장국면+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0207,
+   "test": -0.0596,
+   "all": -0.0103,
+   "trainTrades": 390
+  },
+  "신호등≠빨강+다요인순위+시장국면+VWAP+목표2R·본전1R": {
+   "train": 0.0259,
+   "test": -0.0589,
+   "all": -0.0068,
+   "trainTrades": 390
+  },
+  "신호등≠빨강+다요인순위+시장국면+VWAP+목표3R·본전1R": {
+   "train": 0.0256,
+   "test": -0.0566,
+   "all": -0.0061,
+   "trainTrades": 390
+  },
+  "신호등초록+목표1R": {
+   "train": 0.0304,
+   "test": -0.0634,
+   "all": -0.0063,
+   "trainTrades": 446
+  },
+  "신호등초록+목표1.5R": {
+   "train": 0.0409,
+   "test": -0.0526,
+   "all": 0.0044,
+   "trainTrades": 446
+  },
+  "신호등초록+목표2R": {
+   "train": 0.0469,
+   "test": -0.0628,
+   "all": 0.004,
+   "trainTrades": 446
+  },
+  "신호등초록+목표1.5R·본전0.75R": {
+   "train": 0.0387,
+   "test": -0.0501,
+   "all": 0.004,
+   "trainTrades": 446
+  },
+  "신호등초록+목표2R·본전1R": {
+   "train": 0.0474,
+   "test": -0.0621,
+   "all": 0.0046,
+   "trainTrades": 446
+  },
+  "신호등초록+목표3R·본전1R": {
+   "train": 0.044,
+   "test": -0.0624,
+   "all": 0.0024,
+   "trainTrades": 446
+  },
+  "신호등초록+VWAP+목표1R": {
+   "train": 0.0252,
+   "test": -0.0497,
+   "all": -0.0034,
+   "trainTrades": 417
+  },
+  "신호등초록+VWAP+목표1.5R": {
+   "train": 0.0357,
+   "test": -0.0366,
+   "all": 0.0081,
+   "trainTrades": 417
+  },
+  "신호등초록+VWAP+목표2R": {
+   "train": 0.0389,
+   "test": -0.0437,
+   "all": 0.0073,
+   "trainTrades": 417
+  },
+  "신호등초록+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0359,
+   "test": -0.0387,
+   "all": 0.0074,
+   "trainTrades": 417
+  },
+  "신호등초록+VWAP+목표2R·본전1R": {
+   "train": 0.0404,
+   "test": -0.0479,
+   "all": 0.0067,
+   "trainTrades": 417
+  },
+  "신호등초록+VWAP+목표3R·본전1R": {
+   "train": 0.0389,
+   "test": -0.0482,
+   "all": 0.0056,
+   "trainTrades": 417
+  },
+  "신호등초록+시장국면+목표1R": {
+   "train": 0.0291,
+   "test": -0.0639,
+   "all": -0.0057,
+   "trainTrades": 384
+  },
+  "신호등초록+시장국면+목표1.5R": {
+   "train": 0.0408,
+   "test": -0.0625,
+   "all": 0.0022,
+   "trainTrades": 384
+  },
+  "신호등초록+시장국면+목표2R": {
+   "train": 0.0455,
+   "test": -0.0673,
+   "all": 0.0034,
+   "trainTrades": 384
+  },
+  "신호등초록+시장국면+목표1.5R·본전0.75R": {
+   "train": 0.0391,
+   "test": -0.0609,
+   "all": 0.0018,
+   "trainTrades": 384
+  },
+  "신호등초록+시장국면+목표2R·본전1R": {
+   "train": 0.047,
+   "test": -0.0664,
+   "all": 0.0046,
+   "trainTrades": 384
+  },
+  "신호등초록+시장국면+목표3R·본전1R": {
+   "train": 0.0418,
+   "test": -0.0668,
+   "all": 0.0013,
+   "trainTrades": 384
+  },
+  "신호등초록+시장국면+VWAP+목표1R": {
+   "train": 0.0279,
+   "test": -0.0504,
+   "all": -0.0009,
+   "trainTrades": 358
+  },
+  "신호등초록+시장국면+VWAP+목표1.5R": {
+   "train": 0.0381,
+   "test": -0.0436,
+   "all": 0.0081,
+   "trainTrades": 358
+  },
+  "신호등초록+시장국면+VWAP+목표2R": {
+   "train": 0.0408,
+   "test": -0.0446,
+   "all": 0.0094,
+   "trainTrades": 358
+  },
+  "신호등초록+시장국면+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0384,
+   "test": -0.0479,
+   "all": 0.0067,
+   "trainTrades": 358
+  },
+  "신호등초록+시장국면+VWAP+목표2R·본전1R": {
+   "train": 0.0425,
+   "test": -0.0498,
+   "all": 0.0086,
+   "trainTrades": 358
+  },
+  "신호등초록+시장국면+VWAP+목표3R·본전1R": {
+   "train": 0.0399,
+   "test": -0.0502,
+   "all": 0.0068,
+   "trainTrades": 358
+  },
+  "신호등초록+다요인순위+목표1R": {
+   "train": 0.0026,
+   "test": -0.0559,
+   "all": -0.0213,
+   "trainTrades": 493
+  },
+  "신호등초록+다요인순위+목표1.5R": {
+   "train": 0.0005,
+   "test": -0.0476,
+   "all": -0.0192,
+   "trainTrades": 493
+  },
+  "신호등초록+다요인순위+목표2R": {
+   "train": 0.0092,
+   "test": -0.0546,
+   "all": -0.0168,
+   "trainTrades": 493
+  },
+  "신호등초록+다요인순위+목표1.5R·본전0.75R": {
+   "train": 0.0103,
+   "test": -0.0446,
+   "all": -0.0121,
+   "trainTrades": 493
+  },
+  "신호등초록+다요인순위+목표2R·본전1R": {
+   "train": 0.0139,
+   "test": -0.0508,
+   "all": -0.0125,
+   "trainTrades": 493
+  },
+  "신호등초록+다요인순위+목표3R·본전1R": {
+   "train": 0.012,
+   "test": -0.05,
+   "all": -0.0133,
+   "trainTrades": 493
+  },
+  "신호등초록+다요인순위+VWAP+목표1R": {
+   "train": -0.0009,
+   "test": -0.0559,
+   "all": -0.0231,
+   "trainTrades": 459
+  },
+  "신호등초록+다요인순위+VWAP+목표1.5R": {
+   "train": 0.0015,
+   "test": -0.0454,
+   "all": -0.0174,
+   "trainTrades": 459
+  },
+  "신호등초록+다요인순위+VWAP+목표2R": {
+   "train": 0.0104,
+   "test": -0.049,
+   "all": -0.0136,
+   "trainTrades": 459
+  },
+  "신호등초록+다요인순위+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.011,
+   "test": -0.0458,
+   "all": -0.0119,
+   "trainTrades": 459
+  },
+  "신호등초록+다요인순위+VWAP+목표2R·본전1R": {
+   "train": 0.0146,
+   "test": -0.0499,
+   "all": -0.0114,
+   "trainTrades": 459
+  },
+  "신호등초록+다요인순위+VWAP+목표3R·본전1R": {
+   "train": 0.0145,
+   "test": -0.0489,
+   "all": -0.0111,
+   "trainTrades": 459
+  },
+  "신호등초록+다요인순위+시장국면+목표1R": {
+   "train": -0.0003,
+   "test": -0.071,
+   "all": -0.0279,
+   "trainTrades": 423
+  },
+  "신호등초록+다요인순위+시장국면+목표1.5R": {
+   "train": 0.0013,
+   "test": -0.0709,
+   "all": -0.0269,
+   "trainTrades": 423
+  },
+  "신호등초록+다요인순위+시장국면+목표2R": {
+   "train": 0.0105,
+   "test": -0.0776,
+   "all": -0.0239,
+   "trainTrades": 423
+  },
+  "신호등초록+다요인순위+시장국면+목표1.5R·본전0.75R": {
+   "train": 0.0108,
+   "test": -0.0687,
+   "all": -0.0202,
+   "trainTrades": 423
+  },
+  "신호등초록+다요인순위+시장국면+목표2R·본전1R": {
+   "train": 0.0146,
+   "test": -0.0729,
+   "all": -0.0196,
+   "trainTrades": 423
+  },
+  "신호등초록+다요인순위+시장국면+목표3R·본전1R": {
+   "train": 0.0116,
+   "test": -0.0715,
+   "all": -0.0208,
+   "trainTrades": 423
+  },
+  "신호등초록+다요인순위+시장국면+VWAP+목표1R": {
+   "train": -0.0035,
+   "test": -0.0688,
+   "all": -0.0288,
+   "trainTrades": 393
+  },
+  "신호등초록+다요인순위+시장국면+VWAP+목표1.5R": {
+   "train": 0.0021,
+   "test": -0.0636,
+   "all": -0.0233,
+   "trainTrades": 393
+  },
+  "신호등초록+다요인순위+시장국면+VWAP+목표2R": {
+   "train": 0.0115,
+   "test": -0.0667,
+   "all": -0.0188,
+   "trainTrades": 393
+  },
+  "신호등초록+다요인순위+시장국면+VWAP+목표1.5R·본전0.75R": {
+   "train": 0.0118,
+   "test": -0.0659,
+   "all": -0.0183,
+   "trainTrades": 393
+  },
+  "신호등초록+다요인순위+시장국면+VWAP+목표2R·본전1R": {
+   "train": 0.0157,
+   "test": -0.0678,
+   "all": -0.0166,
+   "trainTrades": 393
+  },
+  "신호등초록+다요인순위+시장국면+VWAP+목표3R·본전1R": {
+   "train": 0.0147,
+   "test": -0.0664,
+   "all": -0.0167,
+   "trainTrades": 393
+  }
+ },
+ "slippageR": 0.02
+}

@@ -97,3 +97,23 @@ def test_breakout_scan():
 def test_calendar():
     assert not dt.is_trading_day(date(2026, 11, 26))
     assert dt.session_times(date(2026, 11, 27))["flat_by"].hour == 12
+
+
+def test_breakeven_moves_stop_to_entry():
+    # 진입 100.5 → 101.6까지 올라 1R 넘김 → 그 뒤 진입가로 내려오면 본전 청산
+    closes = [99] * 5 + [100.5, 101.5, 100.4] + [100.4] * 70
+    highs = [c + 0.1 for c in closes]
+    lows = [c - 0.1 for c in closes]
+    rule = dt.quant.Rule(target_r=3.0, breakeven_r=1.0)
+    result = dt.run_rule(dt.session_bars(bars_for(DAY, closes, highs, lows), DAY), level=100, risk=1, day=DAY, rule=rule)
+    assert result["outcome"] == "breakeven" and result["r"] == 0
+
+
+def test_vwap_filter_waits_until_price_above_vwap():
+    # 앞에서 비싸게 많이 거래돼 VWAP가 높으면, 기준가를 넘어도 VWAP 아래에선 진입하지 않는다
+    closes = [110] * 3 + [100.5] * 10 + [111] + [111] * 64
+    frame = bars_for(DAY, closes)
+    frame.iloc[:3, frame.columns.get_loc("Volume")] = 100000
+    rule = dt.quant.Rule(vwap=True)
+    result = dt.run_rule(dt.session_bars(frame, DAY), level=100, risk=1, day=DAY, rule=rule)
+    assert result["triggered"] and result["entrySlot"] == 13

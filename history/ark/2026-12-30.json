@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-30",
+ "buy": [
+  {
+   "ticker": "RKLB",
+   "company": "Rocket Lab Corp",
+   "shares": 81680,
+   "funds": [
+    "ARKQ",
+    "ARKX"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "LUNR",
+   "company": "Intuitive Machines Inc",
+   "shares": 516418,
+   "funds": [
+    "ARKQ",
+    "ARKX"
+   ]
+  }
+ ]
+}

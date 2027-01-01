@@ -103,6 +103,19 @@ tr:last-child td { border-bottom: 0; }
 select { max-width: 100%; padding: 8px 10px; font-size: 15px; color: var(--text); background: var(--panel);
   border: 1px solid var(--line); border-radius: 6px; }
 details summary { cursor: pointer; font-size: 14px; }
+.qn-group { margin-top: 14px; }
+.qn-group h3 { margin: 0 0 4px; font-size: 15px; }
+.qn details { border-bottom: 1px solid var(--line); padding: 8px 0; }
+.qn details:last-child { border-bottom: 0; }
+.qn summary { font-weight: 500; }
+.qn p { margin: 6px 0; font-size: 14px; line-height: 1.55; }
+.qn .ours { color: var(--muted); }
+.qn .lab { font-size: 13.5px; padding: 6px 10px; background: var(--panel); border-radius: 6px; }
+#quantBox td:first-child { white-space: normal; min-width: 120px; }
+#quantBox td:last-child { white-space: normal; }
+#quantBox td, #quantBox th { font-size: 13px; padding: 6px 3px; }
+.verdict-adopt { color: var(--up); font-weight: 600; }
+.verdict-worse { color: var(--down); }
 .notice { padding: 12px 16px; margin-bottom: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
 .posts { margin: 0; padding: 0; list-style: none; }
 .posts li { border-bottom: 1px solid var(--line); }
@@ -440,6 +453,7 @@ footer { padding-top: 12px; }
   <div id="viewTrades" hidden>
     <div class="stack" id="tradeList">
       <div class="stack" id="swingBox"></div>
+      <div class="stack" id="quantBox"></div>
       <section class="card">
         <h2>범위 돌파 모의매매 (당일 청산)</h2>
         <div class="risk" id="tradeStats"></div>
@@ -1358,11 +1372,86 @@ function renderSwing(data) {
     draw("swingCurve", $("swingCurve"), [line("모의 계좌", shown.curve.map((c) => c.equity), css("--up"))], labels, (v) => usd(v, 0));
   }
 }
+// ---------------------------------------------------------------- 퀀트 노트
+const VERDICT = { adopt: ["채택 기준 통과", "verdict-adopt"], mixed: ["엇갈림", ""], worse: ["둘 다 나쁨", "verdict-worse"] };
+const num = (v, d = 2) => (v == null ? "-" : v.toFixed(d));
+function quantLab(lab, key) {
+  if (!lab) return null;
+  const base = lab.variants.base;
+  if (key.startsWith("v:")) {
+    const v = lab.variants[key.slice(2)];
+    if (!v) return null;
+    return `우리 데이터: '${v.label}' 샤프 학습 ${num(v.train.sharpe)} · 검증 ${num(v.test.sharpe)} (지금 규칙 ${num(base.train.sharpe)} · ${num(base.test.sharpe)}), 전체 연수익률 ${pct(v.all.cagr)} · 최대 낙폭 ${pct(v.all.mdd)} (지금 ${pct(base.all.cagr)} · ${pct(base.all.mdd)}) → ${{ adopt: "채택 기준 통과", mixed: "엇갈림(한 기간만 나음)", worse: "두 기간 모두 나쁨" }[v.verdict]}`;
+  }
+  const r = lab.robustness;
+  if (key === "robust")
+    return `우리 데이터(지금 규칙 ${r.trades}건): 승률 ${pct(r.winRate, 0)}, 평균 이익 +${num(r.avgWinR)}R, 평균 손실 −${num(r.avgLossR)}R, 매매당 평균 ${num(r.avgR)}R (90% 구간 ${num(r.avgR5)}~${num(r.avgR95)}R). 순서를 섞은 낙폭 중앙값 ${pct(r.mddMedian)}, 나쁜 5% ${pct(r.mddP5)}, 가장 긴 연속 손실 ${r.longestLosing}번. 켈리 ${pct(r.kelly)} → 1/4 켈리 ${pct(r.kelly / 4)}.`;
+  if (key === "ic") {
+    const ic = lab.lights.ic;
+    return `우리 데이터: 신호등 점수의 20일 IC 학습 ${num(ic.train.mean, 3)} (t ${num(ic.train.tstat, 1)}), 검증 ${num(ic.test.mean, 3)} (t ${num(ic.test.tstat, 1)}).`;
+  }
+  if (key === "random") {
+    const rs = base.randomSharpe;
+    return `우리 데이터: 샤프 지금 규칙 학습 ${num(base.train.sharpe)} · 검증 ${num(base.test.sharpe)}, 무작위 진입(중앙값) ${num(rs.train)} · ${num(rs.test)}.`;
+  }
+  return null;
+}
+function renderQuant(data) {
+  const box = $("quantBox");
+  if (!data) { box.replaceChildren(); return; }
+  const lab = data.lab;
+  const out = [];
+  if (lab) {
+    const base = lab.variants.base;
+    const adopted = Object.values(lab.variants).filter((v) => v.verdict === "adopt");
+    const test = card("퀀트 실험실 · 아이디어를 하나씩 넣어 본 결과",
+      el("p", "", `널리 알려진 퀀트 아이디어 ${Object.keys(lab.variants).length - 1}가지를 지금 스윙 규칙에 한 가지씩 바꿔 넣고, 같은 ${lab.tickers}종목 일봉(${lab.from.slice(0, 4)}~${lab.to.slice(0, 4)})으로 계좌를 굴렸습니다. ` +
+        `학습(2016~2022)과 검증(2023~) 두 기간 모두 샤프가 ${lab.rule.adoptSharpe} 이상 높고 낙폭이 ${pct(lab.rule.adoptMdd, 0)}p 넘게 나빠지지 않아야 규칙에 넣습니다. ` +
+        (adopted.length ? `통과: ${adopted.map((v) => v.label).join(", ")}.` : "이번에는 통과한 것이 없어 모의 계좌 규칙은 그대로 둡니다.")));
+    const rows = Object.entries(lab.variants).map(([key, v]) => {
+      const [text, cls] = key === "base" ? ["기준", ""] : VERDICT[v.verdict];
+      const d = (p) => (key === "base" ? "" : ` (${v[p].sharpe - base[p].sharpe >= 0 ? "+" : ""}${num(v[p].sharpe - base[p].sharpe)})`);
+      return [[v.label], [`${num(v.train.sharpe)}${d("train")}`], [`${num(v.test.sharpe)}${d("test")}`], [pct(v.all.cagr, 0)], [pct(v.all.mdd, 0)], [text, cls]];
+    });
+    test.append(swingTable(["규칙", "학습 샤프", "검증 샤프", "연수익", "낙폭", "판정"], rows),
+      el("p", "muted", `무작위 진입(같은 청산) 샤프 중앙값: 학습 ${num(base.randomSharpe.train)}, 검증 ${num(base.randomSharpe.test)}. 지금 종목 목록으로 과거를 돌려 생존 편향이 있으므로 규칙끼리의 차이만 봅니다. 수수료·슬리피지 편도 0.05%.`));
+    out.push(test);
+
+    const names = { signal: "종합", trend: "장기 추세", short: "단기 추세", macd: "MACD", rsi: "RSI", volume: "거래량", high: "52주 고점 거리" };
+    const partRows = Object.entries(lab.lights.parts).map(([k, v]) => [[names[k] || k],
+      [`${signedPct(v.train.green)} / ${signedPct(v.train.red)}`], [signedPct(v.train.spread), tone(v.train.spread)],
+      [`${signedPct(v.test.green)} / ${signedPct(v.test.red)}`], [signedPct(v.test.spread), tone(v.test.spread)]]);
+    const ic = lab.lights.ic;
+    out.push(card("신호등 지표 검증 · 초록일 때 정말 더 올랐나",
+      swingTable(["지표", "학습 초록 / 빨강", "차이", "검증 초록 / 빨강", "차이"], partRows),
+      el("p", "", `표의 값은 그날 종가에 그 색이었을 때 다음 날 시가에 사서 20거래일 뒤 시가까지의 평균 수익률입니다. 모든 지표에서 빨강일 때가 더 높았습니다. ` +
+        `신호등 점수 순위와 이후 20일 수익 순위의 상관(IC)도 학습 ${num(ic.train.mean, 3)}, 검증 ${num(ic.test.mean, 3)}로 거의 0입니다.`),
+      el("p", "", "해석: 신호등 색 하나만으로는 다음 한 달 수익을 맞히지 못합니다. 지금 살아남은 인기 종목들이라 많이 빠진 뒤 회복한 경우가 많고(생존 편향), 빨강일 때 변동성이 커서 평균이 높게 나온 것도 있습니다. 그래서 신호등은 '언제 살까'의 단독 신호가 아니라 20일 신고가 돌파와 함께 거르는 필터, 그리고 추세가 꺾였을 때 파는 청산 신호로 씁니다. 실제로 신호등 필터를 빼면 두 기간 모두 샤프가 낮아졌습니다."),
+      el("p", "muted", "참고용 통계이며 매매를 권하지 않습니다.")));
+  }
+  const notes = card("퀀트 노트 · 개념 정리");
+  notes.append(el("p", "muted", "모의매매와 신호등에 쓰는 퀀트 개념, 근거 연구, 이 대시보드 데이터로 확인한 결과입니다. 제목을 누르면 펼쳐집니다."));
+  data.groups.forEach((g) => {
+    const wrap = el("div", "qn-group qn");
+    wrap.append(el("h3", "", g.title));
+    data.notes.filter((n) => n.group === g.id).forEach((n) => {
+      const d = el("details");
+      d.append(el("summary", "", n.title), el("p", "", n.what), el("p", "ours", `우리 방식: ${n.ours}`));
+      const lab = n.lab && quantLab(data.lab, n.lab);
+      if (lab) d.append(el("p", "lab", lab));
+      wrap.append(d);
+    });
+    notes.append(wrap);
+  });
+  out.push(notes);
+  box.replaceChildren(...out);
+}
 async function routeTrades(hash) {
   if (!state.trades) {
     state.trades = (await load("data/daytrade.json")) || [];
     renderTradeList(state.trades);
     load("data/swing.json").then(renderSwing).catch(() => {});
+    load("data/quant.json").then(renderQuant).catch(() => {});
   }
   const [, date, ticker] = hash.split("/");
   if (date) await openPost(date, ticker);

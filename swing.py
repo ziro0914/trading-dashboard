@@ -14,6 +14,7 @@ python swing.py backtest [pickle] 여러 해 일봉으로 계좌 단위 성과(�
 import json
 import math
 import sys
+from dataclasses import asdict, dataclass, replace
 from datetime import date, datetime, timezone
 
 import numpy as np
@@ -32,7 +33,34 @@ LIVE_START = "2027-01-04"
 RANDOM_SEEDS = 10   # 실시간 모의 계좌 시작(이 날 시가부터 매매)
 
 
-def prepare(frame: pd.DataFrame) -> pd.DataFrame | None:
+@dataclass(frozen=True)
+class Config:
+    """계좌 규칙. 기본값이 지금 모의 계좌 규칙이고, quant_lab.py 가 한 가지씩 바꿔 비교한다."""
+    entry: str = "breakout_green"  # breakout_green(20일 신고가+신호등 초록), breakout(신호등 안 봄), tsmom(+12-1개월 수익률>0), pullback(200일선 위 RSI2<10)
+    exit: str = "red"              # red(신호등 빨강), sma5(종가가 5일선 위), none(손절·트레일링만)
+    trail_atr: float | None = None  # 보유 중 최고 종가 − trail_atr × ATR 아래로 마감하면 다음 날 시가 매도
+    rank: str = "mom63"            # 후보 순위: mom63, mom12_1, lowvol, high52, rvol
+    stop_atr: float = STOP_ATR
+    risk_share: float = RISK_SHARE
+    max_positions: int = MAX_POSITIONS
+    cost: float = SIDE_COST
+    max_hold: int | None = None     # 이 거래일 수를 넘기면 다음 날 시가 매도
+
+    def describe(self) -> dict:
+        return asdict(self)
+
+
+BASE = Config()
+
+
+def rsi(close: pd.Series, period: int) -> pd.Series:
+    change = close.diff()
+    gain = change.clip(lower=0).ewm(alpha=1 / period, min_periods=period, adjust=False).mean()
+    loss = (-change.clip(upper=0)).ewm(alpha=1 / period, min_periods=period, adjust=False).mean()
+    return 100 - 100 / (1 + gain / loss.replace(0, np.nan))
+
+
+def prepare(frame: pd.DataFrame, cfg: Config = BASE) -> pd.DataFrame | None:
     """한 종목 일봉에 신호를 붙인다. 모든 값은 그날 종가까지의 자료로만 계산한다."""
     frame = frame.dropna(subset=["Open", "High", "Low", "Close"]).copy()
     if len(frame) < 120:
@@ -41,59 +69,79 @@ def prepare(frame: pd.DataFrame) -> pd.DataFrame | None:
     table = light_stats.daily(close, frame.get("Volume"))
     frame["light"] = table["signal"].reindex(frame.index)
     frame["atr"] = dt.atr(frame)
-    frame["entry"] = (close > close.rolling(20).max().shift()) & (frame["light"] == 1)
-    frame["exit"] = frame["light"] == -1
+    breakout = close > close.rolling(20).max().shift()
     frame["mom63"] = close / close.shift(63) - 1
+    frame["mom12_1"] = close.shift(21) / close.shift(252) - 1
+    frame["lowvol"] = -close.pct_change().rolling(63).std()
+    frame["high52"] = close / close.rolling(252, min_periods=120).max()
+    vol = frame.get("Volume")
+    frame["rvol"] = vol / vol.rolling(50).mean().shift() if vol is not None else 0.0
+    if cfg.entry == "breakout":
+        frame["entry"] = breakout
+    elif cfg.entry == "tsmom":
+        frame["entry"] = breakout & (frame["light"] == 1) & (frame["mom12_1"] > 0)
+    elif cfg.entry == "pullback":
+        frame["entry"] = (close > close.rolling(200).mean()) & (rsi(close, 2) < 10)
+    else:
+        frame["entry"] = breakout & (frame["light"] == 1)
+    if cfg.exit == "sma5":
+        frame["exit"] = close > close.rolling(5).mean()
+    elif cfg.exit == "none":
+        frame["exit"] = False
+    else:
+        frame["exit"] = frame["light"] == -1
     return frame
 
 
-def frames_from(daily: pd.DataFrame, tickers: list[str]) -> dict[str, pd.DataFrame]:
+def frames_from(daily: pd.DataFrame, tickers: list[str], cfg: Config = BASE) -> dict[str, pd.DataFrame]:
     out = {}
     for t in tickers:
         try:
             one = pd.DataFrame({k: daily[k][t] for k in ("Open", "High", "Low", "Close", "Volume")})
         except KeyError:
             continue
-        if (prepared := prepare(one)) is not None:
+        if (prepared := prepare(one, cfg)) is not None:
             out[t] = prepared
     return out
 
 
-def simulate(frames: dict[str, pd.DataFrame], start: str, account: float = ACCOUNT, end: str | None = None) -> dict:
+def simulate(frames: dict[str, pd.DataFrame], start: str, account: float = ACCOUNT, end: str | None = None,
+             cfg: Config = BASE) -> dict:
     """start 날 시가부터 계좌를 굴린다. 신호는 전날 종가에서 나온 것만 쓴다."""
     days = sorted({d for f in frames.values() for d in f.index if d >= pd.Timestamp(start)})
     if end:
         days = [d for d in days if d <= pd.Timestamp(end)]
     cash, positions, closed, curve = account, {}, [], []
     pending_in: list[str] = []
-    pending_out: set[str] = set()
+    pending_out: dict[str, str] = {}
+    exit_reason = {"red": "신호등 빨강", "sma5": "5일선 회복", "none": ""}[cfg.exit]
     prev_day = None
     for day in days:
         bars = {t: f.loc[day] for t, f in frames.items() if day in f.index}
         # 1) 시가: 전날 정한 매도, 그다음 매수
-        for t in sorted(pending_out):
+        for t, why in sorted(pending_out.items()):
             if t in positions and t in bars:
-                cash += sell(positions.pop(t), t, day, float(bars[t]["Open"]), "신호등 빨강", closed)
-        pending_out = set()
+                cash += sell(positions.pop(t), t, day, float(bars[t]["Open"]), why, closed, cfg.cost)
+        pending_out = {}
         equity = cash + sum(p["shares"] * float(bars[t]["Open"]) if t in bars else p["value"] for t, p in positions.items())
         for t in pending_in:
-            if len(positions) >= MAX_POSITIONS or t in positions or t not in bars or prev_day is None:
+            if len(positions) >= cfg.max_positions or t in positions or t not in bars or prev_day is None:
                 continue
             frame = frames[t]
             if prev_day not in frame.index:
                 continue
             price = float(bars[t]["Open"])
-            risk = STOP_ATR * float(frame.at[prev_day, "atr"])
+            risk = cfg.stop_atr * float(frame.at[prev_day, "atr"])
             if not (math.isfinite(risk) and risk > 0 and price > 0):
                 continue
-            budget = min(cash, equity / MAX_POSITIONS)
-            shares = min(math.floor(equity * RISK_SHARE / risk), math.floor(budget / (price * (1 + SIDE_COST))))
+            budget = min(cash, equity / cfg.max_positions)
+            shares = min(math.floor(equity * cfg.risk_share / risk), math.floor(budget / (price * (1 + cfg.cost))))
             if shares <= 0:
                 continue
-            cost = shares * price * (1 + SIDE_COST)
+            cost = shares * price * (1 + cfg.cost)
             cash -= cost
             positions[t] = {"shares": shares, "entry": price, "stop": round(price - risk, 2), "risk": risk,
-                            "date": day.strftime("%Y-%m-%d"), "value": shares * price}
+                            "date": day.strftime("%Y-%m-%d"), "value": shares * price, "top": price, "days": 0}
         pending_in = []
         # 2) 장중: 손절
         for t in list(positions):
@@ -102,18 +150,24 @@ def simulate(frames: dict[str, pd.DataFrame], start: str, account: float = ACCOU
             p, bar = positions[t], bars[t]
             if float(bar["Low"]) <= p["stop"]:
                 fill = min(float(bar["Open"]), p["stop"]) if p["date"] != day.strftime("%Y-%m-%d") else p["stop"]
-                cash += sell(positions.pop(t), t, day, fill, "손절", closed)
+                cash += sell(positions.pop(t), t, day, fill, "손절", closed, cfg.cost)
         # 3) 종가: 평가, 다음 날 할 일
         for t, p in positions.items():
             if t in bars:
                 p["value"] = p["shares"] * float(bars[t]["Close"])
                 p["last"] = float(bars[t]["Close"])
+                p["top"] = max(p["top"], p["last"])
+                p["days"] += 1
                 if bool(bars[t]["exit"]):
-                    pending_out.add(t)
+                    pending_out[t] = exit_reason
+                elif cfg.trail_atr and p["last"] < p["top"] - cfg.trail_atr * float(bars[t]["atr"]):
+                    pending_out[t] = "트레일링 스톱"
+                elif cfg.max_hold and p["days"] >= cfg.max_hold:
+                    pending_out[t] = "보유 기간 끝"
         equity = cash + sum(p["value"] for p in positions.values())
         curve.append({"date": day.strftime("%Y-%m-%d"), "equity": equity, "cash": cash, "positions": len(positions)})
-        free = MAX_POSITIONS - len(positions) + len(pending_out)
-        candidates = [(t, float(b["mom63"]) if pd.notna(b["mom63"]) else -9) for t, b in bars.items()
+        free = cfg.max_positions - len(positions) + len(pending_out)
+        candidates = [(t, float(b[cfg.rank]) if pd.notna(b[cfg.rank]) else -9) for t, b in bars.items()
                       if bool(b["entry"]) and t not in positions]
         candidates.sort(key=lambda x: x[1], reverse=True)
         pending_in = [t for t, _ in candidates[:max(0, free)]]
@@ -123,16 +177,16 @@ def simulate(frames: dict[str, pd.DataFrame], start: str, account: float = ACCOU
         "account": account,
         "equity": curve[-1]["equity"] if curve else account,
         "curve": curve,
-        "open": [{"ticker": t, **p} for t, p in positions.items()],
+        "open": [{"ticker": t, **{k: v for k, v in p.items() if k not in ("top", "days")}} for t, p in positions.items()],
         "closed": closed,
         "nextBuys": pending_in,
         "nextSells": sorted(pending_out),
     }
 
 
-def sell(position: dict, ticker: str, day, price: float, reason: str, closed: list) -> float:
-    proceeds = position["shares"] * price * (1 - SIDE_COST)
-    paid = position["shares"] * position["entry"] * (1 + SIDE_COST)
+def sell(position: dict, ticker: str, day, price: float, reason: str, closed: list, cost: float = SIDE_COST) -> float:
+    proceeds = position["shares"] * price * (1 - cost)
+    paid = position["shares"] * position["entry"] * (1 + cost)
     closed.append({
         "ticker": ticker, "date": position["date"], "exitDate": day.strftime("%Y-%m-%d"), "shares": position["shares"],
         "entry": position["entry"], "exit": price, "stop": position["stop"], "reason": reason,
@@ -141,7 +195,7 @@ def sell(position: dict, ticker: str, day, price: float, reason: str, closed: li
     return proceeds
 
 
-def summary(result: dict, benchmark: pd.Series | None = None) -> dict:
+def summary(result: dict, benchmark: pd.Series | None = None, max_positions: int = MAX_POSITIONS) -> dict:
     curve = pd.Series([c["equity"] for c in result["curve"]], index=pd.to_datetime([c["date"] for c in result["curve"]]))
     if curve.empty:
         return {}
@@ -156,8 +210,15 @@ def summary(result: dict, benchmark: pd.Series | None = None) -> dict:
         "mdd": mdd, "trades": len(trades), "winRate": float((r > 0).mean()) if len(r) else None,
         "avgR": float(r.mean()) if len(r) else None,
         "avgDays": float(np.mean([(pd.Timestamp(t["exitDate"]) - pd.Timestamp(t["date"])).days for t in trades])) if trades else None,
-        "exposure": float(np.mean([c["positions"] for c in result["curve"]]) / MAX_POSITIONS),
+        "exposure": float(np.mean([c["positions"] for c in result["curve"]]) / max_positions),
     }
+    daily_ret = curve.pct_change().dropna()
+    if len(daily_ret) > 20 and daily_ret.std() > 0:
+        out["sharpe"] = float(daily_ret.mean() / daily_ret.std() * math.sqrt(252))
+        down = daily_ret[daily_ret < 0]
+        out["sortino"] = float(daily_ret.mean() / math.sqrt((down ** 2).sum() / len(daily_ret)) * math.sqrt(252)) if len(down) else None
+        if out.get("cagr") is not None and mdd < 0:
+            out["calmar"] = float(out["cagr"] / -mdd)
     if benchmark is not None:
         spy = benchmark.reindex(curve.index).ffill().dropna()
         if len(spy) > 1:

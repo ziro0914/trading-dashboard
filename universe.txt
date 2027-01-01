@@ -122,3 +122,39 @@ SOXL,반도체3배
 QLD,나스닥2배
 UPRO,S&P3배
 IREN,아이렌
+
+# ─────────────────────────────────────────────────────────────
+# 2027 4테마 후보 (2026-12-27 추가 · 2026-12-24 종가 / 2026 Q3 13F 9/30 기준 조사)
+# 기존 universe.txt 수록이라 제외: AVGO·ANET·AMD·ASML·ORCL·ADBE·SOFI·NKE·AMZN·PLTR·MU·AMAT·LRCX·NVDA·NFLX·UBER
+
+# 🚀 주도주 (AI·반도체·메모리)
+GFS,글로벌파운드리스,글로벌파운드리
+STX,시게이트
+WDC,웨스턴디지털
+SNPS,시놉시스
+CDNS,케이던스
+SNDK,샌디스크
+
+# 🏗️ 미국 정부 SOC·전력망·우주방산
+VST,비스트라
+GEV,GE버노바,버노바
+PWR,콴타서비스
+ETN,이튼
+VRT,버티브
+CEG,컨스텔레이션에너지
+BE,블룸에너지
+NEE,넥스트에라에너지
+RKLB,로켓랩
+
+# 📉 낙폭과대 반등
+RDDT,레딧
+ADSK,오토데스크
+NU,누뱅크,누홀딩스
+FISV,피서브
+FPS,Forgent Power
+
+# 🦉 대가들 Q3 13F (9/30 스냅샷, 45일 시차)
+NTRA,날테라
+NEM,뉴몬트
+ICE,인터컨티넨탈익스체인지
+LEN,레나,레너

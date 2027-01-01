@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-31",
+ "buy": [
+  {
+   "ticker": "BLSH",
+   "company": "Bullish",
+   "shares": 333632,
+   "funds": [
+    "ARKK",
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "CRCL",
+   "company": "Circle Internet Group, Inc",
+   "shares": 177585,
+   "funds": [
+    "ARKK",
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "ARKH",
+   "company": "ARK Biotech Innovation ETF",
+   "shares": 100000,
+   "funds": [
+    "ARKG"
+   ]
+  },
+  {
+   "ticker": "COIN",
+   "company": "Coinbase Global, Inc.",
+   "shares": 82570,
+   "funds": [
+    "ARKK",
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "RKLB",
+   "company": "Rocket Lab Corp",
+   "shares": 20412,
+   "funds": [
+    "ARKQ",
+    "ARKX"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "ticker": "TXG",
+   "company": "10x Genomics, Inc",
+   "shares": 115293,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "LUNR",
+   "company": "Intuitive Machines Inc",
+   "shares": 95203,
+   "funds": [
+    "ARKQ",
+    "ARKX"
+   ]
+  },
+  {
+   "ticker": "VCYT",
+   "company": "Veracyte, Inc.",
+   "shares": 82830,
+   "funds": [
+    "ARKK"
+   ]
+  },
+  {
+   "ticker": "AMZN",
+   "company": "Amazon.com Inc",
+   "shares": 25869,
+   "funds": [
+    "ARKK",
+    "ARKW"
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc.",
+   "shares": 19273,
+   "funds": [
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc.",
+   "shares": 6739,
+   "funds": [
+    "ARKW",
+    "ARKF"
+   ]
+  },
+  {
+   "ticker": "NET",
+   "company": "Cloudflare, Inc",
+   "shares": 780,
+   "funds": [
+    "ARKF"
+   ]
+  }
+ ]
+}

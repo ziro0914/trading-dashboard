@@ -45,3 +45,32 @@ def test_factor_ranking_prefers_stronger_candidate():
             {"ticker": "C", "mom63": 0.9, "volumeRatio": 5, "lightScore": 5, "breakout": 0.05, "light": -1}]
     order = quant.order_candidates(rows, [], quant.Rule(rank="factor", lights_min=0))
     assert [c["ticker"] for _, c in order] == ["B", "A"]
+
+
+def test_trailing_stop_sells_next_open():
+    closes = [100] * 5 + [101, 110, 104, 104, 104]
+    f = frame(closes, [1] * 10)
+    f.loc[f.index[4], "entry"] = True
+    cfg = swing.Config(trail_atr=3.0)
+    result = swing.simulate({"AAA": f}, str(f.index[0].date()), 5000.0, cfg=cfg)
+    trade = result["closed"][0]
+    # 최고 종가 110 − 3 ATR = 107 아래로 104 마감 → 다음 날 시가 매도
+    assert trade["reason"] == "트레일링 스톱" and trade["exitDate"] == f.index[8].strftime("%Y-%m-%d")
+
+
+def test_max_positions_from_config():
+    frames = {}
+    for t in "ABC":
+        f = frame([100] * 10, [1] * 10)
+        f.loc[f.index[4], "entry"] = True
+        frames[t] = f
+    result = swing.simulate(frames, str(frames["A"].index[0].date()), 5000.0, cfg=swing.Config(max_positions=2))
+    assert len(result["open"]) == 2
+
+
+def test_robustness_kelly():
+    import quant_lab
+    trades = [{"r": 3.0}, {"r": -1.0}, {"r": -1.0}, {"r": 3.0}]
+    got = quant_lab.robustness(trades)
+    # 승률 50%, 손익비 3 → 켈리 = 0.5 − 0.5/3
+    assert abs(got["kelly"] - (0.5 - 0.5 / 3)) < 1e-9 and got["longestLosing"] == 2

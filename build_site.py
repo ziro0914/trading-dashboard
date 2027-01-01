@@ -299,6 +299,14 @@ def build_swing():
     write_json(DIST / "data" / "swing.json", {"portfolio": read(history / "swing" / "portfolio.json"), "research": research})
 
 
+def build_quant():
+    """퀀트 노트(quant_notes.json)와 퀀트 실험실 결과(history/quant-lab.json)를 화면용 하나로 묶는다."""
+    notes = json.loads((daytrade.ROOT / "quant_notes.json").read_text())
+    lab_path = daytrade.ROOT / "history" / "quant-lab.json"
+    lab = json.loads(lab_path.read_text()) if lab_path.exists() else None
+    write_json(DIST / "data" / "quant.json", {**notes, "lab": lab})
+
+
 def daily_bars(ticker) -> pd.DataFrame:
     """매매 신호용 일봉(분할·배당 반영 시가·고가·저가·종가), 최근 5년."""
     hist = yf.Ticker(ticker).history(period="5y", auto_adjust=True)
@@ -369,6 +377,10 @@ def main():
         build_swing()
     except Exception as error:
         print("SWING FAIL", repr(error)[:200], flush=True)
+    try:
+        build_quant()
+    except Exception as error:
+        print("QUANT FAIL", repr(error)[:200], flush=True)
     try:
         build_signals()
     except Exception as error:

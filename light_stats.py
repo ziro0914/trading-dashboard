@@ -54,20 +54,27 @@ def daily(close: pd.Series, vol: pd.Series | None = None) -> pd.DataFrame:
     momentum = points((rsi >= 50) & (rsi < 70), rsi < 40)
 
     parts = [trend, short, macd, momentum]
+    names = ["trend", "short", "macd", "rsi"]
     if vol is not None:
         vol = vol.reindex(close.index).fillna(0).astype(float)
         base = vol.rolling(50).mean().shift(5)
         ratio = vol.rolling(5).mean() / base.where(base > 0)
         move = close / close.shift(5) - 1
         parts.append(points((ratio >= 1.2) & (move > 0), (ratio >= 1.2) & (move < 0), base > 0))
+        names.append("volume")
     gap = close / close.rolling(YEAR, min_periods=1).max() - 1
     parts.append(points(gap >= -0.10, gap < -0.25))
+    names.append("high")
 
-    table = pd.concat(parts, axis=1)
+    table = pd.concat(parts, axis=1, keys=names)
     score, count = table.sum(axis=1), table.notna().sum(axis=1)
     cut = np.maximum(2, np.ceil(count / 3))
     overall = points(score >= cut, score <= -cut)
-    return pd.DataFrame({"signal": overall, "trend": trend, "score": score})[days >= lights.MIN_DAYS]
+    out = pd.DataFrame({"signal": overall, "trend": trend, "score": score})
+    for name in names[1:]:
+        out[f"part_{name}"] = table[name]
+    out["part_trend"] = trend
+    return out[days >= lights.MIN_DAYS]
 
 
 def net_color(net: float) -> str:

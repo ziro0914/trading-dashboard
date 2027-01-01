@@ -26,5 +26,5 @@ python3.12 -m venv .venv
 
 - `swing.py update`: 20일 신고가 + 주식신호등 초록에 다음 날 시가 매수, 신호등 빨강이면 다음 날 시가 매도, 손절 1.5 ATR. 결과는 `history/swing/portfolio.json`, 화면은 모의매매 탭 위쪽. 실제 주문 없음.
 - `swing_backtest.py`, `swing.py backtest`: 규칙 비교(2015~2022 학습, 2023~ 검증)와 무작위 진입 비교.
-- `quant_lab.py [일봉 pickle]`: 퀀트 아이디어 16가지를 스윙 규칙에 하나씩 넣어 학습·검증 샤프 비교, 신호등 지표별 20일 수익 차이·IC, 부트스트랩·켈리. 결과 `history/quant-lab.json`(수동 실행, 약 6분). 개념 설명은 `quant_notes.json`. 화면은 모의매매 탭 스윙 아래 퀀트
+- `quant_lab.py [일봉 pickle]`: 퀀트 아이디어 16가지를 스윙 규칙에 하나씩 넣어 학습·검증 샤프 비교, 신호등 지표별 20일 수익 차이·IC, 부트스트랩·켈리. 결과 `history/quant-lab.json`(수동 실행, 약 6분). 개념 설명은 `quant_notes.json`. 화면은 모의매매 탭 스윙 아래 '퀀트 실험실', '신호등 지표 검증', '퀀트 노트'.
 - `daytrade_backtest.py`: 당일 청산 규칙 144개 비교(1시간봉 2년, 5분봉 60일).
